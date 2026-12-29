@@ -1,6 +1,6 @@
 [
   {
-    "id": "J01",
+    "id": "JD01",
     "requirement": "HTML.",
     "feature": "Semantic markup and form labels",
     "files": [
@@ -13,10 +13,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J01"
   },
   {
-    "id": "J02",
+    "id": "JD02",
     "requirement": "CSS.",
     "feature": "Selectors, grid and responsive exercises",
     "files": [
@@ -28,10 +29,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J02"
   },
   {
-    "id": "J03",
+    "id": "JD03",
     "requirement": "JavaScript.",
     "feature": "Bounded expressions and events",
     "files": [
@@ -44,10 +46,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J03"
   },
   {
-    "id": "J04",
+    "id": "JD04",
     "requirement": "React.js.",
     "feature": "Lesson and workspace components",
     "files": [
@@ -60,11 +63,12 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J04"
   },
   {
-    "id": "J05",
-    "requirement": "Responsive design.",
+    "id": "JD05",
+    "requirement": "Responsive web design.",
     "feature": "Mobile reflow and preview modes",
     "files": [
       "web"
@@ -74,10 +78,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J05"
   },
   {
-    "id": "J06",
+    "id": "JD06",
     "requirement": "Website and web application development.",
     "feature": "Catalog to completion journey",
     "files": [
@@ -90,11 +95,12 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J06"
   },
   {
-    "id": "J07",
-    "requirement": "Interactive interfaces.",
+    "id": "JD07",
+    "requirement": "Interactive user interfaces.",
     "feature": "Run, check and retry",
     "files": [
       "web"
@@ -106,11 +112,12 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J07"
   },
   {
-    "id": "J08",
-    "requirement": "UI/UX design implementation.",
+    "id": "JD08",
+    "requirement": "Translating UI/UX designs into working features.",
     "feature": "Approved concept and tokens",
     "files": [
       "web"
@@ -122,10 +129,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J08"
   },
   {
-    "id": "J09",
+    "id": "JD09",
     "requirement": "Backend integration.",
     "feature": "Guest sessions, drafts and attempts",
     "files": [
@@ -138,11 +146,12 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J09"
   },
   {
-    "id": "J10",
-    "requirement": "Cross-screen layout testing.",
+    "id": "JD10",
+    "requirement": "Layout testing across screen sizes.",
     "feature": "Six width browser matrix",
     "files": [
       "tests"
@@ -152,10 +161,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J10"
   },
   {
-    "id": "J11",
+    "id": "JD11",
     "requirement": "Debugging and bug fixing.",
     "feature": "Regression and recovery log",
     "files": [
@@ -167,11 +177,12 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J11"
   },
   {
-    "id": "J12",
-    "requirement": "Page speed optimization.",
+    "id": "JD12",
+    "requirement": "Page speed improvement.",
     "feature": "Editor loading and profiling",
     "files": [
       "scripts"
@@ -183,10 +194,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J12"
   },
   {
-    "id": "J13",
+    "id": "JD13",
     "requirement": "Usability improvement.",
     "feature": "Keyboard navigation and hints",
     "files": [
@@ -198,11 +210,12 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J13"
   },
   {
-    "id": "J14",
-    "requirement": "Git.",
+    "id": "JD14",
+    "requirement": "Git version control.",
     "feature": "Local history and lockfile",
     "files": [
       ".git"
@@ -212,11 +225,12 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J14"
   },
   {
-    "id": "J15",
-    "requirement": "GitHub.",
+    "id": "JD15",
+    "requirement": "GitHub repository workflow.",
     "feature": "Actions and authorized release",
     "files": [
       ".github/workflows"
@@ -226,10 +240,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J15"
   },
   {
-    "id": "J16",
+    "id": "JD16",
     "requirement": "Logical thinking.",
     "feature": "Deterministic checks",
     "files": [
@@ -241,10 +256,11 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J16"
   },
   {
-    "id": "J17",
+    "id": "JD17",
     "requirement": "Problem-solving.",
     "feature": "Conflict recovery",
     "files": [
@@ -256,10 +272,43 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J17"
   },
   {
-    "id": "J18",
+    "id": "JD18",
+    "requirement": "Learning new tools and frameworks.",
+    "feature": "Editor and interpreter feasibility",
+    "files": [
+      "docs"
+    ],
+    "tests": [
+      "E20",
+      "E22"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J19"
+  },
+  {
+    "id": "JD19",
+    "requirement": "Testing changes before release.",
+    "feature": "Unit, integration and browser checks",
+    "files": [
+      "tests",
+      "vitest.config.ts"
+    ],
+    "tests": [
+      "E22"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J18"
+  },
+  {
+    "id": "JD20",
     "requirement": "Personal project evidence.",
     "feature": "Standalone project",
     "files": [
@@ -270,14 +319,15 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J18"
   },
   {
-    "id": "J19",
-    "requirement": "Learning and documented technical improvement.",
-    "feature": "Editor trade-offs and defect log",
+    "id": "JD21",
+    "requirement": "Ability to explain the implemented project.",
+    "feature": "Interview explanations and runnable examples",
     "files": [
-      "docs"
+      "docs/interview.md"
     ],
     "tests": [
       "E20",
@@ -285,6 +335,7 @@
     ],
     "evidence": [],
     "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification"
+    "limitation": "Awaiting implementation and verification",
+    "masterId": "J19"
   }
 ]

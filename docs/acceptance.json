@@ -26,11 +26,14 @@
     "requirement": "Original educational content complete.",
     "procedure": "Exercise the product and inspect the JD matrix",
     "expected": "Original educational content complete.",
-    "actual": "Pending",
-    "evidence": [],
-    "commit": null,
-    "status": "NOT_STARTED",
-    "remaining": "Verify Original educational content complete"
+    "actual": "13 original lessons and exercises with positive and negative cases",
+    "evidence": [
+      "domain/content.ts",
+      "tests/exercises.test.ts"
+    ],
+    "commit": "0d68aef",
+    "status": "VERIFIED",
+    "remaining": "Verify presentation"
   },
   {
     "id": "A04",
@@ -151,22 +154,28 @@
     "requirement": "API contracts implemented and tested.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "API contracts implemented and tested.",
-    "actual": "Pending",
-    "evidence": [],
-    "commit": null,
-    "status": "NOT_STARTED",
-    "remaining": "Verify API contracts implemented and tested"
+    "actual": "Three HTTP tests passed, database cases skipped",
+    "evidence": [
+      "tests/api.test.ts"
+    ],
+    "commit": "793dd11",
+    "status": "PARTIAL",
+    "remaining": "Run isolated DB suite"
   },
   {
     "id": "C01",
     "requirement": "Three structurally distinct concepts produced.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Three structurally distinct concepts produced.",
-    "actual": "Pending",
-    "evidence": [],
-    "commit": null,
-    "status": "NOT_STARTED",
-    "remaining": "Verify Three structurally distinct concepts produced"
+    "actual": "Three rendered desktop and mobile concept boards inspected",
+    "evidence": [
+      "design/A.png",
+      "design/B.png",
+      "design/C.png"
+    ],
+    "commit": "93e1806",
+    "status": "VERIFIED",
+    "remaining": "Retain for comparison"
   },
   {
     "id": "C02",
@@ -184,13 +193,13 @@
     "requirement": "Explicit final design approval obtained.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Explicit final design approval obtained.",
-    "actual": "Explicit approval required",
+    "actual": "User approved A — Integrated workspace",
     "evidence": [
       "docs/decisions.md"
     ],
-    "commit": null,
-    "status": "BLOCKED",
-    "remaining": "Obtain user approval"
+    "commit": "93e1806",
+    "status": "VERIFIED",
+    "remaining": "Compare production screenshots with A"
   },
   {
     "id": "C04",
@@ -362,11 +371,13 @@
     "requirement": "Exercise validation correctness verified.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Exercise validation correctness verified.",
-    "actual": "Pending",
-    "evidence": [],
-    "commit": null,
-    "status": "NOT_STARTED",
-    "remaining": "Verify Exercise validation correctness verified"
+    "actual": "Starter, positive, equivalent and invalid fixtures passed",
+    "evidence": [
+      "tests/exercises.test.ts"
+    ],
+    "commit": "0d68aef",
+    "status": "PARTIAL",
+    "remaining": "Browser verification"
   },
   {
     "id": "D02",
@@ -604,11 +615,13 @@
     "requirement": "Threat model documented.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Threat model documented.",
-    "actual": "Pending",
-    "evidence": [],
-    "commit": null,
-    "status": "NOT_STARTED",
-    "remaining": "Verify Threat model documented"
+    "actual": "Threat model prepared before execution code",
+    "evidence": [
+      "docs/threat-model.md"
+    ],
+    "commit": "93e1806",
+    "status": "VERIFIED",
+    "remaining": "Review on changes"
   },
   {
     "id": "F02",
@@ -703,22 +716,26 @@
     "requirement": "Meaningful Git history.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Meaningful Git history.",
-    "actual": "Pending",
-    "evidence": [],
-    "commit": null,
-    "status": "NOT_STARTED",
-    "remaining": "Verify Meaningful Git history"
+    "actual": "Four local commits for engineering milestones",
+    "evidence": [
+      "docs/status.md"
+    ],
+    "commit": "793dd11",
+    "status": "VERIFIED",
+    "remaining": "Continue local history"
   },
   {
     "id": "G02",
     "requirement": "Lockfile committed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Lockfile committed.",
-    "actual": "Pending",
-    "evidence": [],
-    "commit": null,
-    "status": "NOT_STARTED",
-    "remaining": "Verify Lockfile committed"
+    "actual": "Lockfile in local history",
+    "evidence": [
+      "package-lock.json"
+    ],
+    "commit": "93e1806",
+    "status": "VERIFIED",
+    "remaining": "Recheck after dependency updates"
   },
   {
     "id": "G03",
@@ -1095,5 +1112,93 @@
     "commit": null,
     "status": "NOT_STARTED",
     "remaining": "Verify Final handover completed"
+  },
+  {
+    "id": "X01",
+    "requirement": "Recover historical contract and map all documentation",
+    "procedure": "Search history and inspect parity matrix",
+    "expected": "Recover historical contract and map all documentation",
+    "actual": "Historical requirements searched, fallback mapped",
+    "evidence": [
+      "docs/parity.md"
+    ],
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Original contract unavailable, verify fallback"
+  },
+  {
+    "id": "X02",
+    "requirement": "Compare historical quality and verify restoration",
+    "procedure": "Inspect workflows, assets and restore a backup",
+    "expected": "Compare historical quality and verify restoration",
+    "actual": "Seven projects reviewed at documentation level",
+    "evidence": [
+      "docs/parity.md"
+    ],
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Inspect production assets and restoration"
+  },
+  {
+    "id": "X03",
+    "requirement": "Execute bounded architecture and editor feasibility",
+    "procedure": "Measure libraries, browser, database and production build",
+    "expected": "Execute bounded architecture and editor feasibility",
+    "actual": "Domain tests passed, resource threshold blocks intensive measurements",
+    "evidence": [
+      "tests/exercises.test.ts",
+      "docs/preflight.md"
+    ],
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Run editor, DB, browser and build probes"
+  },
+  {
+    "id": "X04",
+    "requirement": "Audit the original SmartED JD against 21 competencies",
+    "procedure": "Read JD and match evidence to tests",
+    "expected": "Audit the original SmartED JD against 21 competencies",
+    "actual": "JD PDF checked and mapped to 21 competencies",
+    "evidence": [
+      "docs/jd.json"
+    ],
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Link runtime evidence"
+  },
+  {
+    "id": "X05",
+    "requirement": "Bind engineering claims to evidence and runtime",
+    "procedure": "Compare checksums and tested revisions",
+    "expected": "Bind engineering claims to evidence and runtime",
+    "actual": "Pending",
+    "evidence": [],
+    "commit": null,
+    "status": "NOT_STARTED",
+    "remaining": "Bind engineering claims to evidence and runtime"
+  },
+  {
+    "id": "X06",
+    "requirement": "Challenge final release evidence independently",
+    "procedure": "Inspect raw reports and repeat invalidated checks",
+    "expected": "Challenge final release evidence independently",
+    "actual": "Pending",
+    "evidence": [],
+    "commit": null,
+    "status": "NOT_STARTED",
+    "remaining": "Challenge final release evidence independently"
+  },
+  {
+    "id": "X07",
+    "requirement": "Preserve prior approvals, work and resource safeguards",
+    "procedure": "Check approval, preflight and ledger",
+    "expected": "Preserve prior approvals, work and resource safeguards",
+    "actual": "Prior work retained and A approved",
+    "evidence": [
+      "docs/status.md"
+    ],
+    "commit": null,
+    "status": "IN_PROGRESS",
+    "remaining": "Preserve safeguards"
   }
 ]
