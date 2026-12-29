@@ -9,3 +9,4 @@ playwright-report/
 *.log
 *.tsbuildinfo
 .probe/
+.local-review.md
