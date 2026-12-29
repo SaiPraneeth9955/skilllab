@@ -27,7 +27,7 @@ const patterns = [
   /gh[pousr]_[A-Za-z0-9]{30,}/,
   /(?:AKIA|ASIA)[A-Z0-9]{16}/,
   /sk-[A-Za-z0-9_-]{32,}/,
-  /postgres(?:ql)?:\/\/[^\s/:]+:[^\s/@]+@/,
+  /postgres(?:ql)?:\/\/[^\s/:]+:(?!\$\{)[^\s/@]+@/,
 ];
 const suspicious = tracked.filter(
   (path) =>
