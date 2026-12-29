@@ -1,3 +1,4 @@
+import { lessons, moduleFor, paths } from "../domain/content.js";
 import { describe, expect, it } from "vitest";
 import { progress, recoverDraft, reconcile } from "../domain/progress.js";
 
@@ -66,4 +67,19 @@ describe("E13, E17: draft recovery", () => {
     expect(reconcile(null, null)).toBe("starter");
     expect(reconcile(null, { revision: 2, source: "old" })).toBe("remote");
   });
+});
+it("maps every lesson to a module and unique id", () => {
+  expect(new Set(lessons.map((item) => item.id)).size).toBe(lessons.length);
+  for (const lesson of lessons)
+    expect(
+      paths.find((path) => path.id === lesson.path)?.modules[moduleFor(lesson)],
+    ).toBeTruthy();
+});
+it("keeps a divergent record when the clean local copy has the same revision", () => {
+  expect(
+    reconcile({ ...saved, dirty: false }, { revision: 2, source: "other" }),
+  ).toBe("conflict");
+  expect(
+    reconcile({ ...saved, dirty: false }, { revision: 2, source: "draft" }),
+  ).toBe("remote");
 });

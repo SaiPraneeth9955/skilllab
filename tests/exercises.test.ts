@@ -112,3 +112,60 @@ describe("E20: constrained execution", () => {
     expect(preview("counter", solutions.counter!, 3)).toContain(">3</output>");
   });
 });
+describe("Boundary inputs for the practice interpreter", () => {
+  it.each([
+    ["functions", "x => x - (0 - x)", true],
+    ["functions", "x => x / 0.5", true],
+    ["functions", "x => x + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1", false],
+    ["functions", "x => 1000001", false],
+    ["arrays", "xs => xs.filter(n => 0 < n)", true],
+    ["arrays", "xs => xs.filter(n => 0 <= n)", false],
+    ["arrays", "xs => xs.filter(n => n === 0)", false],
+    ["arrays", "xs => xs.map(n => n)", false],
+    ["arrays", "xs => xs.filter(n => n)", false],
+    ["dom", 'label.innerHTML = "Ready"', false],
+    ["events", 'button.addEventListener("click",() => count++)', true],
+    ["events", 'button.addEventListener("keyup",() => count++)', false],
+    [
+      "events",
+      'button.addEventListener("click",() => {count++;count++;})',
+      false,
+    ],
+    ["events", 'button.addEventListener("click",() => count--)', false],
+    ["events", 'button.addEventListener("click",() => count = 1)', false],
+    ["counter", solutions.counter!.replace("Number", "String"), false],
+    [
+      "counter",
+      solutions.counter!.replace("total.textContent =", "total.value ="),
+      false,
+    ],
+    ["counter", "<button>Count</button>", false],
+  ] as const)("checks %s with %s", (id, source, passed) =>
+    expect(check(id, source).passed).toBe(passed),
+  );
+  it("rejects malformed HTML, duplicate ids, unsupported attributes and excessive elements", () => {
+    for (const value of [
+      '<input id="a" id="b">',
+      '<div id="a"></div><span id="a"></span>',
+      '<input type="file">',
+      "<br>".repeat(161),
+    ])
+      expect(() => preview("labels", value)).toThrow();
+  });
+  it("bounds CSS rules and tracks", () => {
+    for (const value of [
+      ".gallery {grid-template-columns:repeat(10000,1fr)}",
+      ".gallery {grid-template-columns:repeat(7,1fr)}",
+      ".gallery {display:grid}".repeat(21),
+      ".gallery{color:rgb(0,0,0)}",
+    ])
+      expect(() => preview("grid", value)).toThrow();
+  });
+  it("handles unknown ids and bounded clicks", () => {
+    expect(() => preview("unknown", "")).toThrow();
+    expect(() => preview("events", solutions.events!, 101)).toThrow();
+    expect(preview("events", solutions.events!, 100)).toContain(
+      ">100</output>",
+    );
+  });
+});
