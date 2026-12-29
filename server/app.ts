@@ -161,7 +161,8 @@ export function app(pool: Pool, origin: string) {
     res.json({ id: req.params.id });
   });
   api.use((_req, res) => res.status(404).json(missing));
-  const onError: ErrorRequestHandler = (error, _req, res, _next) => {
+  const onError: ErrorRequestHandler = (error, _req, res, next) => {
+    if (res.headersSent) return next(error);
     if (error.status === 413)
       return void res.status(413).json({ error: "Request too large." });
     if (error.status === 415)
