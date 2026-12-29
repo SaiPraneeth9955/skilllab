@@ -4,16 +4,20 @@
     "requirement": "HTML.",
     "feature": "Semantic markup and form labels",
     "files": [
-      "domain"
+      "domain/markup.ts",
+      "web/main.tsx"
     ],
     "tests": [
       "E05",
       "E07",
       "E11"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "status": "VERIFIED",
+    "limitation": "HTML structure exercised in parser fixtures",
     "masterId": "J01"
   },
   {
@@ -21,15 +25,19 @@
     "requirement": "CSS.",
     "feature": "Selectors, grid and responsive exercises",
     "files": [
-      "domain"
+      "domain/markup.ts",
+      "web/style.css"
     ],
     "tests": [
       "E07",
       "E19"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "status": "VERIFIED",
+    "limitation": "CSS rules exercised in parser fixtures",
     "masterId": "J02"
   },
   {
@@ -37,16 +45,19 @@
     "requirement": "JavaScript.",
     "feature": "Bounded expressions and events",
     "files": [
-      "domain"
+      "domain/program.ts"
     ],
     "tests": [
       "E07",
       "E11",
       "E20"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "status": "VERIFIED",
+    "limitation": "Restricted interpreter only",
     "masterId": "J03"
   },
   {
@@ -54,16 +65,20 @@
     "requirement": "React.js.",
     "feature": "Lesson and workspace components",
     "files": [
-      "web"
+      "web/Workspace.tsx",
+      "web/Catalog.tsx"
     ],
     "tests": [
       "E01",
       "E04",
       "E06"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "tests/components.test.tsx",
+      "evidence/units.json"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J04"
   },
   {
@@ -71,14 +86,16 @@
     "requirement": "Responsive web design.",
     "feature": "Mobile reflow and preview modes",
     "files": [
-      "web"
+      "web/style.css"
     ],
     "tests": [
       "E19"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "docs/verification.md"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J05"
   },
   {
@@ -86,16 +103,19 @@
     "requirement": "Website and web application development.",
     "feature": "Catalog to completion journey",
     "files": [
-      "web"
+      "web/main.tsx",
+      "server/index.ts"
     ],
     "tests": [
       "E01",
       "E11",
       "E12"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "docs/verification.md"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J06"
   },
   {
@@ -103,16 +123,19 @@
     "requirement": "Interactive user interfaces.",
     "feature": "Run, check and retry",
     "files": [
-      "web"
+      "web/Workspace.tsx"
     ],
     "tests": [
       "E06",
       "E10",
       "E11"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "tests/components.test.tsx",
+      "evidence/units.json"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J07"
   },
   {
@@ -120,16 +143,20 @@
     "requirement": "Translating UI/UX designs into working features.",
     "feature": "Approved concept and tokens",
     "files": [
-      "web"
+      "design/A.png",
+      "web/style.css"
     ],
     "tests": [
       "E01",
       "E05",
       "E19"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "design/A.png",
+      "web/Workspace.tsx"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J08"
   },
   {
@@ -137,16 +164,20 @@
     "requirement": "Backend integration.",
     "feature": "Guest sessions, drafts and attempts",
     "files": [
-      "server"
+      "server/app.ts",
+      "web/api.ts"
     ],
     "tests": [
       "E13",
       "E16",
       "E21"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "tests/api.test.ts",
+      "evidence/units.json"
+    ],
+    "status": "PARTIAL",
+    "limitation": "PostgreSQL integration pending",
     "masterId": "J09"
   },
   {
@@ -154,14 +185,16 @@
     "requirement": "Layout testing across screen sizes.",
     "feature": "Six width browser matrix",
     "files": [
-      "tests"
+      "tests/browser/learning.spec.ts"
     ],
     "tests": [
       "E19"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "docs/verification.md"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J10"
   },
   {
@@ -169,15 +202,18 @@
     "requirement": "Debugging and bug fixing.",
     "feature": "Regression and recovery log",
     "files": [
-      "tests"
+      "web/useDraft.ts"
     ],
     "tests": [
       "E16",
       "E17"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "tests/components.test.tsx",
+      "docs/verification.md"
+    ],
+    "status": "VERIFIED",
+    "limitation": "Mocked API and IndexedDB",
     "masterId": "J11"
   },
   {
@@ -185,16 +221,18 @@
     "requirement": "Page speed improvement.",
     "feature": "Editor loading and profiling",
     "files": [
-      "scripts"
+      "scripts/bench.ts"
     ],
     "tests": [
       "E01",
       "E05",
       "E07"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "evidence/domain-baseline.json"
+    ],
+    "status": "PARTIAL",
+    "limitation": "No before/after browser comparison",
     "masterId": "J12"
   },
   {
@@ -202,15 +240,19 @@
     "requirement": "Usability improvement.",
     "feature": "Keyboard navigation and hints",
     "files": [
-      "web"
+      "web/Catalog.tsx",
+      "web/Workspace.tsx"
     ],
     "tests": [
       "E10",
       "E18"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "tests/components.test.tsx",
+      "evidence/units.json"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J13"
   },
   {
@@ -221,11 +263,13 @@
       ".git"
     ],
     "tests": [
-      "E22"
+      "git log --oneline"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "docs/status.md"
+    ],
+    "status": "VERIFIED",
+    "limitation": "Local commits",
     "masterId": "J14"
   },
   {
@@ -233,14 +277,16 @@
     "requirement": "GitHub repository workflow.",
     "feature": "Actions and authorized release",
     "files": [
-      ".github/workflows"
+      ".github/workflows/verify.yml"
     ],
     "tests": [
       "E22"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      ".github/workflows/verify.yml"
+    ],
+    "status": "BLOCKED",
+    "limitation": "Publication authorization and hosted workflow pending",
     "masterId": "J15"
   },
   {
@@ -248,15 +294,18 @@
     "requirement": "Logical thinking.",
     "feature": "Deterministic checks",
     "files": [
-      "domain"
+      "domain/exercises.ts"
     ],
     "tests": [
       "E08",
       "E11"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "status": "VERIFIED",
+    "limitation": "Published exercise rules",
     "masterId": "J16"
   },
   {
@@ -264,15 +313,18 @@
     "requirement": "Problem-solving.",
     "feature": "Conflict recovery",
     "files": [
-      "server"
+      "domain/progress.ts"
     ],
     "tests": [
       "E16",
       "E17"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "status": "VERIFIED",
+    "limitation": "Local recovery and reconciliation tests",
     "masterId": "J17"
   },
   {
@@ -280,15 +332,19 @@
     "requirement": "Learning new tools and frameworks.",
     "feature": "Editor and interpreter feasibility",
     "files": [
-      "docs"
+      "domain/program.ts",
+      "web/Editor.tsx"
     ],
     "tests": [
       "E20",
       "E22"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "docs/decisions.md",
+      "tests/exercises.test.ts"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Editor comparison pending",
     "masterId": "J19"
   },
   {
@@ -302,9 +358,12 @@
     "tests": [
       "E22"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Production browser and release evidence pending",
     "masterId": "J18"
   },
   {
@@ -317,9 +376,12 @@
     "tests": [
       "E22"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "README.md",
+      "docs/status.md"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Local project only",
     "masterId": "J18"
   },
   {
@@ -330,12 +392,14 @@
       "docs/interview.md"
     ],
     "tests": [
-      "E20",
-      "E22"
+      "E08",
+      "E16"
     ],
-    "evidence": [],
-    "status": "NOT_STARTED",
-    "limitation": "Awaiting implementation and verification",
+    "evidence": [
+      "docs/interview.md"
+    ],
+    "status": "PARTIAL",
+    "limitation": "Candidate explanation requires personal practice",
     "masterId": "J19"
   }
 ]

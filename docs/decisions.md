@@ -12,8 +12,10 @@ All three use a clear focus ring, skip links, labeled controls, 44px touch targe
 
 [MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content) informed the sequence of examples and practice. [CodePen](https://codepen.io/features/) informed the short edit-to-result loop. [Chrome DevTools](https://developer.chrome.com/docs/devtools/css/grid) informed visual layout checks. SkillLab puts the learning goal and specific feedback beside the result.
 
+The user explicitly approved A — Integrated workspace. The implementation uses a path sidebar, desktop split view and mobile tabs. Production fidelity requires visual verification.
+
 ## Architecture
 
-Single repository, strict TypeScript, shared domain, React and Vite, Express and PostgreSQL. Use route state, component state and a small guest progress context. IndexedDB holds local recovery copies. The server owns session-scoped revisions and completion. Keep a single transaction per attempt. The alternative of a separate service per feature adds deployment and consistency costs for one practice product. No paid service required.
+Single repository, strict TypeScript, shared domain, React and Vite, Express and PostgreSQL. Use route state and component state, with guest progress passed to the catalog and workspace. IndexedDB holds local recovery copies. The server owns session-scoped revisions and completion. Keep a single transaction per attempt. The alternative of a separate service per feature adds deployment and consistency costs for one practice product. No paid service required.
 
 Editor decision pending measurement. Both candidates are MIT licensed and support HTML, CSS and JavaScript. CodeMirror offers modular language extensions and an explicit tab-focus mode. Monaco requires worker integration for its language features and its FAQ excludes mobile support. Test both with the same fixture and inspect actual keyboard behavior. See [CodeMirror](https://codemirror.net/docs/ref/) and [Monaco](https://github.com/microsoft/monaco-editor#faq).
