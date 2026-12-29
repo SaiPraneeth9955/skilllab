@@ -1,0 +1,290 @@
+[
+  {
+    "id": "J01",
+    "requirement": "HTML.",
+    "feature": "Semantic markup and form labels",
+    "files": [
+      "domain"
+    ],
+    "tests": [
+      "E05",
+      "E07",
+      "E11"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J02",
+    "requirement": "CSS.",
+    "feature": "Selectors, grid and responsive exercises",
+    "files": [
+      "domain"
+    ],
+    "tests": [
+      "E07",
+      "E19"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J03",
+    "requirement": "JavaScript.",
+    "feature": "Bounded expressions and events",
+    "files": [
+      "domain"
+    ],
+    "tests": [
+      "E07",
+      "E11",
+      "E20"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J04",
+    "requirement": "React.js.",
+    "feature": "Lesson and workspace components",
+    "files": [
+      "web"
+    ],
+    "tests": [
+      "E01",
+      "E04",
+      "E06"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J05",
+    "requirement": "Responsive design.",
+    "feature": "Mobile reflow and preview modes",
+    "files": [
+      "web"
+    ],
+    "tests": [
+      "E19"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J06",
+    "requirement": "Website and web application development.",
+    "feature": "Catalog to completion journey",
+    "files": [
+      "web"
+    ],
+    "tests": [
+      "E01",
+      "E11",
+      "E12"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J07",
+    "requirement": "Interactive interfaces.",
+    "feature": "Run, check and retry",
+    "files": [
+      "web"
+    ],
+    "tests": [
+      "E06",
+      "E10",
+      "E11"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J08",
+    "requirement": "UI/UX design implementation.",
+    "feature": "Approved concept and tokens",
+    "files": [
+      "web"
+    ],
+    "tests": [
+      "E01",
+      "E05",
+      "E19"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J09",
+    "requirement": "Backend integration.",
+    "feature": "Guest sessions, drafts and attempts",
+    "files": [
+      "server"
+    ],
+    "tests": [
+      "E13",
+      "E16",
+      "E21"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J10",
+    "requirement": "Cross-screen layout testing.",
+    "feature": "Six width browser matrix",
+    "files": [
+      "tests"
+    ],
+    "tests": [
+      "E19"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J11",
+    "requirement": "Debugging and bug fixing.",
+    "feature": "Regression and recovery log",
+    "files": [
+      "tests"
+    ],
+    "tests": [
+      "E16",
+      "E17"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J12",
+    "requirement": "Page speed optimization.",
+    "feature": "Editor loading and profiling",
+    "files": [
+      "scripts"
+    ],
+    "tests": [
+      "E01",
+      "E05",
+      "E07"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J13",
+    "requirement": "Usability improvement.",
+    "feature": "Keyboard navigation and hints",
+    "files": [
+      "web"
+    ],
+    "tests": [
+      "E10",
+      "E18"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J14",
+    "requirement": "Git.",
+    "feature": "Local history and lockfile",
+    "files": [
+      ".git"
+    ],
+    "tests": [
+      "E22"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J15",
+    "requirement": "GitHub.",
+    "feature": "Actions and authorized release",
+    "files": [
+      ".github/workflows"
+    ],
+    "tests": [
+      "E22"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J16",
+    "requirement": "Logical thinking.",
+    "feature": "Deterministic checks",
+    "files": [
+      "domain"
+    ],
+    "tests": [
+      "E08",
+      "E11"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J17",
+    "requirement": "Problem-solving.",
+    "feature": "Conflict recovery",
+    "files": [
+      "server"
+    ],
+    "tests": [
+      "E16",
+      "E17"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J18",
+    "requirement": "Personal project evidence.",
+    "feature": "Standalone project",
+    "files": [
+      "README.md"
+    ],
+    "tests": [
+      "E22"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  },
+  {
+    "id": "J19",
+    "requirement": "Learning and documented technical improvement.",
+    "feature": "Editor trade-offs and defect log",
+    "files": [
+      "docs"
+    ],
+    "tests": [
+      "E20",
+      "E22"
+    ],
+    "evidence": [],
+    "status": "NOT_STARTED",
+    "limitation": "Awaiting implementation and verification"
+  }
+]
