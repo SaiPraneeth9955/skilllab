@@ -54,13 +54,11 @@ try {
     await page.getByText("Check solution").click();
     await page.getByText("Attempt saved.").waitFor();
     const data = await page.evaluate(() =>
-      performance
-        .getEntriesByType("resource")
-        .map((r) => ({
-          name: r.name.replace(location.origin, ""),
-          ms: r.duration,
-          bytes: r.encodedBodySize,
-        })),
+      performance.getEntriesByType("resource").map((r) => ({
+        name: r.name.replace(location.origin, ""),
+        ms: r.duration,
+        bytes: r.encodedBodySize,
+      })),
     );
     const ax = await cdp.send("Accessibility.getFullAXTree");
     const roles = ax.nodes

@@ -174,7 +174,9 @@ test("E14 · return to the latest unfinished draft", async ({ page }) => {
   await edit(page, solution);
   await expect(page.getByText(/^Saved /)).toBeVisible();
   await page.goto("/");
-  await page.getByText("Continue learning →").click();
+  const resume = page.getByText("Continue learning →");
+  await expect(resume).toHaveAttribute("href", "/exercises/toolbar");
+  await resume.click();
   await expect(page.locator(".cm-content")).toContainText("16px");
 });
 test("E16 · lost response and offline recovery", async ({ page, context }) => {

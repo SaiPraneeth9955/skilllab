@@ -6,10 +6,12 @@ import type { Report } from "./api.js";
 export function Catalog({
   selected,
   report,
+  progressReady = true,
   onNavigate,
 }: {
   selected?: Lesson;
   report: Report;
+  progressReady?: boolean;
   onNavigate: () => void;
 }) {
   const [params, change] = useSearchParams();
@@ -114,7 +116,7 @@ export function Catalog({
           ))}
         </>
       )}
-      {next && (
+      {progressReady && next && (
         <Link
           className="continue"
           onClick={onNavigate}

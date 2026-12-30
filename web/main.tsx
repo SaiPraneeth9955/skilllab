@@ -1,12 +1,23 @@
-import { Component, useEffect, useState, useRef, type ReactNode } from "react";
+import {
+  Component,
+  lazy,
+  Suspense,
+  useEffect,
+  useState,
+  useRef,
+  type ReactNode,
+} from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Link, useLocation, matchPath } from "react-router-dom";
 import { lessons, paths, lessonById, moduleFor } from "../domain/content.js";
 import { progress } from "../domain/progress.js";
 import { Catalog } from "./Catalog.js";
-import { Workspace } from "./Workspace.js";
 import { api, guestSchema, report, message, type Report } from "./api.js";
 import "./style.css";
+
+const Workspace = lazy(async () => ({
+  default: (await import("./Workspace.js")).Workspace,
+}));
 
 class Boundary extends Component<{ children: ReactNode }> {
   override state = { failed: false };
@@ -199,6 +210,7 @@ function Session() {
         <aside id="paths" className={menu ? "open" : ""}>
           <Catalog
             selected={lesson}
+            progressReady={Boolean(guest)}
             report={data}
             onNavigate={() => setMenu(false)}
           />
@@ -236,14 +248,16 @@ function Session() {
                 max={completed.total}
               />
               {guest && (
-                <Workspace
-                  key={guest + lesson.id + mode}
-                  guest={guest}
-                  lesson={lesson}
-                  report={data}
-                  reading={mode === "lessons"}
-                  refresh={refresh}
-                />
+                <Suspense fallback={<p role="status">Loading lesson…</p>}>
+                  <Workspace
+                    key={guest + lesson.id + mode}
+                    guest={guest}
+                    lesson={lesson}
+                    report={data}
+                    reading={mode === "lessons"}
+                    refresh={refresh}
+                  />
+                </Suspense>
               )}
             </>
           ) : (

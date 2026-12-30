@@ -21,19 +21,21 @@ vi.mock("../web/api.js", async (importOriginal) => ({
   api: vi.fn(),
 }));
 vi.mock("../web/Editor.js", () => ({
-  default: ({
-    value,
-    onEdit,
-  }: {
-    value: string;
-    onEdit: (value: string) => void;
-  }) => (
-    <textarea
-      aria-label="Test editor"
-      value={value}
-      onChange={(e) => onEdit(e.target.value)}
-    />
-  ),
+  loadEditor: async () => ({
+    default: ({
+      value,
+      onEdit,
+    }: {
+      value: string;
+      onEdit: (value: string) => void;
+    }) => (
+      <textarea
+        aria-label="Test editor"
+        value={value}
+        onChange={(e) => onEdit(e.target.value)}
+      />
+    ),
+  }),
 }));
 const report = { lessons: [], exercises: [], resume: null, attempts: [] };
 const exercise = lessonById("toolbar")!;
@@ -42,6 +44,23 @@ afterEach(() => {
   vi.resetAllMocks();
 });
 describe("Catalog", () => {
+  it("waits for progress before offering the saved exercise", () => {
+    const catalog = (ready: boolean) => (
+      <MemoryRouter>
+        <Catalog
+          progressReady={ready}
+          report={{ ...report, resume: ready ? "toolbar" : null }}
+          onNavigate={() => {}}
+        />
+      </MemoryRouter>
+    );
+    const { rerender } = render(catalog(false));
+    expect(screen.queryByText("Continue learning →")).toBeNull();
+    rerender(catalog(true));
+    expect(screen.getByText("Continue learning →").getAttribute("href")).toBe(
+      "/exercises/toolbar",
+    );
+  });
   it("combines search and filtering and restores results", () => {
     render(
       <MemoryRouter>

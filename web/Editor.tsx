@@ -1,20 +1,44 @@
 import { useEffect, useRef } from "react";
 import { EditorView, basicSetup } from "codemirror";
-import { html } from "@codemirror/lang-html";
-import { css } from "@codemirror/lang-css";
-import { javascript } from "@codemirror/lang-javascript";
+import {
+  HighlightStyle,
+  syntaxHighlighting,
+  type LanguageSupport,
+} from "@codemirror/language";
+import { tags } from "@lezer/highlight";
 
-const languages = { html, css, js: javascript };
+const languages = {
+  html: () => import("@codemirror/lang-html").then((module) => module.html()),
+  css: () => import("@codemirror/lang-css").then((module) => module.css()),
+  js: () =>
+    import("@codemirror/lang-javascript").then((module) => module.javascript()),
+};
+const darkSyntax = HighlightStyle.define([
+  { tag: tags.comment, color: "#b1c3c8" },
+  { tag: [tags.keyword, tags.tagName], color: "#ffc7a8" },
+  { tag: [tags.propertyName, tags.attributeName], color: "#b6d9ff" },
+  { tag: [tags.string, tags.number, tags.bool], color: "#ffdf9b" },
+  { tag: [tags.className, tags.variableName, tags.typeName], color: "#a9ebdb" },
+  { tag: tags.invalid, color: "#ffb5b5", textDecoration: "underline" },
+]);
 export type Language = keyof typeof languages;
-export default function Editor({
-  language,
-  value,
-  onEdit,
-}: {
+export async function loadEditor(language: Language) {
+  const support = await languages[language]();
+  return {
+    default: (props: EditorProps) => <Editor {...props} support={support} />,
+  };
+}
+type EditorProps = {
   language: Language;
   value: string;
   onEdit: (value: string) => void;
-}) {
+};
+function Editor({
+  language,
+  value,
+  onEdit,
+  support,
+}: EditorProps & { support: LanguageSupport }) {
   const root = useRef<HTMLDivElement>(null);
   const view = useRef<EditorView | null>(null);
   const notify = useRef(onEdit);
@@ -25,7 +49,8 @@ export default function Editor({
       doc: value,
       extensions: [
         basicSetup,
-        languages[language](),
+        syntaxHighlighting(darkSyntax),
+        support,
         EditorView.lineWrapping,
         EditorView.contentAttributes.of({
           "aria-label": language.toUpperCase() + " code",
@@ -68,7 +93,7 @@ export default function Editor({
       editor.destroy();
       view.current = null;
     };
-  }, [language]);
+  }, [language, support]);
   useEffect(() => {
     const editor = view.current;
     if (editor && editor.state.doc.toString() !== value)

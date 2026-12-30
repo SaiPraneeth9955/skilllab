@@ -71,7 +71,7 @@ try {
   for (const [name, contents] of Object.entries(editors)) {
     const bundle = await build({
       ...options,
-      stdin: { contents, resolveDir: base, sourcefile: name + ".js" },
+      stdin: { contents, resolveDir: base, sourcefile: name + "-fixture.js" },
       outfile: base + "/" + name + ".js",
       outdir: undefined,
     });

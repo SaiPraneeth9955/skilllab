@@ -4,6 +4,7 @@ import { Pool } from "pg";
 import { randomUUID } from "node:crypto";
 import { app } from "../server/app.js";
 import { migrate } from "../server/migrate.js";
+import { report } from "../web/api.js";
 
 const base = "/api/v1";
 const origin = "http://127.0.0.1:4173";
@@ -145,9 +146,19 @@ describe.skipIf(!connectionString)(
       await write(one.post(base + "/attempts"))
         .send({ ...passed, id: randomUUID() })
         .expect(201);
+      // Exercise a non-UTC timestamp that crosses a calendar boundary.
+      await pool.query(
+        "UPDATE attempts SET created_at=$1 WHERE guest_id=$2 AND id=$3",
+        ["2026-01-01T00:15:00.123+05:30", guest, attempt.id],
+      );
       const progress = (await one.get(base + "/progress")).body;
       expect(progress.exercises).toEqual(["toolbar"]);
       expect(progress.attempts).toHaveLength(3);
+      expect(report.safeParse(progress).success).toBe(true);
+      const parsed = report.parse(progress);
+      expect(
+        parsed.attempts.find((row) => row.id === attempt.id)?.createdAt,
+      ).toBe("2025-12-31T18:45:00.123Z");
       expect((await two.get(base + "/progress")).body.exercises).toEqual([]);
     });
     it("completes lessons idempotently and handles expiry", async () => {

@@ -100,7 +100,8 @@ export async function progressFor(pool: Pool, guest: string) {
  (SELECT d.exercise_id FROM drafts d WHERE d.guest_id=$1
  AND NOT EXISTS(SELECT 1 FROM exercise_completions c WHERE c.guest_id=d.guest_id AND c.exercise_id=d.exercise_id)
  ORDER BY d.saved_at DESC,d.exercise_id LIMIT 1) AS resume,
- COALESCE((SELECT json_agg(recent) FROM (SELECT id,exercise_id AS exercise,version,passed,created_at AS "createdAt"
+ COALESCE((SELECT json_agg(recent) FROM (SELECT id,exercise_id AS exercise,version,passed,
+ to_char(created_at AT TIME ZONE 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"') AS "createdAt"
  FROM attempts WHERE guest_id=$1 ORDER BY created_at DESC,id LIMIT 50) recent),'[]') AS attempts`,
     [guest],
   );

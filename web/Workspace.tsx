@@ -6,7 +6,17 @@ import { api, receipt, message, type Report } from "./api.js";
 import { useDraft } from "./useDraft.js";
 import type { Language } from "./Editor.js";
 
-const Editor = lazy(() => import("./Editor.js"));
+const editors = {
+  html: lazy(() =>
+    import("./Editor.js").then((module) => module.loadEditor("html")),
+  ),
+  css: lazy(() =>
+    import("./Editor.js").then((module) => module.loadEditor("css")),
+  ),
+  js: lazy(() =>
+    import("./Editor.js").then((module) => module.loadEditor("js")),
+  ),
+};
 const filenames = { html: "index.html", css: "style.css", js: "script.js" };
 type Attempt = { id: string; exercise: string; version: 1; passed: boolean };
 
@@ -78,6 +88,7 @@ export function Workspace({
       ? (["html", "css", "js"] as Language[]).indexOf(file)
       : 0;
   const editable = files[index] ?? "";
+  const Editor = editors[file];
   function edit(value: string) {
     const next = [...files];
     next[index] = value;
