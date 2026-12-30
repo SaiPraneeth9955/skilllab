@@ -7,23 +7,23 @@ Source SmartED-Junior-Web-Developer-Intern-JD.pdf, SHA-256 7ADDFA99DE25ABBD9C90F
 | JD01 | HTML. | Semantic markup and form labels | domain/markup.ts, web/main.tsx | E05, E07, E11 | VERIFIED |
 | JD02 | CSS. | Selectors, grid and responsive exercises | domain/markup.ts, web/style.css | E07, E19 | VERIFIED |
 | JD03 | JavaScript. | Bounded expressions and events | domain/program.ts | E07, E11, E20 | VERIFIED |
-| JD04 | React.js. | Lesson and workspace components | web/Workspace.tsx, web/Catalog.tsx | E01, E04, E06 | PARTIAL |
-| JD05 | Responsive web design. | Mobile reflow and preview modes | web/style.css | E19 | PARTIAL |
-| JD06 | Website and web application development. | Catalog to completion journey | web/main.tsx, server/index.ts | E01, E11, E12 | PARTIAL |
-| JD07 | Interactive user interfaces. | Run, check and retry | web/Workspace.tsx | E06, E10, E11 | PARTIAL |
-| JD08 | Translating UI/UX designs into working features. | Approved concept and tokens | design/A.png, web/style.css | E01, E05, E19 | PARTIAL |
-| JD09 | Backend integration. | Guest sessions, drafts and attempts | server/app.ts, web/api.ts | E13, E16, E21 | PARTIAL |
-| JD10 | Layout testing across screen sizes. | Six width browser matrix | tests/browser/learning.spec.ts | E19 | PARTIAL |
-| JD11 | Debugging and bug fixing. | Regression and recovery log | web/useDraft.ts | E16, E17 | VERIFIED |
-| JD12 | Page speed improvement. | Editor loading and profiling | scripts/bench.ts | E01, E05, E07 | PARTIAL |
-| JD13 | Usability improvement. | Keyboard navigation and hints | web/Catalog.tsx, web/Workspace.tsx | E10, E18 | PARTIAL |
+| JD04 | React.js. | Lesson and workspace components | web/Workspace.tsx, web/Catalog.tsx | E01, E04, E06 | VERIFIED |
+| JD05 | Responsive web design. | Mobile reflow and preview modes | web/style.css | E19 | VERIFIED |
+| JD06 | Website and web application development. | Catalog to completion journey | web/main.tsx, server/index.ts | E01, E11, E12 | VERIFIED |
+| JD07 | Interactive user interfaces. | Run, check and retry | web/Workspace.tsx | E06, E10, E11 | VERIFIED |
+| JD08 | Translating UI/UX designs into working features. | Approved concept and tokens | design/A.png, web/style.css | E01, E05, E19 | VERIFIED |
+| JD09 | Backend integration. | Guest sessions, drafts and attempts | server/app.ts, web/api.ts | E13, E16, E21 | VERIFIED |
+| JD10 | Layout testing across screen sizes. | Six width browser matrix | tests/browser/learning.spec.ts | E19 | VERIFIED |
+| JD11 | Debugging and bug fixing. | Regression and recovery log | web/useDraft.ts, web/Catalog.tsx, domain/progress.ts | E16, E17 | VERIFIED |
+| JD12 | Page speed improvement. | Editor loading and profiling | scripts/measure.mjs, web/Editor.tsx, web/main.tsx | E01, E05, E07 | PARTIAL |
+| JD13 | Usability improvement. | Keyboard navigation and hints | web/Catalog.tsx, web/Workspace.tsx | E10, E18 | VERIFIED |
 | JD14 | Git version control. | Local history and lockfile | .git | git log --oneline | VERIFIED |
 | JD15 | GitHub repository workflow. | Actions and authorized release | .github/workflows/verify.yml | E22 | BLOCKED |
 | JD16 | Logical thinking. | Deterministic checks | domain/exercises.ts | E08, E11 | VERIFIED |
 | JD17 | Problem-solving. | Conflict recovery | domain/progress.ts | E16, E17 | VERIFIED |
-| JD18 | Learning new tools and frameworks. | Editor and interpreter feasibility | domain/program.ts, web/Editor.tsx | E20, E22 | PARTIAL |
-| JD19 | Testing changes before release. | Unit, integration and browser checks | tests, vitest.config.ts | E22 | PARTIAL |
-| JD20 | Personal project evidence. | Standalone project | README.md | E22 | PARTIAL |
+| JD18 | Learning new tools and frameworks. | Editor and interpreter feasibility | domain/program.ts, web/Editor.tsx | scripts/compare-editors.mjs | VERIFIED |
+| JD19 | Testing changes before release. | Unit, integration and browser checks | tests, vitest.config.ts | tests/browser/recovery.spec.ts, tests/api.test.ts | VERIFIED |
+| JD20 | Personal project evidence. | Standalone project | README.md | E22 | VERIFIED |
 | JD21 | Ability to explain the implemented project. | Interview explanations and runnable examples | docs/interview.md | E08, E16 | PARTIAL |
 
 The role includes working with UI/UX designers and backend developers, participating in project discussions and code reviews, and using feedback. These require actual participants and records. Degree eligibility and availability for six months on site in Bengaluru are candidate-specific. The project cannot establish these claims.

@@ -1,0 +1,49 @@
+{
+  "method": "Logical JSON snapshot, fresh PostgreSQL databases, synthetic records",
+  "tables": 10,
+  "rows": [
+    [
+      "guests",
+      1
+    ],
+    [
+      "paths",
+      1
+    ],
+    [
+      "modules",
+      1
+    ],
+    [
+      "lessons",
+      1
+    ],
+    [
+      "exercises",
+      1
+    ],
+    [
+      "exercise_versions",
+      1
+    ],
+    [
+      "drafts",
+      1
+    ],
+    [
+      "attempts",
+      1
+    ],
+    [
+      "lesson_completions",
+      1
+    ],
+    [
+      "exercise_completions",
+      1
+    ]
+  ],
+  "identical": true,
+  "readback": "progress and draft",
+  "checksum": "c4d023c950ab810a6a66bd1dd6a13ae406dd5a4e7ebb3e24ecf7ec2836de369c"
+}

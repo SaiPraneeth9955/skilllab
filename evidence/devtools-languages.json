@@ -1,0 +1,164 @@
+{
+  "roles": [
+    [
+      "main",
+      ""
+    ],
+    [
+      "button",
+      "Guest learner · History"
+    ],
+    [
+      "navigation",
+      "Learning paths"
+    ],
+    [
+      "heading",
+      "Flexbox spacing"
+    ],
+    [
+      "navigation",
+      "Lesson navigation"
+    ],
+    [
+      "button",
+      "Run ▶"
+    ],
+    [
+      "button",
+      "Reset"
+    ],
+    [
+      "button",
+      "Hint 1 of 2"
+    ],
+    [
+      "button",
+      "Check solution"
+    ],
+    [
+      "heading",
+      "Learning paths"
+    ],
+    [
+      "button",
+      "All"
+    ],
+    [
+      "button",
+      "HTML"
+    ],
+    [
+      "button",
+      "CSS"
+    ],
+    [
+      "button",
+      "JavaScript"
+    ],
+    [
+      "button",
+      "Challenge"
+    ],
+    [
+      "heading",
+      "CSS lessons"
+    ],
+    [
+      "button",
+      "Code"
+    ],
+    [
+      "button",
+      "Preview"
+    ],
+    [
+      "button",
+      "Lesson"
+    ],
+    [
+      "button",
+      "Plain text"
+    ],
+    [
+      "button",
+      "Phone width"
+    ],
+    [
+      "button",
+      "Stop preview"
+    ],
+    [
+      "textbox",
+      "CSS code"
+    ]
+  ],
+  "layout": {
+    "width": 1440,
+    "scroll": 1440,
+    "preview": 439.65625
+  },
+  "network": [
+    {
+      "name": "/assets/index-COSp9EQS.js",
+      "ms": 3.5999999940395355,
+      "bytes": 367057
+    },
+    {
+      "name": "/assets/index-CwULLLHO.css",
+      "ms": 4,
+      "bytes": 5280
+    },
+    {
+      "name": "/api/v1/session",
+      "ms": 3.2000000029802322,
+      "bytes": 48
+    },
+    {
+      "name": "/api/v1/progress",
+      "ms": 2.8999999910593033,
+      "bytes": 57
+    },
+    {
+      "name": "/assets/Workspace-B7XfX7Ga.js",
+      "ms": 3.9000000059604645,
+      "bytes": 512577
+    },
+    {
+      "name": "/api/v1/drafts/toolbar",
+      "ms": 2.7000000029802322,
+      "bytes": 4
+    },
+    {
+      "name": "/api/v1/drafts/toolbar",
+      "ms": 2.5999999940395355,
+      "bytes": 4
+    },
+    {
+      "name": "/assets/Editor-QkbnTHrT.js",
+      "ms": 3.5999999940395355,
+      "bytes": 406832
+    },
+    {
+      "name": "/assets/dist-yLb8_jEK.js",
+      "ms": 2.5999999940395355,
+      "bytes": 28275
+    },
+    {
+      "name": "/assets/index-DcgTXDau.js",
+      "ms": 2.2000000029802322,
+      "bytes": 27068
+    },
+    {
+      "name": "/api/v1/attempts",
+      "ms": 4.5999999940395355,
+      "bytes": 45
+    },
+    {
+      "name": "/api/v1/progress",
+      "ms": 2.9000000059604645,
+      "bytes": 197
+    }
+  ],
+  "errors": []
+}

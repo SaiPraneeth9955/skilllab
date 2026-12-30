@@ -1,0 +1,130 @@
+{
+  "commit": "93975c6904a0e0c1d69e437727204f071ec72aa0",
+  "fixture": ".line0 { display: flex; gap: 16px; }\n.line1 { display: flex; gap: 16px; }\n.line2 { display: flex; gap: 16px; }\n.line3 { display: flex; gap: 16px; }\n.line4 { display: flex; gap: 16px; }\n.line5 { display: flex; gap: 16px; }\n.line6 { display: flex; gap: 16px; }\n.line7 { display: flex; gap: 16px; }\n.line8 { display: flex; gap: 16px; }\n.line9 { display: flex; gap: 16px; }\n.line10 { display: flex; gap: 16px; }\n.line11 { display: flex; gap: 16px; }\n.line12 { display: flex; gap: 16px; }\n.line13 { display: flex; gap: 16px; }\n.line14 { display: flex; gap: 16px; }\n.line15 { display: flex; gap: 16px; }\n.line16 { display: flex; gap: 16px; }\n.line17 { display: flex; gap: 16px; }\n.line18 { display: flex; gap: 16px; }\n.line19 { display: flex; gap: 16px; }\n.line20 { display: flex; gap: 16px; }\n.line21 { display: flex; gap: 16px; }\n.line22 { display: flex; gap: 16px; }\n.line23 { display: flex; gap: 16px; }\n.line24 { display: flex; gap: 16px; }\n.line25 { display: flex; gap: 16px; }\n.line26 { display: flex; gap: 16px; }\n.line27 { display: flex; gap: 16px; }\n.line28 { display: flex; gap: 16px; }\n.line29 { display: flex; gap: 16px; }\n.line30 { display: flex; gap: 16px; }\n.line31 { display: flex; gap: 16px; }\n.line32 { display: flex; gap: 16px; }\n.line33 { display: flex; gap: 16px; }\n.line34 { display: flex; gap: 16px; }\n.line35 { display: flex; gap: 16px; }\n.line36 { display: flex; gap: 16px; }\n.line37 { display: flex; gap: 16px; }\n.line38 { display: flex; gap: 16px; }\n.line39 { display: flex; gap: 16px; }\n.line40 { display: flex; gap: 16px; }\n.line41 { display: flex; gap: 16px; }\n.line42 { display: flex; gap: 16px; }\n.line43 { display: flex; gap: 16px; }\n.line44 { display: flex; gap: 16px; }\n.line45 { display: flex; gap: 16px; }\n.line46 { display: flex; gap: 16px; }\n.line47 { display: flex; gap: 16px; }\n.line48 { display: flex; gap: 16px; }\n.line49 { display: flex; gap: 16px; }\n.line50 { display: flex; gap: 16px; }\n.line51 { display: flex; gap: 16px; }\n.line52 { display: flex; gap: 16px; }\n.line53 { display: flex; gap: 16px; }\n.line54 { display: flex; gap: 16px; }\n.line55 { display: flex; gap: 16px; }\n.line56 { display: flex; gap: 16px; }\n.line57 { display: flex; gap: 16px; }\n.line58 { display: flex; gap: 16px; }\n.line59 { display: flex; gap: 16px; }\n.line60 { display: flex; gap: 16px; }\n.line61 { display: flex; gap: 16px; }\n.line62 { display: flex; gap: 16px; }\n.line63 { display: flex; gap: 16px; }\n.line64 { display: flex; gap: 16px; }\n.line65 { display: flex; gap: 16px; }\n.line66 { display: flex; gap: 16px; }\n.line67 { display: flex; gap: 16px; }\n.line68 { display: flex; gap: 16px; }\n.line69 { display: flex; gap: 16px; }\n.line70 { display: flex; gap: 16px; }\n.line71 { display: flex; gap: 16px; }\n.line72 { display: flex; gap: 16px; }\n.line73 { display: flex; gap: 16px; }\n.line74 { display: flex; gap: 16px; }\n.line75 { display: flex; gap: 16px; }\n.line76 { display: flex; gap: 16px; }\n.line77 { display: flex; gap: 16px; }\n.line78 { display: flex; gap: 16px; }\n.line79 { display: flex; gap: 16px; }",
+  "versions": {
+    "codemirror": "6.0.2",
+    "monaco": "0.58.0"
+  },
+  "repetitions": 7,
+  "warmup": 1,
+  "editors": {
+    "codemirror": {
+      "assets": [
+        {
+          "path": ".probe/codemirror.js",
+          "bytes": 573309,
+          "gzip": 196883
+        }
+      ],
+      "observations": [
+        {
+          "width": 1200,
+          "samples": [
+            17.900000005960464,
+            18.799999997019768,
+            22.799999997019768,
+            18.69999998807907,
+            21.600000008940697,
+            21.299999997019768,
+            22.799999997019768
+          ],
+          "median": 21.299999997019768,
+          "range": [
+            17.900000005960464,
+            22.799999997019768
+          ],
+          "keyboardEscape": true,
+          "overflow": false,
+          "errors": []
+        },
+        {
+          "width": 375,
+          "samples": [
+            31.200000002980232,
+            20.299999997019768,
+            21.400000005960464,
+            20.899999991059303,
+            16.400000005960464,
+            20.400000005960464,
+            21.299999997019768
+          ],
+          "median": 20.899999991059303,
+          "range": [
+            16.400000005960464,
+            31.200000002980232
+          ],
+          "keyboardEscape": true,
+          "overflow": false,
+          "errors": []
+        }
+      ]
+    },
+    "monaco": {
+      "assets": [
+        {
+          "path": ".probe/monaco.js",
+          "bytes": 4659432,
+          "gzip": 1216637
+        },
+        {
+          "path": ".probe/monaco.css",
+          "bytes": 386198,
+          "gzip": 128708
+        },
+        {
+          "path": ".probe/css.worker.js",
+          "bytes": 1123013,
+          "gzip": 258282
+        },
+        {
+          "path": ".probe/editor.worker.js",
+          "bytes": 345711,
+          "gzip": 102601
+        }
+      ],
+      "observations": [
+        {
+          "width": 1200,
+          "samples": [
+            25.099999994039536,
+            25.5,
+            37.400000005960464,
+            24.600000008940697,
+            23.899999991059303,
+            30.400000005960464,
+            27.399999991059303
+          ],
+          "median": 25.5,
+          "range": [
+            23.899999991059303,
+            37.400000005960464
+          ],
+          "keyboardEscape": false,
+          "overflow": false,
+          "errors": []
+        },
+        {
+          "width": 375,
+          "samples": [
+            23.399999991059303,
+            24,
+            21.900000005960464,
+            23.799999997019768,
+            25.69999998807907,
+            27.799999997019768,
+            27.200000002980232
+          ],
+          "median": 24,
+          "range": [
+            21.900000005960464,
+            27.799999997019768
+          ],
+          "keyboardEscape": false,
+          "overflow": false,
+          "errors": []
+        }
+      ]
+    }
+  },
+  "browser": "161.0.8219.4"
+}

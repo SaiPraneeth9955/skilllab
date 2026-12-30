@@ -1,0 +1,43 @@
+1
+00:00:00,242 --> 00:00:09,214
+Search the catalog for a lesson on Flexbox.
+
+2
+00:00:09,214 --> 00:00:18,204
+Open Flexbox spacing and read how gap works on the parent.
+
+3
+00:00:18,204 --> 00:00:26,399
+The starter CSS uses a flex row with 12 pixels of space.
+
+4
+00:00:26,399 --> 00:00:34,766
+Run the starter to see Save and Cancel in the preview.
+
+5
+00:00:34,766 --> 00:00:42,965
+The first check passes. The spacing still needs to change.
+
+6
+00:00:42,965 --> 00:00:52,015
+The hint points to the toolbar rule.
+
+7
+00:00:52,015 --> 00:01:00,220
+Change the gap to 16 pixels and run the edited CSS.
+
+8
+00:01:00,220 --> 00:01:09,218
+Both checks pass. CSS progress increases to one of four.
+
+9
+00:01:09,218 --> 00:01:17,469
+Reload the page to recover the saved 16-pixel draft.
+
+10
+00:01:17,469 --> 00:01:25,620
+On a phone, the code and preview use separate tabs.
+
+11
+00:01:25,620 --> 00:01:33,741
+Switch back to Preview to inspect the result.

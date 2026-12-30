@@ -1,0 +1,55 @@
+{
+  "source": "93975c6904a0e0c1d69e437727204f071ec72aa0 + working tree",
+  "inputs": {
+    "server/storage.ts": "481a1ef1a891b9e52ae46fc629fbf02f830243f938c05f003394b76f372e2337",
+    "web/Editor.tsx": "3b4ec94e8c12759375477952679d51a4860f4d30536fae407d28aac5453c061d",
+    "web/Workspace.tsx": "70e22f9624caf3df8994ecf0d8712506112e197d992af5a9cea627453cc3e1eb",
+    "web/Catalog.tsx": "2242fcc3d62023a9c1234e994bf903781a4d2ac06743c35edab921506b23c2bd",
+    "tests/components.test.tsx": "f65ce72604c13d74acccf745640d2923a280033169b650a1f9f9252a32826a06",
+    "web/main.tsx": "f29abed83dab02e594414c0564ab62256112cedd11b2ad947c9528dba6d80a80",
+    "tests/api.test.ts": "3fcdbf83b7b78876193f9916f50a3a9d428cad35c9934656f7f229d4d6e1b138",
+    "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+    "tests/browser/learning.spec.ts": "713bf3b736a3a17d87a61cafb40dfd4ace8f6b62f5af3d4f75f27d0cfbb9b9e4"
+  },
+  "test": ".local/test-results/browser.json",
+  "stats": {
+    "startTime": "2026-12-30T03:23:47.473Z",
+    "duration": 13408.116,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "name": "Delayed progress hides the resume action until the server responds",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 283
+    },
+    {
+      "name": "An unavailable session recovers on retry",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 1080
+    },
+    {
+      "name": "A timed-out attempt retries with its original ID",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 7564
+    },
+    {
+      "name": "A failed workspace import exposes the recovery boundary",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 1377
+    },
+    {
+      "name": "Counter challenge switches files and updates its isolated output",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 2414
+    }
+  ]
+}

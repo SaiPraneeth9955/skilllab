@@ -1,0 +1,83 @@
+{
+  "browser": "161.0.8219.4",
+  "keys": [
+    [
+      "Control+a",
+      "CSS code"
+    ],
+    [
+      "Control+Enter",
+      "CSS code"
+    ],
+    [
+      "Tab",
+      "Phone width"
+    ],
+    [
+      "Tab",
+      ""
+    ],
+    [
+      "Tab",
+      ""
+    ],
+    [
+      "Tab",
+      "Stop preview"
+    ],
+    [
+      "Tab",
+      "Run ▶"
+    ],
+    [
+      "Tab",
+      "Reset"
+    ],
+    [
+      "Tab",
+      "Hint 1 of 2"
+    ],
+    [
+      "Tab",
+      "Check solution"
+    ],
+    [
+      "Enter",
+      "Skip to contentSkillLabPathsGuest learner · Histor"
+    ],
+    [
+      "Enter",
+      "Cancel"
+    ],
+    [
+      "Escape",
+      "Reset"
+    ]
+  ],
+  "checks": "Editor input, run, Tab navigation, submission and dialog escape with focus restoration",
+  "violations": [],
+  "incomplete": [
+    [
+      "color-contrast",
+      [
+        [
+          [
+            "a[aria-current=\"page\"] > span"
+          ],
+          "Fix any of the following:\n  Element content contains only non-text characters"
+        ]
+      ]
+    ],
+    [
+      "frame-tested",
+      [
+        [
+          [
+            "iframe"
+          ],
+          "Fix all of the following:\n  The iframe still has to be tested with axe-core"
+        ]
+      ]
+    ]
+  ]
+}

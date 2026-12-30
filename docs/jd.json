@@ -74,11 +74,11 @@
       "E06"
     ],
     "evidence": [
-      "tests/components.test.tsx",
-      "evidence/units.json"
+      "evidence/chromium-strict.json",
+      "evidence/strict-units.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Local production evidence",
     "masterId": "J04"
   },
   {
@@ -92,10 +92,12 @@
       "E19"
     ],
     "evidence": [
-      "docs/verification.md"
+      "evidence/chromium-languages.json",
+      "evidence/firefox-languages.json",
+      "evidence/webkit-languages.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Local production evidence",
     "masterId": "J05"
   },
   {
@@ -112,10 +114,11 @@
       "E12"
     ],
     "evidence": [
-      "docs/verification.md"
+      "evidence/checkout-strict.json",
+      "evidence/chromium-strict.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Local production evidence",
     "masterId": "J06"
   },
   {
@@ -131,11 +134,11 @@
       "E11"
     ],
     "evidence": [
-      "tests/components.test.tsx",
-      "evidence/units.json"
+      "evidence/chromium-recovery.json",
+      "evidence/chromium-strict.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Local production evidence",
     "masterId": "J07"
   },
   {
@@ -152,11 +155,11 @@
       "E19"
     ],
     "evidence": [
-      "design/A.png",
-      "web/Workspace.tsx"
+      "evidence/workspace-strict.png",
+      "evidence/chromium-375.png"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Mobile image from split build, desktop from final build",
     "masterId": "J08"
   },
   {
@@ -173,11 +176,11 @@
       "E21"
     ],
     "evidence": [
-      "tests/api.test.ts",
-      "evidence/units.json"
+      "evidence/strict-api.json",
+      "evidence/checkout-strict.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "PostgreSQL integration pending",
+    "status": "VERIFIED",
+    "limitation": "Local production evidence",
     "masterId": "J09"
   },
   {
@@ -191,10 +194,12 @@
       "E19"
     ],
     "evidence": [
-      "docs/verification.md"
+      "evidence/chromium-languages.json",
+      "evidence/firefox-languages.json",
+      "evidence/webkit-languages.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Local production evidence",
     "masterId": "J10"
   },
   {
@@ -202,18 +207,21 @@
     "requirement": "Debugging and bug fixing.",
     "feature": "Regression and recovery log",
     "files": [
-      "web/useDraft.ts"
+      "web/useDraft.ts",
+      "web/Catalog.tsx",
+      "domain/progress.ts"
     ],
     "tests": [
       "E16",
       "E17"
     ],
     "evidence": [
-      "tests/components.test.tsx",
-      "docs/verification.md"
+      "evidence/webkit-split.json",
+      "evidence/webkit-resume.json",
+      "evidence/devtools-strict.json"
     ],
     "status": "VERIFIED",
-    "limitation": "Mocked API and IndexedDB",
+    "limitation": "Local production evidence",
     "masterId": "J11"
   },
   {
@@ -221,7 +229,9 @@
     "requirement": "Page speed improvement.",
     "feature": "Editor loading and profiling",
     "files": [
-      "scripts/bench.ts"
+      "scripts/measure.mjs",
+      "web/Editor.tsx",
+      "web/main.tsx"
     ],
     "tests": [
       "E01",
@@ -229,10 +239,12 @@
       "E07"
     ],
     "evidence": [
-      "evidence/domain-baseline.json"
+      "evidence/build-baseline.json",
+      "evidence/build-strict.json",
+      "evidence/performance-strict.json"
     ],
     "status": "PARTIAL",
-    "limitation": "No before/after browser comparison",
+    "limitation": "Fewer bytes, no measured speed gain",
     "masterId": "J12"
   },
   {
@@ -248,11 +260,11 @@
       "E18"
     ],
     "evidence": [
-      "tests/components.test.tsx",
-      "evidence/units.json"
+      "evidence/chromium-languages.json",
+      "evidence/webkit-recovery.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Keyboard and automated checks only",
     "masterId": "J13"
   },
   {
@@ -336,15 +348,14 @@
       "web/Editor.tsx"
     ],
     "tests": [
-      "E20",
-      "E22"
+      "scripts/compare-editors.mjs"
     ],
     "evidence": [
-      "docs/decisions.md",
-      "tests/exercises.test.ts"
+      "evidence/editors.json",
+      "evidence/strict-units.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Editor comparison pending",
+    "status": "VERIFIED",
+    "limitation": "Local engineering evidence",
     "masterId": "J19"
   },
   {
@@ -356,14 +367,16 @@
       "vitest.config.ts"
     ],
     "tests": [
-      "E22"
+      "tests/browser/recovery.spec.ts",
+      "tests/api.test.ts"
     ],
     "evidence": [
-      "evidence/units.json",
-      "evidence/coverage.json"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/chromium-recovery.json"
     ],
-    "status": "PARTIAL",
-    "limitation": "Production browser and release evidence pending",
+    "status": "VERIFIED",
+    "limitation": "Local checks, hosted CI pending",
     "masterId": "J18"
   },
   {
@@ -377,11 +390,11 @@
       "E22"
     ],
     "evidence": [
-      "README.md",
-      "docs/status.md"
+      "evidence/checkout-strict.json",
+      "evidence/skilllab-final.pdf"
     ],
-    "status": "PARTIAL",
-    "limitation": "Local project only",
+    "status": "VERIFIED",
+    "limitation": "Local candidate only",
     "masterId": "J18"
   },
   {

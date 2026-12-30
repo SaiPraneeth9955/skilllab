@@ -1,0 +1,213 @@
+{
+  "source": "93975c6904a0e0c1d69e437727204f071ec72aa0 + working tree",
+  "inputs": {
+    "server/storage.ts": "481a1ef1a891b9e52ae46fc629fbf02f830243f938c05f003394b76f372e2337",
+    "web/Editor.tsx": "3b4ec94e8c12759375477952679d51a4860f4d30536fae407d28aac5453c061d",
+    "web/Workspace.tsx": "70e22f9624caf3df8994ecf0d8712506112e197d992af5a9cea627453cc3e1eb",
+    "web/Catalog.tsx": "960971ae3a5e656bbeb16ab6d7216f59a9e02453d9554b8c9ed5d7de680d318c",
+    "tests/components.test.tsx": "f65ce72604c13d74acccf745640d2923a280033169b650a1f9f9252a32826a06",
+    "web/main.tsx": "f29abed83dab02e594414c0564ab62256112cedd11b2ad947c9528dba6d80a80",
+    "tests/api.test.ts": "3fcdbf83b7b78876193f9916f50a3a9d428cad35c9934656f7f229d4d6e1b138",
+    "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+    "tests/browser/learning.spec.ts": "713bf3b736a3a17d87a61cafb40dfd4ace8f6b62f5af3d4f75f27d0cfbb9b9e4"
+  },
+  "test": ".local/test-results/browser.json",
+  "stats": {
+    "startTime": "2026-12-30T03:06:12.977Z",
+    "duration": 25618.765,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "name": "E06–15 · preview, feedback, progress and reset",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 4551
+    },
+    {
+      "name": "E18 · keyboard run and exit",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1305
+    },
+    {
+      "name": "E20 · active content rejected and opaque frame",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1460
+    },
+    {
+      "name": "E19 · 320px responsive and accessibility",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1988
+    },
+    {
+      "name": "E19 · 375px responsive and accessibility",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 2011
+    },
+    {
+      "name": "E19 · 768px responsive and accessibility",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1864
+    },
+    {
+      "name": "E19 · 1024px responsive and accessibility",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1930
+    },
+    {
+      "name": "E19 · 1440px responsive and accessibility",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1958
+    },
+    {
+      "name": "E19 · 1920px responsive and accessibility",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1910
+    },
+    {
+      "name": "E14 · return to the latest unfinished draft",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 3937
+    },
+    {
+      "name": "E20 · controlled event states",
+      "project": "firefox",
+      "status": "passed",
+      "duration": 1384
+    }
+  ],
+  "axe": [
+    {
+      "name": "E19 · 320px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+        "windowWidth": 320,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 36
+    },
+    {
+      "name": "E19 · 375px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+        "windowWidth": 375,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 36
+    },
+    {
+      "name": "E19 · 768px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+        "windowWidth": 768,
+        "windowHeight": 540,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 36
+    },
+    {
+      "name": "E19 · 1024px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+        "windowWidth": 1024,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 39
+    },
+    {
+      "name": "E19 · 1440px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 39
+    },
+    {
+      "name": "E19 · 1920px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+        "windowWidth": 1920,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 39
+    }
+  ]
+}

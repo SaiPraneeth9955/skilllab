@@ -18,14 +18,14 @@
     "requirement": "SkillLab independently runnable.",
     "procedure": "Exercise the product and inspect the JD matrix",
     "expected": "SkillLab independently runnable.",
-    "actual": "Source and component workflows implemented",
+    "actual": "Final independent build reproduced eight hashes and exercised a new database.",
     "evidence": [
-      "web/main.tsx",
-      "tests/components.test.tsx"
+      "evidence/checkout-final.json",
+      "evidence/build-accessible.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run full application"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Recheck changed runtime inputs"
   },
   {
     "id": "A03",
@@ -46,27 +46,30 @@
     "requirement": "All core learning workflows implemented.",
     "procedure": "Exercise the product and inspect the JD matrix",
     "expected": "All core learning workflows implemented.",
-    "actual": "Source and component workflows implemented",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "web/main.tsx",
-      "tests/components.test.tsx"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run full application"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "A05",
     "requirement": "Applicable JD requirements traced.",
     "procedure": "Exercise the product and inspect the JD matrix",
     "expected": "Applicable JD requirements traced.",
-    "actual": "21 competencies mapped against original PDF",
+    "actual": "21 JD entries mapped to source, evidence and limitations. 18 verified, two partial, one blocked.",
     "evidence": [
-      "docs/jd.json"
+      "docs/jd.json",
+      "docs/jd.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Complete runtime checks"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Complete open competencies before release"
   },
   {
     "id": "A06",
@@ -100,70 +103,73 @@
     "requirement": "Resource safeguards respected.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "Resource safeguards respected.",
-    "actual": "Preflight stopped workloads below reserve. Minimum observed 2864 MiB.",
+    "actual": "Approved design retained, memory guard deferred workloads below startup threshold.",
     "evidence": [
       "docs/runtime-resume.md",
       "scripts/preflight.mjs"
     ],
-    "commit": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
-    "status": "PARTIAL",
-    "remaining": "Require 6144 MiB before starting each intensive workload"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Keep preflight enabled"
   },
   {
     "id": "B03",
     "requirement": "Zero-cost architecture justified.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "Zero-cost architecture justified.",
-    "actual": "Free local stack chosen, shared tooling inspected, decisions provisional",
+    "actual": "Free local stack, two-editor comparison and working production build verified.",
     "evidence": [
       "docs/decisions.md",
-      "docs/preflight.md"
+      "evidence/editors.json",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run feasibility and compare editors"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on stack changes"
   },
   {
     "id": "B04",
     "requirement": "Dependency compatibility verified.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "Dependency compatibility verified.",
-    "actual": "Pinned packages installed and static checks passed",
+    "actual": "Fresh checkout installed pinned dependencies, reproduced eight asset hashes and saved a draft in a fresh database.",
     "evidence": [
-      "package-lock.json",
-      "docs/verification.md"
+      "evidence/checkout-strict.json",
+      "docs/operations.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Production build and clean install"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Recheck on runtime changes"
   },
   {
     "id": "B05",
     "requirement": "Architecture decisions documented.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "Architecture decisions documented.",
-    "actual": "Free local stack chosen, shared tooling inspected, decisions provisional",
+    "actual": "Free local stack, two-editor comparison and working production build verified.",
     "evidence": [
       "docs/decisions.md",
-      "docs/preflight.md"
+      "evidence/editors.json",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run feasibility and compare editors"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on stack changes"
   },
   {
     "id": "B06",
     "requirement": "Existing tooling reused appropriately.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "Existing tooling reused appropriately.",
-    "actual": "Free local stack chosen, shared tooling inspected, decisions provisional",
+    "actual": "Free local stack, two-editor comparison and working production build verified.",
     "evidence": [
       "docs/decisions.md",
-      "docs/preflight.md"
+      "evidence/editors.json",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run feasibility and compare editors"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on stack changes"
   },
   {
     "id": "B07",
@@ -215,13 +221,15 @@
     "requirement": "Previous portfolio UI comparison performed where accessible.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Previous portfolio UI comparison performed where accessible.",
-    "actual": "Seven READMEs and two representative screens inspected",
+    "actual": "Private comparison covered available documentation for seven projects and representative screens. Synthetic restoration matched all ten tables.",
     "evidence": [
-      "docs/parity.md"
+      "docs/parity.md",
+      "evidence/restore.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Compare final production experience"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Revisit when additional evidence becomes available"
   },
   {
     "id": "C03",
@@ -241,155 +249,171 @@
     "requirement": "Approved design implemented faithfully.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Approved design implemented faithfully.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Approved design, desktop and mobile captures, landmarks and production interaction checks reviewed.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "design/A.png",
+      "evidence/workspace-strict.png",
+      "evidence/chromium-375.png",
+      "evidence/devtools-languages.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on design changes"
   },
   {
     "id": "C05",
     "requirement": "Semantic HTML verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Semantic HTML verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Approved design, desktop and mobile captures, landmarks and production interaction checks reviewed.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "design/A.png",
+      "evidence/workspace-strict.png",
+      "evidence/chromium-375.png",
+      "evidence/devtools-languages.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on design changes"
   },
   {
     "id": "C06",
     "requirement": "Responsive CSS verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Responsive CSS verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Approved design, desktop and mobile captures, landmarks and production interaction checks reviewed.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "design/A.png",
+      "evidence/workspace-strict.png",
+      "evidence/chromium-375.png",
+      "evidence/devtools-languages.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on design changes"
   },
   {
     "id": "C07",
     "requirement": "React component architecture verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "React component architecture verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Approved design, desktop and mobile captures, landmarks and production interaction checks reviewed.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "design/A.png",
+      "evidence/workspace-strict.png",
+      "evidence/chromium-375.png",
+      "evidence/devtools-languages.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on design changes"
   },
   {
     "id": "C08",
     "requirement": "Interactive editor verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Interactive editor verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "C09",
     "requirement": "Preview verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Preview verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "C10",
     "requirement": "Exercise feedback verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Exercise feedback verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "C11",
     "requirement": "Loading and empty states verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Loading and empty states verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "C12",
     "requirement": "Error and recovery states verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Error and recovery states verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "C13",
     "requirement": "Keyboard workflows verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Keyboard workflows verified.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "Keyboard navigation, submission, dialog Escape and focus restoration checked.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/keyboard-final.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Retest on UI changes"
   },
   {
     "id": "C14",
     "requirement": "Accessibility inspection completed.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Accessibility inspection completed.",
-    "actual": "18 axe scans found no violations. Five previously failing tokens now pass. Some automated checks remain inconclusive.",
+    "actual": "Named group resolved the ARIA finding. No automated violations.",
     "evidence": [
-      "evidence/axe-first.json",
-      "evidence/chromium-split.json",
-      "evidence/devtools-split.json"
+      "evidence/keyboard-final.json",
+      "evidence/chromium-languages.json"
     ],
-    "commit": null,
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "PARTIAL",
-    "remaining": "Inspect incomplete results and keyboard experience"
+    "remaining": "Manual screen reader review of the isolated frame and completion symbol"
   },
   {
     "id": "C15",
@@ -411,42 +435,57 @@
     "requirement": "Chromium verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Chromium verified.",
-    "actual": "Chromium targeted checks passed and Firefox passed 16 cases on the split build.",
+    "actual": "21 distinct cases passed per engine across builds. Changed workflows were retested.",
     "evidence": [
-      "evidence/chromium-split.json",
-      "evidence/firefox-split.json"
+      "docs/runtime-resume.md",
+      "evidence/chromium-strict.json",
+      "evidence/webkit-strict.json",
+      "evidence/firefox-strict.json",
+      "evidence/chromium-recovery.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Retest affected editor and resume paths"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Run hosted suite after authorization"
   },
   {
     "id": "C17",
     "requirement": "Firefox verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Firefox verified.",
-    "actual": "Chromium targeted checks passed and Firefox passed 16 cases on the split build.",
+    "actual": "21 distinct cases passed per engine across builds. Changed workflows were retested.",
     "evidence": [
-      "evidence/chromium-split.json",
-      "evidence/firefox-split.json"
+      "docs/runtime-resume.md",
+      "evidence/chromium-strict.json",
+      "evidence/webkit-strict.json",
+      "evidence/firefox-strict.json",
+      "evidence/chromium-recovery.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Retest affected editor and resume paths"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Run hosted suite after authorization"
   },
   {
     "id": "C18",
     "requirement": "WebKit verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "WebKit verified.",
-    "actual": "WebKit passed 15 cases. Resume race reproduced.",
+    "actual": "21 distinct cases passed per engine across builds. Changed workflows were retested.",
     "evidence": [
-      "evidence/webkit-split.json",
-      "tests/browser/learning.spec.ts"
+      "docs/runtime-resume.md",
+      "evidence/chromium-strict.json",
+      "evidence/webkit-strict.json",
+      "evidence/firefox-strict.json",
+      "evidence/chromium-recovery.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Verify loading fix and new editor chunks"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Run hosted suite after authorization"
   },
   {
     "id": "D01",
@@ -495,28 +534,32 @@
     "requirement": "Draft persistence verified.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Draft persistence verified.",
-    "actual": "Local recovery and HTTP validation exercised, live DB and browser checks pending",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "evidence/units.json",
-      "tests/api.test.ts"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run integration and injected browser failures"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "D05",
     "requirement": "Draft recovery verified.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Draft recovery verified.",
-    "actual": "Local recovery and HTTP validation exercised, live DB and browser checks pending",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "evidence/units.json",
-      "tests/api.test.ts"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run integration and injected browser failures"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "D06",
@@ -567,28 +610,32 @@
     "requirement": "Failure injection completed.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Failure injection completed.",
-    "actual": "Local recovery and HTTP validation exercised, live DB and browser checks pending",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "evidence/units.json",
-      "tests/api.test.ts"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run integration and injected browser failures"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "D10",
     "requirement": "Recovery behavior verified.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Recovery behavior verified.",
-    "actual": "Local recovery and HTTP validation exercised, live DB and browser checks pending",
+    "actual": "Browser exercises, recovery, reload and fault injection passed across the recorded builds.",
     "evidence": [
-      "evidence/units.json",
-      "tests/api.test.ts"
+      "evidence/chromium-strict.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json",
+      "evidence/chromium-first.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run integration and injected browser failures"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Repeat on affected changes"
   },
   {
     "id": "D11",
@@ -609,152 +656,175 @@
     "requirement": "Independent clean-checkout verification completed.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Independent clean-checkout verification completed.",
-    "actual": "Clean install and startup deferred",
+    "actual": "Final independent build reproduced eight hashes and exercised a new database.",
     "evidence": [
-      "docs/operations.md"
+      "evidence/checkout-final.json",
+      "evidence/build-accessible.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Verify fresh checkout"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Recheck changed runtime inputs"
   },
   {
     "id": "E01",
     "requirement": "Baseline measured.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Baseline measured.",
-    "actual": "Seven cold production samples plus asset baseline collected.",
+    "actual": "Asset reduction and seven-run timing comparison recorded. Catalog median increased.",
     "evidence": [
+      "evidence/build-baseline.json",
+      "evidence/build-strict.json",
       "evidence/performance-split.json",
-      "evidence/build-baseline.json"
+      "evidence/performance-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Compare candidate and collect remaining browser metrics"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Profile the large workspace chunk"
   },
   {
     "id": "E02",
     "requirement": "Relevant bottlenecks identified.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Relevant bottlenecks identified.",
-    "actual": "Entry reduced from 880163 to 367017 bytes. Editor grew by 324 bytes.",
+    "actual": "Asset reduction and seven-run timing comparison recorded. Catalog median increased.",
     "evidence": [
       "evidence/build-baseline.json",
-      "evidence/build-split.json"
+      "evidence/build-strict.json",
+      "evidence/performance-split.json",
+      "evidence/performance-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Measure per-language editor bundle and compare timings"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Profile the large workspace chunk"
   },
   {
     "id": "E03",
     "requirement": "Optimization implemented.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Optimization implemented.",
-    "actual": "Entry reduced from 880163 to 367017 bytes. Editor grew by 324 bytes.",
+    "actual": "Asset reduction and seven-run timing comparison recorded. Catalog median increased.",
     "evidence": [
       "evidence/build-baseline.json",
-      "evidence/build-split.json"
+      "evidence/build-strict.json",
+      "evidence/performance-split.json",
+      "evidence/performance-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Measure per-language editor bundle and compare timings"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Profile the large workspace chunk"
   },
   {
     "id": "E04",
     "requirement": "Comparable post-optimization measurements captured.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Comparable post-optimization measurements captured.",
-    "actual": "Entry reduced from 880163 to 367017 bytes. Editor grew by 324 bytes.",
+    "actual": "Asset reduction and seven-run timing comparison recorded. Catalog median increased.",
     "evidence": [
       "evidence/build-baseline.json",
-      "evidence/build-split.json"
+      "evidence/build-strict.json",
+      "evidence/performance-split.json",
+      "evidence/performance-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Measure per-language editor bundle and compare timings"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Profile the large workspace chunk"
   },
   {
     "id": "E05",
     "requirement": "Lighthouse reports preserved.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Lighthouse reports preserved.",
-    "actual": "No production benchmark or trace collected",
+    "actual": "Lighthouse catalog report preserved with three scores of 100.",
     "evidence": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/lighthouse-strict.json",
+      "evidence/lighthouse.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Collect baseline, profile and compare optimizations"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Repeat on release changes"
   },
   {
     "id": "E06",
     "requirement": "React rendering inspected.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "React rendering inspected.",
-    "actual": "No production benchmark or trace collected",
+    "actual": "Instrumented React production build recorded five journeys of nine commits each.",
     "evidence": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/react-profile.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Collect baseline, profile and compare optimizations"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Recheck after rendering changes"
   },
   {
     "id": "E07",
     "requirement": "Editor responsiveness measured.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Editor responsiveness measured.",
-    "actual": "No production benchmark or trace collected",
+    "actual": "Five input samples and editor startup comparison recorded.",
     "evidence": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/devtools-strict.json",
+      "evidence/editors.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Collect baseline, profile and compare optimizations"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Repeat on editor changes"
   },
   {
     "id": "E08",
     "requirement": "Raw benchmark data preserved.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Raw benchmark data preserved.",
-    "actual": "Seven cold production samples plus asset baseline collected.",
+    "actual": "Asset reduction and seven-run timing comparison recorded. Catalog median increased.",
     "evidence": [
+      "evidence/build-baseline.json",
+      "evidence/build-strict.json",
       "evidence/performance-split.json",
-      "evidence/build-baseline.json"
+      "evidence/performance-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Compare candidate and collect remaining browser metrics"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Profile the large workspace chunk"
   },
   {
     "id": "E09",
     "requirement": "Negative findings disclosed.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Negative findings disclosed.",
-    "actual": "No production benchmark or trace collected",
+    "actual": "Asset reduction and seven-run timing comparison recorded. Catalog median increased.",
     "evidence": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/build-baseline.json",
+      "evidence/build-strict.json",
+      "evidence/performance-split.json",
+      "evidence/performance-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Collect baseline, profile and compare optimizations"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Profile the large workspace chunk"
   },
   {
     "id": "E10",
     "requirement": "Performance limitations documented.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Performance limitations documented.",
-    "actual": "Node-only validation and preview baseline measured",
+    "actual": "Asset reduction and seven-run timing comparison recorded. Catalog median increased.",
     "evidence": [
-      "evidence/domain-baseline.json"
+      "evidence/build-baseline.json",
+      "evidence/build-strict.json",
+      "evidence/performance-split.json",
+      "evidence/performance-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "793dd117032758e4ba7f4813e0a7fa9101eb10cf",
-    "status": "PARTIAL",
-    "remaining": "Measure production workload"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Profile the large workspace chunk"
   },
   {
     "id": "F01",
@@ -774,15 +844,15 @@
     "requirement": "Preview isolation verified.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Preview isolation verified.",
-    "actual": "Opaque sandbox and external network rejection exercised in three browsers.",
+    "actual": "Restricted input, sandbox and API regression checks passed.",
     "evidence": [
-      "evidence/chromium-first.json",
-      "evidence/firefox-split.json",
-      "evidence/webkit-split.json"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/webkit-languages.json"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Verify final asset set"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Recheck on security changes"
   },
   {
     "id": "F03",
@@ -803,81 +873,88 @@
     "requirement": "Input validation verified.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Input validation verified.",
-    "actual": "Bounded parser and HTTP fixtures passed",
+    "actual": "Restricted input, sandbox and API regression checks passed.",
     "evidence": [
-      "tests/exercises.test.ts",
-      "docs/threat-model.md"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/webkit-languages.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify browser, database and bundle boundaries"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Recheck on security changes"
   },
   {
     "id": "F05",
     "requirement": "Secret scan completed.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Secret scan completed.",
-    "actual": "Tracked text signatures and license inventory checked",
+    "actual": "Tracked signatures checked across history. Only disposable CI credential found and replaced.",
     "evidence": [
-      "evidence/inventory.json"
+      "evidence/history-review.json",
+      "evidence/inventory.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Inspect history and redistribution notices"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Refresh before publication"
   },
   {
     "id": "F06",
     "requirement": "Dependency audit completed.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Dependency audit completed.",
-    "actual": "npm audit reported zero known advisories",
+    "actual": "Current dependency audit found zero known advisories.",
     "evidence": [
-      "evidence/npm-audit.json"
+      "evidence/npm-audit-current.json",
+      "evidence/inventory.json"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "VERIFIED",
-    "remaining": "Repeat before release"
+    "remaining": "Refresh before publication"
   },
   {
     "id": "F07",
     "requirement": "License review completed.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "License review completed.",
-    "actual": "Tracked text signatures and license inventory checked",
+    "actual": "Inventory reviewed and both MIT notices located in the installed package README files.",
     "evidence": [
-      "evidence/inventory.json"
+      "evidence/history-review.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Inspect history and redistribution notices"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Recheck distribution notices on release"
   },
   {
     "id": "F08",
     "requirement": "Relevant security regression tests passed.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Relevant security regression tests passed.",
-    "actual": "Bounded parser and HTTP fixtures passed",
+    "actual": "Restricted input, sandbox and API regression checks passed.",
     "evidence": [
-      "tests/exercises.test.ts",
-      "docs/threat-model.md"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/webkit-languages.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify browser, database and bundle boundaries"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Recheck on security changes"
   },
   {
     "id": "F09",
     "requirement": "Material security findings resolved or explicitly blocked.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Material security findings resolved or explicitly blocked.",
-    "actual": "Bounded parser and HTTP fixtures passed",
+    "actual": "DevTools no longer reports the CSP violation. No known npm vulnerabilities at audit time.",
     "evidence": [
-      "tests/exercises.test.ts",
-      "docs/threat-model.md"
+      "evidence/devtools-strict.json",
+      "evidence/npm-audit-current.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Verify browser, database and bundle boundaries"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Refresh before release"
   },
   {
     "id": "G01",
@@ -897,392 +974,435 @@
     "requirement": "Lockfile committed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Lockfile committed.",
-    "actual": "Lockfile in local history on the earlier revision. Working tree changed.",
+    "actual": "Pinned lockfile, lint, typecheck, production build and 82 tests passed.",
     "evidence": [
-      "package-lock.json"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/checkout-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "93e1806",
-    "status": "PARTIAL",
-    "remaining": "Recheck the current working tree before release."
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Recheck changed inputs"
   },
   {
     "id": "G03",
     "requirement": "Lint checks passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Lint checks passed.",
-    "actual": "ESLint and strict TypeScript checks passed on the earlier revision. Working tree changed.",
+    "actual": "Pinned lockfile, lint, typecheck, production build and 82 tests passed.",
     "evidence": [
-      "docs/verification.md"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/checkout-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Recheck the current working tree before release."
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Recheck changed inputs"
   },
   {
     "id": "G04",
     "requirement": "Type checks passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Type checks passed.",
-    "actual": "ESLint and strict TypeScript checks passed on the earlier revision. Working tree changed.",
+    "actual": "Pinned lockfile, lint, typecheck, production build and 82 tests passed.",
     "evidence": [
-      "docs/verification.md"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/checkout-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Recheck the current working tree before release."
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Recheck changed inputs"
   },
   {
     "id": "G05",
     "requirement": "Production build passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Production build passed.",
-    "actual": "Split build succeeded. Subsequent resume and editor updates require rebuilding.",
+    "actual": "Final independent build reproduced eight hashes and exercised a new database.",
     "evidence": [
-      "evidence/build-split.json"
+      "evidence/checkout-final.json",
+      "evidence/build-accessible.json"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Rebuild new candidate"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Recheck changed runtime inputs"
   },
   {
     "id": "G06",
     "requirement": "Unit tests passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Unit tests passed.",
-    "actual": "Domain and regression tests passed",
+    "actual": "Pinned lockfile, lint, typecheck, production build and 82 tests passed.",
     "evidence": [
-      "evidence/units.json",
-      "evidence/coverage.json"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/checkout-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
     "status": "VERIFIED",
-    "remaining": "Revalidate after source changes"
+    "remaining": "Recheck changed inputs"
   },
   {
     "id": "G07",
     "requirement": "Integration tests passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Integration tests passed.",
-    "actual": "Three isolated PostgreSQL cases passed including session isolation, expiry, duplicate attempts and timestamp rollover.",
+    "actual": "Pinned lockfile, lint, typecheck, production build and 82 tests passed.",
     "evidence": [
-      "evidence/postgres-utc.json",
-      "tests/api.test.ts"
+      "evidence/strict-units.json",
+      "evidence/strict-api.json",
+      "evidence/checkout-strict.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
     "status": "VERIFIED",
-    "remaining": "Recheck on API changes"
+    "remaining": "Recheck changed inputs"
   },
   {
     "id": "G08",
     "requirement": "End-to-end tests passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "End-to-end tests passed.",
-    "actual": "WebKit passed 15 cases. Resume race reproduced.",
+    "actual": "21 distinct cases passed per engine across builds. Changed workflows were retested.",
     "evidence": [
-      "evidence/webkit-split.json",
-      "tests/browser/learning.spec.ts"
+      "docs/runtime-resume.md",
+      "evidence/chromium-strict.json",
+      "evidence/webkit-strict.json",
+      "evidence/firefox-strict.json",
+      "evidence/chromium-recovery.json",
+      "evidence/webkit-recovery.json",
+      "evidence/firefox-recovery.json"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Verify loading fix and new editor chunks"
+    "commit": "1f5ee29c4fa65b48ad09d7752865e2e488ab880e",
+    "status": "VERIFIED",
+    "remaining": "Run hosted suite after authorization"
   },
   {
     "id": "G09",
     "requirement": "CI configuration verified.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "CI configuration verified.",
-    "actual": "Workflow configuration present",
+    "actual": "Workflow parsed and local equivalents exercised.",
     "evidence": [
-      ".github/workflows/verify.yml"
+      ".github/workflows/verify.yml",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "PARTIAL",
-    "remaining": "Test disposable environment and authorized CI"
+    "remaining": "Hosted workflow requires publication"
   },
   {
     "id": "G10",
     "requirement": "Final working tree status recorded.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Final working tree status recorded.",
-    "actual": "Local delivery tree checked with git status --short on the earlier revision. Working tree changed.",
+    "actual": "Local release status recorded and checked at handover.",
     "evidence": [
       "docs/status.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Recheck the current working tree before release."
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Confirm clean working tree after documentation commit"
   },
   {
     "id": "H01",
     "requirement": "Comprehensive README completed.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Comprehensive README completed.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Documentation, checksums and limitations recorded for local candidate and historical reports.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Update before publication"
   },
   {
     "id": "H02",
     "requirement": "Architecture diagrams accurate.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Architecture diagrams accurate.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Architecture and relational diagrams, REST reference, setup and recovery checked against implementation.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "docs/api.md",
+      "docs/operations.md",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on interface changes"
   },
   {
     "id": "H03",
     "requirement": "ER diagram accurate.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "ER diagram accurate.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Architecture and relational diagrams, REST reference, setup and recovery checked against implementation.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "docs/api.md",
+      "docs/operations.md",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on interface changes"
   },
   {
     "id": "H04",
     "requirement": "API documentation accurate.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "API documentation accurate.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Architecture and relational diagrams, REST reference, setup and recovery checked against implementation.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "docs/api.md",
+      "docs/operations.md",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on interface changes"
   },
   {
     "id": "H05",
     "requirement": "Setup instructions independently verified.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Setup instructions independently verified.",
-    "actual": "Clean install and startup deferred",
+    "actual": "Final independent build reproduced eight hashes and exercised a new database.",
     "evidence": [
-      "docs/operations.md"
+      "evidence/checkout-final.json",
+      "evidence/build-accessible.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Verify fresh checkout"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Recheck changed runtime inputs"
   },
   {
     "id": "H06",
     "requirement": "Runbook completed.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Runbook completed.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Architecture and relational diagrams, REST reference, setup and recovery checked against implementation.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "docs/api.md",
+      "docs/operations.md",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on interface changes"
   },
   {
     "id": "H07",
     "requirement": "Troubleshooting completed.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Troubleshooting completed.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Architecture and relational diagrams, REST reference, setup and recovery checked against implementation.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "docs/api.md",
+      "docs/operations.md",
+      "evidence/checkout-strict.json"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on interface changes"
   },
   {
     "id": "H08",
     "requirement": "Actual screenshots captured.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Actual screenshots captured.",
-    "actual": "Production desktop, mobile and six responsive captures saved.",
+    "actual": "Final production screenshots and three rendered briefing pages inspected. Captioned video sampled and probed at 93.76 seconds.",
     "evidence": [
-      "evidence/workspace-split.png",
-      "evidence/chromium-375.png"
+      "evidence/final-08.png",
+      "evidence/skilllab-final.pdf",
+      "evidence/skilllab-final.mp4",
+      "evidence/final.srt",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Complete final release captures"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Refresh if the UI changes"
   },
   {
     "id": "H09",
     "requirement": "Technical PDF verified.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Technical PDF verified.",
-    "actual": "Required production captures unavailable",
+    "actual": "Final production screenshots and three rendered briefing pages inspected. Captioned video sampled and probed at 93.76 seconds.",
     "evidence": [
-      "docs/status.md"
+      "evidence/final-08.png",
+      "evidence/skilllab-final.pdf",
+      "evidence/skilllab-final.mp4",
+      "evidence/final.srt",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Generate from tested build"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Refresh if the UI changes"
   },
   {
     "id": "H10",
     "requirement": "Captioned demonstration video verified.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Captioned demonstration video verified.",
-    "actual": "Required production captures unavailable",
+    "actual": "Final production screenshots and three rendered briefing pages inspected. Captioned video sampled and probed at 93.76 seconds.",
     "evidence": [
-      "docs/status.md"
+      "evidence/final-08.png",
+      "evidence/skilllab-final.pdf",
+      "evidence/skilllab-final.mp4",
+      "evidence/final.srt",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Generate from tested build"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Refresh if the UI changes"
   },
   {
     "id": "H11",
     "requirement": "Evidence manifest completed.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Evidence manifest completed.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Documentation, checksums and limitations recorded for local candidate and historical reports.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Update before publication"
   },
   {
     "id": "H12",
     "requirement": "Important artifact checksums recorded.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Important artifact checksums recorded.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Documentation, checksums and limitations recorded for local candidate and historical reports.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Update before publication"
   },
   {
     "id": "H13",
     "requirement": "Current and historical evidence distinguished.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Current and historical evidence distinguished.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Documentation, checksums and limitations recorded for local candidate and historical reports.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Update before publication"
   },
   {
     "id": "H14",
     "requirement": "Limitations disclosed.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Limitations disclosed.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Documentation, checksums and limitations recorded for local candidate and historical reports.",
     "evidence": [
       "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Update before publication"
   },
   {
     "id": "I01",
     "requirement": "Previous flagship comparison completed where accessible.",
     "procedure": "Check release records and independent verification",
     "expected": "Previous flagship comparison completed where accessible.",
-    "actual": "Seven READMEs and two representative screens inspected",
+    "actual": "Private comparison covered available documentation for seven projects and representative screens. Synthetic restoration matched all ten tables.",
     "evidence": [
-      "docs/parity.md"
+      "docs/parity.md",
+      "evidence/restore.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Compare final production experience"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Revisit when additional evidence becomes available"
   },
   {
     "id": "I02",
     "requirement": "Material quality regressions addressed.",
     "procedure": "Check release records and independent verification",
     "expected": "Material quality regressions addressed.",
-    "actual": "Draft retry regression corrected",
+    "actual": "Resume, timestamp, contrast and CSP regressions corrected and tested.",
     "evidence": [
-      "tests/components.test.tsx"
+      "evidence/webkit-resume.json",
+      "evidence/strict-api.json",
+      "evidence/chromium-languages.json",
+      "evidence/devtools-strict.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Check remaining browser and DB behavior"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review changes"
   },
   {
     "id": "I03",
     "requirement": "JD traceability verified.",
     "procedure": "Check release records and independent verification",
     "expected": "JD traceability verified.",
-    "actual": "21 competencies mapped against original PDF",
+    "actual": "21 JD entries mapped to source, evidence and limitations. 18 verified, two partial, one blocked.",
     "evidence": [
-      "docs/jd.json"
+      "docs/jd.json",
+      "docs/jd.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Complete runtime checks"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Complete open competencies before release"
   },
   {
     "id": "I04",
     "requirement": "Résumé claims evidence-backed.",
     "procedure": "Check release records and independent verification",
     "expected": "Résumé claims evidence-backed.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Résumé and interview claims linked to local evidence.",
     "evidence": [
-      "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "docs/resume.md",
+      "docs/interview.md",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Refresh on release"
   },
   {
     "id": "I05",
     "requirement": "Interview guide accurate.",
     "procedure": "Check release records and independent verification",
     "expected": "Interview guide accurate.",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Résumé and interview claims linked to local evidence.",
     "evidence": [
-      "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "docs/resume.md",
+      "docs/interview.md",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Refresh on release"
   },
   {
     "id": "I06",
@@ -1367,14 +1487,14 @@
     "requirement": "Final handover completed.",
     "procedure": "Check release records and independent verification",
     "expected": "Final handover completed.",
-    "actual": "Local handover includes current limitations",
+    "actual": "Local handover records remaining limitations and candidate status.",
     "evidence": [
-      "docs/status.md",
-      "docs/acceptance.json"
+      "docs/handover.md",
+      "docs/status.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Complete independent final audit"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Update after release"
   },
   {
     "id": "X01",
@@ -1394,81 +1514,87 @@
     "requirement": "Compare historical quality and verify restoration",
     "procedure": "Inspect workflows, assets and restore a backup",
     "expected": "Compare historical quality and verify restoration",
-    "actual": "Seven projects reviewed at documentation level",
+    "actual": "Private comparison covered available documentation for seven projects and representative screens. Synthetic restoration matched all ten tables.",
     "evidence": [
-      "docs/parity.md"
+      "docs/parity.md",
+      "evidence/restore.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Inspect production assets and restoration"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Revisit when additional evidence becomes available"
   },
   {
     "id": "X03",
     "requirement": "Execute bounded architecture and editor feasibility",
     "procedure": "Measure libraries, browser, database and production build",
     "expected": "Execute bounded architecture and editor feasibility",
-    "actual": "Domain tests passed, resource threshold blocks intensive measurements",
+    "actual": "Free local stack, two-editor comparison and working production build verified.",
     "evidence": [
-      "tests/exercises.test.ts",
-      "docs/preflight.md"
+      "docs/decisions.md",
+      "evidence/editors.json",
+      "evidence/checkout-strict.json"
     ],
-    "commit": null,
-    "status": "PARTIAL",
-    "remaining": "Run editor, DB, browser and build probes"
+    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+    "status": "VERIFIED",
+    "remaining": "Review on stack changes"
   },
   {
     "id": "X04",
     "requirement": "Audit the original SmartED JD against 21 competencies",
     "procedure": "Read JD and match evidence to tests",
     "expected": "Audit the original SmartED JD against 21 competencies",
-    "actual": "21 competencies mapped against original PDF",
+    "actual": "21 JD entries mapped to source, evidence and limitations. 18 verified, two partial, one blocked.",
     "evidence": [
-      "docs/jd.json"
+      "docs/jd.json",
+      "docs/jd.md"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Complete runtime checks"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Complete open competencies before release"
   },
   {
     "id": "X05",
     "requirement": "Bind engineering claims to evidence and runtime",
     "procedure": "Compare checksums and tested revisions",
     "expected": "Bind engineering claims to evidence and runtime",
-    "actual": "Documentation and local evidence prepared",
+    "actual": "Current assets, final media and historical run identities recorded.",
     "evidence": [
-      "README.md",
-      "docs/verification.md",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "evidence/checkout-final.json",
+      "docs/runtime-resume.md"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Cross-check against running release and final media"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Check remote artifacts after publication"
   },
   {
     "id": "X06",
     "requirement": "Challenge final release evidence independently",
     "procedure": "Inspect raw reports and repeat invalidated checks",
     "expected": "Challenge final release evidence independently",
-    "actual": "Local handover includes current limitations",
+    "actual": "Independent checkout, asset hashes, direct evidence inspection and restoration completed.",
     "evidence": [
-      "docs/status.md",
-      "docs/acceptance.json"
+      "evidence/checkout-final.json",
+      "evidence/restore.json",
+      "evidence/manifest.json"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "PARTIAL",
-    "remaining": "Complete independent final audit"
+    "remaining": "Close outstanding manual accessibility and release checks"
   },
   {
     "id": "X07",
     "requirement": "Preserve prior approvals, work and resource safeguards",
     "procedure": "Check approval, preflight and ledger",
     "expected": "Preserve prior approvals, work and resource safeguards",
-    "actual": "Approved design preserved and resource safeguards applied",
+    "actual": "Approved design retained, memory guard deferred workloads below startup threshold.",
     "evidence": [
-      "docs/status.md"
+      "docs/runtime-resume.md",
+      "scripts/preflight.mjs"
     ],
-    "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "PARTIAL",
-    "remaining": "Resume after threshold passes"
+    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "status": "VERIFIED",
+    "remaining": "Keep preflight enabled"
   }
 ]

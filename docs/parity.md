@@ -15,8 +15,8 @@ Private search record covers seven README histories, local project instructions 
 7 | Scope. | Overview | [Overview](../README.md#overview) · documented
 8 | Non-goals. | Overview | [Overview](../README.md#overview) · documented
 9 | Key capabilities. | Overview | [Overview](../README.md#overview) · documented
-10 | Demonstration links. | Release | Blocked, pending runtime evidence
-11 | Screenshots. | Release | Blocked, pending runtime evidence
+10 | Demonstration links. | Release | [Local walkthrough](../evidence/skilllab-final.mp4) · public link pending
+11 | Screenshots. | Release | [Release](../README.md#release) · local evidence
 12 | User journeys. | Learning | [Learning](../README.md#learning) · documented
 13 | Learning content structure. | Learning | [Learning](../README.md#learning) · documented
 14 | System architecture. | Architecture | [Architecture](../README.md#architecture) · documented
@@ -43,24 +43,24 @@ Private search record covers seven README histories, local project instructions 
 35 | Environment configuration. | Setup | [Setup](../README.md#setup) · partial
 36 | Database setup. | Setup | [Setup](../README.md#setup) · partial
 37 | Running locally. | Setup | [Setup](../README.md#setup) · partial
-38 | Production build. | Setup | Blocked, pending runtime evidence
+38 | Production build. | Setup | [Setup](../README.md#setup) · local evidence
 39 | Testing strategy. | Verification | [Verification](../README.md#verification) · documented
 40 | Unit test evidence. | Verification | [Verification](../README.md#verification) · documented
 41 | Integration test evidence. | Verification | [Verification](../README.md#verification) · documented
-42 | End-to-end test evidence. | Verification | Blocked, pending runtime evidence
-43 | Cross-browser verification. | Verification | Blocked, pending runtime evidence
-44 | Responsive design verification. | Verification | Blocked, pending runtime evidence
+42 | End-to-end test evidence. | Verification | [Verification](../README.md#verification) · local evidence
+43 | Cross-browser verification. | Verification | [Verification](../README.md#verification) · local evidence
+44 | Responsive design verification. | Verification | [Verification](../README.md#verification) · local evidence
 45 | Accessibility. | Verification | [Verification](../README.md#verification) · partial
 46 | Security threat model. | Security | [Security](../README.md#security) · documented
 47 | Security audit results. | Security | [Security](../README.md#security) · partial
 48 | Performance methodology. | Performance | [Performance](../README.md#performance) · partial
-49 | Performance results. | Performance | Blocked, pending runtime evidence
+49 | Performance results. | Performance | [Performance](../README.md#performance) · local evidence
 50 | Benchmark limitations. | Performance | [Performance](../README.md#performance) · documented
 51 | CI/CD. | Release | [Release](../README.md#release) · partial
 52 | Deployment. | Release | Blocked, pending runtime evidence
 53 | Operational runbook. | Operations | [Operations](../README.md#operations) · partial
 54 | Troubleshooting. | Operations | [Operations](../README.md#operations) · partial
-55 | Reproducibility. | Operations | Blocked, pending runtime evidence
+55 | Reproducibility. | Operations | [Operations](../README.md#operations) · local evidence
 56 | Known limitations. | Release | [Release](../README.md#release) · documented
 57 | Future improvements. | Release | [Release](../README.md#release) · documented
 58 | License and third-party notices. | Release | [Release](../README.md#release) · partial

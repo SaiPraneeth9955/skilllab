@@ -1,7 +1,7 @@
 # Execution
 
-Local implementation and evidence review. Design A approved. The architecture is provisional pending measured editor feasibility and production verification. Publication requires authorization. The 106-gate ledger includes seven closure addendum gates.
+The application source is 5a5228f78d1d9a68f82faf3cb3906c283bc7570a. The earlier test commit 1f5ee29c4fa65b48ad09d7752865e2e488ab880e adds five recovery and counter cases. See [runtime verification](runtime-resume.md) for the tested revisions, measurements and limitations.
 
-Last local source check a48d454cb7a95403f9ab70c9df60e87e65af9200. Tested application code at 3428be2520c25c0a431e7daddbd8e800725c3847. Later inventory and CI changes did not affect the tested code. See [verification](verification.md) and [manifest](../evidence/manifest.json).
+The [acceptance ledger](acceptance.json) covers 106 gates. The [evidence manifest](../evidence/manifest.json) separates historical results from the current candidate. The independent checkout, restore drill, automated tests, production build, editor comparison and media checks are recorded locally.
 
-Current local work is recorded in [runtime verification](runtime-resume.md). The initial split build, UTC regression and PostgreSQL constraints passed. The WebKit resume race and per-language editor loading changes await a new build. Recheck `node scripts/preflight.mjs` before each heavy workload. Run the targeted catalog and editor tests after rebuilding. The [acceptance ledger](acceptance.json) tracks remaining verification. No publication authorization has been granted.
+Remaining work includes direct assistive technology review, release review and publication authorization. Historical README parity remains unverified. Publication and hosted checks require explicit authorization after release review.

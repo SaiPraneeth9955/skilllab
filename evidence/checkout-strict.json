@@ -1,0 +1,11 @@
+{
+  "source": "00201acaf96437808bf8663752b69bc86a207deb",
+  "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+  "migration": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
+  "assetsMatched": 8,
+  "clean": true,
+  "db": "fresh isolated database",
+  "result": "Migrated, previewed, submitted, saved and reloaded",
+  "browser": "161.0.8219.4",
+  "node": "v24.20.0"
+}

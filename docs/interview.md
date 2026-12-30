@@ -14,6 +14,6 @@
 
 **What did you measure?** The Node benchmark measures validation and preview serialization separately. A browser trace would include input, layout, paint and network timing. The editor is loaded through a lazy import. A production comparison is needed before claiming a speed improvement.
 
-**What did you test?** I used positive and negative fixtures, malformed input, duplicate and stale state, a simulated database outage and a component journey. The PostgreSQL, browser and clean-checkout tests are still pending. Local Git commits record the progression from requirements to domain rules, API and interface.
+**What did you test?** I used positive and negative fixtures, malformed input, duplicate and stale state, a simulated database outage and a component journey. PostgreSQL checks passed, the WebKit resume regression passed and the independent checkout reproduced the build. Local Git commits record the progression from requirements to domain rules, API and interface.
 
-**What would you improve?** Verify draft behavior across tabs and WebKit. Measure the startup cost of both editor candidates. Test restore from backup and collect screen-reader observations before making release claims.
+**What would you improve?** Collect screen-reader observations and inspect the remaining large workspace chunk. The browser timings show why lower transfer size alone cannot establish faster interaction.

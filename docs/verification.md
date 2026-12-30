@@ -8,7 +8,7 @@ Historical source a48d454cb7a95403f9ab70c9df60e87e65af9200. The domain, API and 
 - The lockfile includes MIT, Apache-2.0, ISC, BlueOak-1.0.0, BSD-2-Clause, BSD-3-Clause, CC0-1.0, CC-BY-4.0 and MPL-2.0. Axe tooling and caniuse-lite are development dependencies. Review redistribution notices against final assets before release.
 - Available memory remained below the 6144 MiB startup threshold. The production build, PostgreSQL tests, browser suite, editor comparison, independent installation, backup restoration, Lighthouse, performance traces and media artifacts remain pending. No production screenshots, accessibility certification or deployment claims.
 
-See [runtime verification](runtime-resume.md) for subsequent database, build, browser and production evidence. The earlier reports remain valid for their recorded revisions.
+See [runtime verification](runtime-resume.md) for subsequent database, build, browser and production evidence. The earlier reports remain valid for their recorded revisions. The current release candidate is documented in the runtime report.
 
 ## Domain baseline
 

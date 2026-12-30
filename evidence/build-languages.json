@@ -1,0 +1,60 @@
+{
+  "source": "93975c6904a0e0c1d69e437727204f071ec72aa0 + working tree",
+  "node": "v24.20.0",
+  "assets": [
+    {
+      "name": "dist-CbvF9JYW.js",
+      "bytes": 28851,
+      "gzip": 11741,
+      "sha256": "1b2c2a3e267115fc374ef59f7badc124a5b5875ad72dffc9d0bfc4ab778421d2"
+    },
+    {
+      "name": "dist-DD5BuriN.js",
+      "bytes": 87099,
+      "gzip": 34567,
+      "sha256": "d628cb519ffb625f93c0c95b035cfb001bd71f033bd7d8893918844f09f3f53e"
+    },
+    {
+      "name": "dist-yLb8_jEK.js",
+      "bytes": 28275,
+      "gzip": 12830,
+      "sha256": "13214483eb620d2b91f7ca246f97eef788728608785522ec57f78a704a7e7cd2"
+    },
+    {
+      "name": "Editor-QkbnTHrT.js",
+      "bytes": 406832,
+      "gzip": 132574,
+      "sha256": "adbe73e92862495d8442f9019a4da2615f09a2d9af0a1c13050a1b903c39969c"
+    },
+    {
+      "name": "index-COSp9EQS.js",
+      "bytes": 367057,
+      "gzip": 115041,
+      "sha256": "4db34aa11deffd7161da167e978a4b5be35a985ab5261795848b38558dfe1b5a"
+    },
+    {
+      "name": "index-CwULLLHO.css",
+      "bytes": 5280,
+      "gzip": 1903,
+      "sha256": "b6718f9bfd2a164eb019318d1048d57345ce833ad04b932bed4086aa6a4c91f0"
+    },
+    {
+      "name": "index-DcgTXDau.js",
+      "bytes": 27068,
+      "gzip": 8980,
+      "sha256": "8ef587aae8f1b80b76884c3075a39292d33089388fe06e61199937fb6175520b"
+    },
+    {
+      "name": "Workspace-B7XfX7Ga.js",
+      "bytes": 512577,
+      "gzip": 144892,
+      "sha256": "61223e59d85f61658c6f60dd6970c5cbb72c0073002c314d1e204a791c0b9676"
+    }
+  ],
+  "command": "tsc -p tsconfig.server.json && vite build",
+  "vite": "7.3.8",
+  "warnings": [
+    "Rollup removed two misplaced pure annotations in Zod",
+    "Chunks exceed 500 kB"
+  ]
+}

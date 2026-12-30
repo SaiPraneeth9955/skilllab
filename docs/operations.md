@@ -37,6 +37,6 @@ pg_restore --exit-on-error -d skilllab_restore_check .local/skilllab.backup
 psql -d skilllab_restore_check -c "SELECT count(*) FROM attempts"
 ```
 
-Compare all table counts and verify a known guest's progress and drafts in the isolated restore. Protect the archive as learner data. The local Windows binary bundle does not include pg_dump or pg_restore. Restoration is pending verification.
+Compare all table counts and verify a known guest's progress and drafts in the isolated restore. Protect the archive as learner data. The local Windows binary bundle does not include pg_dump or pg_restore. A separate [logical restore drill](../evidence/restore.json) used a JSON snapshot of synthetic records. All ten tables matched in a fresh database, and the application read the restored draft and progress. The pg_dump and pg_restore commands remain untested.
 
-Stop the local cluster with pwsh -NoProfile -File scripts/local-postgres.ps1 -Stop. Use the same -Bin path when reusing a PostgreSQL installation. A fresh checkout should use npm ci and fresh isolated databases, followed by the same commands. The CI workflow provisions a disposable PostgreSQL service.
+Stop the local cluster with pwsh -NoProfile -File scripts/local-postgres.ps1 -Stop. Use the same -Bin path when reusing a PostgreSQL installation. The [independent checkout](../evidence/checkout.json) used npm ci, an isolated fresh database and the production build. Use a visible checkout directory. Express can reject the index file when the absolute path contains a hidden folder such as .local. The CI workflow provisions a disposable PostgreSQL service.

@@ -5,10 +5,18 @@ import { resolve, dirname } from "node:path";
 const read = (path) => readFileSync(path, "utf8");
 const json = (path) => JSON.parse(read(path));
 const hash = (path) =>
-  createHash("sha256").update(readFileSync(path)).digest("hex");
+  createHash("sha256")
+    .update(
+      path.endsWith(".json")
+        ? readFileSync(path, "utf8").replaceAll("\r\n", "\n")
+        : readFileSync(path),
+    )
+    .digest("hex");
 const inventory = json("evidence/inventory.json");
 const baseline = json("evidence/domain-baseline.json");
-const tests = json("evidence/units.json");
+const tests = json("evidence/strict-units.json");
+const api = json("evidence/strict-api.json");
+const checkout = json("evidence/checkout-final.json");
 const ledger = json("docs/acceptance.json");
 const jd = json("docs/jd.json");
 const files = [
@@ -44,6 +52,7 @@ const docs = [
   "docs/jd.md",
 ];
 const missing = [];
+for (const path of docs) if (!files.includes(path)) files.push(path);
 for (const path of docs) {
   const content = read(path);
   for (const [, href] of content.matchAll(/\]\(([^)]+)\)/g)) {
@@ -64,7 +73,10 @@ for (const item of [...ledger, ...jd])
       missing.push(path);
 if (missing.length)
   throw new Error("Missing references: " + missing.join(", "));
-if (inventory.migration !== hash("db/001.sql"))
+if (
+  checkout.lock !== hash("package-lock.json") ||
+  inventory.migration !== hash("db/001.sql")
+)
   throw new Error("Migration changed.");
 const counts = ledger.reduce((result, item) => {
   result[item.status] = (result[item.status] ?? 0) + 1;
@@ -74,44 +86,50 @@ const manifest = {
   source: execFileSync("git", ["rev-parse", "HEAD"], {
     encoding: "utf8",
   }).trim(),
-  scope: "Local evidence only. No final production runtime verified.",
+  scope: "Local production candidate. Public release pending.",
   node: inventory.node,
   lock: hash("package-lock.json"),
   inventoryLock: inventory.lock,
   inventoryMatches: inventory.lock === hash("package-lock.json"),
   runtime: {
-    build: "evidence/build-split.json",
-    database: "evidence/postgres-utc.json",
+    source: checkout.source,
+    build: "evidence/build-accessible.json",
+    checkout: "evidence/checkout-final.json",
+    database: "evidence/strict-api.json",
     browser: [
-      "evidence/chromium-split.json",
-      "evidence/firefox-split.json",
-      "evidence/webkit-split.json",
+      "evidence/keyboard-final.json",
+      "evidence/chromium-strict.json",
+      "evidence/firefox-strict.json",
+      "evidence/webkit-strict.json",
     ],
     classification:
-      "Historical split build. Resume and editor changes require verification.",
+      "Cumulative browser checks. Final semantic change verified with keyboard, axe and clean build.",
+    mediaSource: checkout.source,
+    mediaStatus:
+      "Current capture and briefing. Earlier media retained for comparison.",
   },
   migration: inventory.migration,
   tests: {
-    source: "3428be2520c25c0a431e7daddbd8e800725c3847",
+    source: "00201acaf96437808bf8663752b69bc86a207deb",
     fixture: "tests/*.test.ts and tests/components.test.tsx",
     command:
-      "node --max-old-space-size=320 node_modules/vitest/vitest.mjs run --maxWorkers=1 --coverage --reporter=default --reporter=json --outputFile.json=evidence/units.json",
-    passed: tests.numPassedTests,
-    failed: tests.numFailedTests,
-    skipped: tests.numPendingTests,
+      "npm run test:coverage with isolated PostgreSQL, run as separate component/domain and API suites",
+    passed: tests.stats.passed + api.stats.passed,
+    failed: tests.stats.failed + api.stats.failed,
+    skipped: tests.stats.skipped + api.stats.skipped,
     classification:
-      "Historically valid for unchanged application inputs. Local paths normalized.",
+      "Verified before the final semantic role change. Historical unit records retained.",
   },
   benchmark: {
     source: baseline.commit,
+    production: "evidence/performance-strict.json",
     configuration: baseline.configuration,
     classification:
-      "Historical Node baseline. Requires production measurement.",
+      "Historical Node baseline and browser timings before the final semantic role change.",
   },
   audit: {
-    source: "93e1806",
-    classification:
-      "Historical audit. Recheck the current lockfile before release.",
+    source: inventory.commit,
+    classification: "Current lockfile, evidence/npm-audit-current.json.",
   },
   inventory: {
     source: inventory.commit,
@@ -130,6 +148,6 @@ console.log(
   counts,
   ledger.length,
   jd.length,
-  tests.numPassedTests,
-  tests.numPendingTests,
+  manifest.tests.passed,
+  manifest.tests.skipped,
 );

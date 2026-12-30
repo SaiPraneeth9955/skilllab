@@ -1,0 +1,402 @@
+{
+  "source": "93975c6904a0e0c1d69e437727204f071ec72aa0 + working tree",
+  "inputs": {
+    "server/storage.ts": "481a1ef1a891b9e52ae46fc629fbf02f830243f938c05f003394b76f372e2337",
+    "web/Editor.tsx": "3b4ec94e8c12759375477952679d51a4860f4d30536fae407d28aac5453c061d",
+    "web/Workspace.tsx": "70e22f9624caf3df8994ecf0d8712506112e197d992af5a9cea627453cc3e1eb",
+    "web/Catalog.tsx": "2242fcc3d62023a9c1234e994bf903781a4d2ac06743c35edab921506b23c2bd",
+    "tests/components.test.tsx": "f65ce72604c13d74acccf745640d2923a280033169b650a1f9f9252a32826a06",
+    "web/main.tsx": "f29abed83dab02e594414c0564ab62256112cedd11b2ad947c9528dba6d80a80",
+    "tests/api.test.ts": "3fcdbf83b7b78876193f9916f50a3a9d428cad35c9934656f7f229d4d6e1b138",
+    "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+    "tests/browser/learning.spec.ts": "713bf3b736a3a17d87a61cafb40dfd4ace8f6b62f5af3d4f75f27d0cfbb9b9e4"
+  },
+  "test": ".local/strict-units.json",
+  "stats": {
+    "passed": 76,
+    "skipped": 0,
+    "failed": 0
+  },
+  "cases": [
+    {
+      "name": "Catalog waits for progress before offering the saved exercise",
+      "status": "passed",
+      "duration": 46.695000000000164
+    },
+    {
+      "name": "Catalog combines search and filtering and restores results",
+      "status": "passed",
+      "duration": 71.61430000000018
+    },
+    {
+      "name": "Draft recovery retries the server read after a failed initial request",
+      "status": "passed",
+      "duration": 18.508900000000267
+    },
+    {
+      "name": "Draft recovery displays a local write failure",
+      "status": "passed",
+      "duration": 13.932299999999941
+    },
+    {
+      "name": "Draft recovery reports and recovers corrupt data",
+      "status": "passed",
+      "duration": 6.952800000000025
+    },
+    {
+      "name": "Practice shows a preview, an unsuccessful check and a hint before accepting a solution",
+      "status": "passed",
+      "duration": 391.20679999999993
+    },
+    {
+      "name": "E08–11: practice rules landmarks starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 7.061399999999935
+    },
+    {
+      "name": "E08–11: practice rules lists starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 0.689899999999966
+    },
+    {
+      "name": "E08–11: practice rules labels starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 1.2975999999999885
+    },
+    {
+      "name": "E08–11: practice rules buttons starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 0.4823000000000093
+    },
+    {
+      "name": "E08–11: practice rules selectors starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 4.18119999999999
+    },
+    {
+      "name": "E08–11: practice rules toolbar starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 1.6178999999999633
+    },
+    {
+      "name": "E08–11: practice rules grid starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 1.5148000000000366
+    },
+    {
+      "name": "E08–11: practice rules responsive starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 0.758899999999926
+    },
+    {
+      "name": "E08–11: practice rules functions starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 4.411500000000046
+    },
+    {
+      "name": "E08–11: practice rules arrays starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 1.0540000000000873
+    },
+    {
+      "name": "E08–11: practice rules dom starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 0.5865000000000009
+    },
+    {
+      "name": "E08–11: practice rules events starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 1.150000000000091
+    },
+    {
+      "name": "E08–11: practice rules counter starter fails and a solution passes repeatedly",
+      "status": "passed",
+      "duration": 1.6482999999999493
+    },
+    {
+      "name": "E08–11: practice rules accepts equivalent syntax and rejects overridden or unrelated declarations",
+      "status": "passed",
+      "duration": 1.358000000000061
+    },
+    {
+      "name": "E08–11: practice rules reports partial progress for the toolbar",
+      "status": "passed",
+      "duration": 0.24630000000001928
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <img src=\"https://example.invalid/\">",
+      "status": "passed",
+      "duration": 0.9189000000000078
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <a href=\"/\">Go</a>",
+      "status": "passed",
+      "duration": 0.6516000000000304
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <script>1</script>",
+      "status": "passed",
+      "duration": 0.5809000000000424
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <button onclick=\"x()\">Hi</button>",
+      "status": "passed",
+      "duration": 0.2701999999999316
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <form action=\"/\"></form>",
+      "status": "passed",
+      "duration": 0.26490000000001146
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <iframe></iframe>",
+      "status": "passed",
+      "duration": 0.3527000000000271
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <svg></svg>",
+      "status": "passed",
+      "duration": 0.5779999999999745
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <base href=\"/\">",
+      "status": "passed",
+      "duration": 0.20259999999996126
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <meta http-equiv=\"refresh\">",
+      "status": "passed",
+      "duration": 0.2300999999999931
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <p><b>",
+      "status": "passed",
+      "duration": 0.2779999999999063
+    },
+    {
+      "name": "E20: constrained execution rejects unsafe or broken HTML <p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p><p>",
+      "status": "passed",
+      "duration": 0.8738999999999351
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported CSS @import \"https://example.invalid\";",
+      "status": "passed",
+      "duration": 0.19709999999997763
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported CSS .toolbar{background:url(/)}",
+      "status": "passed",
+      "duration": 0.40020000000004075
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported CSS .toolbar{color:red}</style>",
+      "status": "passed",
+      "duration": 0.11869999999998981
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported CSS .toolbar{display:flex!important}",
+      "status": "passed",
+      "duration": 0.18650000000002365
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported CSS .toolbar{gap:broken}",
+      "status": "passed",
+      "duration": 3.5499999999999545
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported CSS .toolbar{gap:16px",
+      "status": "passed",
+      "duration": 0.1250999999999749
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported CSS * {display:none}",
+      "status": "passed",
+      "duration": 0.24210000000005039
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS while(true){}",
+      "status": "passed",
+      "duration": 0.28730000000007294
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS n => fetch(n)",
+      "status": "passed",
+      "duration": 0.1674000000000433
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS n => n.constructor",
+      "status": "passed",
+      "duration": 0.17430000000001655
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS n => window",
+      "status": "passed",
+      "duration": 0.1329999999999245
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS n => n * 2; alert(0)",
+      "status": "passed",
+      "duration": 0.17709999999999582
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS n => n ** 2",
+      "status": "passed",
+      "duration": 0.1534000000000333
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS n => n / 0",
+      "status": "passed",
+      "duration": 0.18849999999997635
+    },
+    {
+      "name": "E20: constrained execution rejects unsupported JS xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "status": "passed",
+      "duration": 0.7433999999999514
+    },
+    {
+      "name": "E20: constrained execution renders escaped text and blocks capabilities",
+      "status": "passed",
+      "duration": 0.920099999999934
+    },
+    {
+      "name": "E20: constrained execution simulates event outcomes on a finite state",
+      "status": "passed",
+      "duration": 0.6365999999999303
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks functions with x => x - (0 - x)",
+      "status": "passed",
+      "duration": 0.2686999999999671
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks functions with x => x / 0.5",
+      "status": "passed",
+      "duration": 0.18370000000004438
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks functions with x => x + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1",
+      "status": "passed",
+      "duration": 0.17409999999995307
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks functions with x => 1000001",
+      "status": "passed",
+      "duration": 0.1311000000000604
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks arrays with xs => xs.filter(n => 0 < n)",
+      "status": "passed",
+      "duration": 0.20210000000008677
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks arrays with xs => xs.filter(n => 0 <= n)",
+      "status": "passed",
+      "duration": 0.18910000000005311
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks arrays with xs => xs.filter(n => n === 0)",
+      "status": "passed",
+      "duration": 0.1734000000000151
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks arrays with xs => xs.map(n => n)",
+      "status": "passed",
+      "duration": 0.15570000000002437
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks arrays with xs => xs.filter(n => n)",
+      "status": "passed",
+      "duration": 0.13419999999996435
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks dom with label.innerHTML = \"Ready\"",
+      "status": "passed",
+      "duration": 0.12520000000006348
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks events with button.addEventListener(\"click\",() => count++)",
+      "status": "passed",
+      "duration": 0.2300999999999931
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks events with button.addEventListener(\"keyup\",() => count++)",
+      "status": "passed",
+      "duration": 0.15629999999998745
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks events with button.addEventListener(\"click\",() => {count++;count++;})",
+      "status": "passed",
+      "duration": 0.2059999999999036
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks events with button.addEventListener(\"click\",() => count--)",
+      "status": "passed",
+      "duration": 0.20209999999997308
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks events with button.addEventListener(\"click\",() => count = 1)",
+      "status": "passed",
+      "duration": 0.16830000000004475
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks counter with <button id=\"add\" type=\"button\">Add</button><output id=\"total\">0</output>\n---\n#add { color: #0055aa }\n---\nadd.addEventListener(\"click\", () => total.textContent = String(total.textContent) + 1)",
+      "status": "passed",
+      "duration": 0.5126999999999953
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks counter with <button id=\"add\" type=\"button\">Add</button><output id=\"total\">0</output>\n---\n#add { color: #0055aa }\n---\nadd.addEventListener(\"click\", () => total.value = Number(total.textContent) + 1)",
+      "status": "passed",
+      "duration": 0.5177999999999656
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter checks counter with <button>Count</button>",
+      "status": "passed",
+      "duration": 0.09169999999994616
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter rejects malformed HTML, duplicate ids, unsupported attributes and excessive elements",
+      "status": "passed",
+      "duration": 1.5904999999999063
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter bounds CSS rules and tracks",
+      "status": "passed",
+      "duration": 1.4202999999999975
+    },
+    {
+      "name": "Boundary inputs for the practice interpreter handles unknown ids and bounded clicks",
+      "status": "passed",
+      "duration": 0.5053000000000338
+    },
+    {
+      "name": "E12, E14: path completion counts unique in-path completions, not attempts",
+      "status": "passed",
+      "duration": 2.202799999999968
+    },
+    {
+      "name": "E12, E14: path completion handles empty and finished paths",
+      "status": "passed",
+      "duration": 0.22759999999999536
+    },
+    {
+      "name": "E13, E17: draft recovery recovers valid data and rejects malformed, misplaced or obsolete records",
+      "status": "passed",
+      "duration": 2.262900000000002
+    },
+    {
+      "name": "E13, E17: draft recovery preserves offline edits and detects concurrent writes",
+      "status": "passed",
+      "duration": 0.3405999999999949
+    },
+    {
+      "name": "maps every lesson to a module and unique id",
+      "status": "passed",
+      "duration": 0.5340999999999667
+    },
+    {
+      "name": "keeps a divergent record when the clean local copy has the same revision",
+      "status": "passed",
+      "duration": 0.12739999999996598
+    }
+  ]
+}

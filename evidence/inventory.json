@@ -1,6 +1,6 @@
 {
-  "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-  "lock": "18db0a5a5469981bb499bb1c087f6120971ccbc70ef4980b1af5272165d1073e",
+  "commit": "00201acaf96437808bf8663752b69bc86a207deb",
+  "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
   "migration": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
   "node": "v24.20.0",
   "inventory": [
@@ -2984,7 +2984,7 @@
     "BSD-3-Clause": 4,
     "CC0-1.0": 1
   },
-  "tracked": 55,
+  "tracked": 96,
   "suspicious": [],
   "scope": "Tracked text source, documentation and configuration. Signature scan only, excludes history and generated evidence."
 }
