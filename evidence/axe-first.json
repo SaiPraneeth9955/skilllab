@@ -1,0 +1,193 @@
+[
+  {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#116677",
+              "bgColor": "#233942",
+              "contrastRatio": 1.83,
+              "fontSize": "12.0pt (16px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"cm-line cm-activeLine\">.<span class=\"ͼj\">toolbar</span> {</div>",
+                "target": [
+                  ".cm-activeLine"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 1.83 (foreground color: #116677, background color: #233942, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"ͼj\">toolbar</span>",
+        "target": [
+          ".ͼj"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.83 (foreground color: #116677, background color: #233942, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#221199",
+              "bgColor": "#17272e",
+              "contrastRatio": 1.17,
+              "fontSize": "12.0pt (16px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"cm-editor ͼ1 ͼ3 ͼ4 ͼo\">",
+                "target": [
+                  ".cm-editor"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 1.17 (foreground color: #221199, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"ͼc\">flex</span>",
+        "target": [
+          ".cm-line:nth-child(2) > .ͼc"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.17 (foreground color: #221199, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#116644",
+              "bgColor": "#17272e",
+              "contrastRatio": 2.2,
+              "fontSize": "12.0pt (16px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"cm-editor ͼ1 ͼ3 ͼ4 ͼo\">",
+                "target": [
+                  ".cm-editor"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.2 (foreground color: #116644, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"ͼd\">12</span>",
+        "target": [
+          ".ͼd"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.2 (foreground color: #116644, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#770088",
+              "bgColor": "#17272e",
+              "contrastRatio": 1.56,
+              "fontSize": "12.0pt (16px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"cm-editor ͼ1 ͼ3 ͼ4 ͼo\">",
+                "target": [
+                  ".cm-editor"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 1.56 (foreground color: #770088, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"ͼb\">px</span>",
+        "target": [
+          ".ͼb"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.56 (foreground color: #770088, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#221199",
+              "bgColor": "#17272e",
+              "contrastRatio": 1.17,
+              "fontSize": "12.0pt (16px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div class=\"cm-editor ͼ1 ͼ3 ͼ4 ͼo\">",
+                "target": [
+                  ".cm-editor"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 1.17 (foreground color: #221199, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span class=\"ͼc\">center</span>",
+        "target": [
+          ".cm-line:nth-child(4) > .ͼc"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.17 (foreground color: #221199, background color: #17272e, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+    ]
+  }
+]

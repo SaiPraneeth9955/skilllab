@@ -1,0 +1,452 @@
+{
+  "source": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
+  "scope": "Local evidence only. No final production runtime verified.",
+  "node": "v24.20.0",
+  "lock": "18db0a5a5469981bb499bb1c087f6120971ccbc70ef4980b1af5272165d1073e",
+  "migration": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
+  "tests": {
+    "source": "3428be2520c25c0a431e7daddbd8e800725c3847",
+    "fixture": "tests/*.test.ts and tests/components.test.tsx",
+    "command": "node --max-old-space-size=320 node_modules/vitest/vitest.mjs run --maxWorkers=1 --coverage --reporter=default --reporter=json --outputFile.json=evidence/units.json",
+    "passed": 78,
+    "failed": 0,
+    "skipped": 3,
+    "classification": "Historically valid for unchanged application inputs. Local paths normalized."
+  },
+  "benchmark": {
+    "source": "793dd117032758e4ba7f4813e0a7fa9101eb10cf",
+    "configuration": {
+      "warmup": 10,
+      "batches": 25,
+      "operations": 10,
+      "css": ".toolbar { display: flex; gap: 16px; }"
+    },
+    "classification": "Historical Node baseline. Requires production measurement."
+  },
+  "audit": {
+    "source": "93e1806",
+    "classification": "Historically valid for the same lockfile. Repeat for release."
+  },
+  "inventory": {
+    "source": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
+    "classification": "Requires targeted re-verification after documentation changes."
+  },
+  "files": {
+    "README.md": "f3e92686977a5aad1ae351ff943e4b6e50c0d0bb3209c3efb3c3fc11ac48b240",
+    "package-lock.json": "18db0a5a5469981bb499bb1c087f6120971ccbc70ef4980b1af5272165d1073e",
+    "db/001.sql": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
+    "design/A.png": "03b99817ab546d67092df51e81ac34f5d8ac43016093d07612e80eab1cc95636",
+    "design/B.png": "e01d86bcf0ece851f833f846acf2e45b38c936d7e0251c9cf5f1691cd5a08ee5",
+    "design/C.png": "96f8f386fe26c9598b67f98a5a82d55a54d51416b3d78c660d02e8a4ab79af39",
+    "docs/acceptance.json": "f76719189e7afd811c9b062bb174efc834cb3dea58a84d3859b594035f6dfe56",
+    "docs/jd.json": "f788698bca034af86f6e098ea7508d4e9b0667163293aa8842bdec9622b67f9e",
+    "evidence/units.json": "76d39401b88ddcf28086a66c7aa48b44640677b11527abdb06174c0b0f033cd9",
+    "evidence/coverage.json": "86eb306726b80b9dc7db9014b9555bf4f1c8b0352a53c38f8aeea27644cbaa50",
+    "evidence/npm-audit.json": "39173d13793780e33e39483f2321de4d63e8417e3cb144775454ea03b8132520",
+    "evidence/domain-baseline.json": "0226658904115ddb8399879531e79fc0d44058eada6ee0ab583326584f79fe35",
+    "evidence/inventory.json": "c8de7e6c7aae5be16eb434448747fcec566e54578f1f124e2d9ae6e320f62881"
+  },
+  "counts": {
+    "VERIFIED": 18,
+    "PARTIAL": 60,
+    "BLOCKED": 28
+  },
+  "gates": {
+    "A01": [
+      "README.md",
+      "docs/resume.md"
+    ],
+    "A02": [
+      "web/main.tsx",
+      "tests/components.test.tsx"
+    ],
+    "A03": [
+      "domain/content.ts",
+      "tests/exercises.test.ts"
+    ],
+    "A04": [
+      "web/main.tsx",
+      "tests/components.test.tsx"
+    ],
+    "A05": [
+      "docs/jd.json"
+    ],
+    "A06": [
+      "README.md",
+      "docs/resume.md"
+    ],
+    "B01": [
+      "docs/preflight.md"
+    ],
+    "B02": [
+      "docs/preflight.md",
+      "scripts/preflight.mjs"
+    ],
+    "B03": [
+      "docs/decisions.md",
+      "docs/preflight.md"
+    ],
+    "B04": [
+      "package-lock.json",
+      "docs/verification.md"
+    ],
+    "B05": [
+      "docs/decisions.md",
+      "docs/preflight.md"
+    ],
+    "B06": [
+      "docs/decisions.md",
+      "docs/preflight.md"
+    ],
+    "B07": [
+      "tests/api.test.ts",
+      "db/001.sql"
+    ],
+    "B08": [
+      "tests/api.test.ts"
+    ],
+    "C01": [
+      "design/A.png",
+      "design/B.png",
+      "design/C.png"
+    ],
+    "C02": [
+      "docs/parity.md"
+    ],
+    "C03": [
+      "docs/decisions.md"
+    ],
+    "C04": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C05": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C06": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C07": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C08": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C09": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C10": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C11": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C12": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C13": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C14": [
+      "web/Workspace.tsx",
+      "tests/components.test.tsx"
+    ],
+    "C15": [
+      "tests/browser/learning.spec.ts"
+    ],
+    "C16": [
+      "tests/browser/learning.spec.ts"
+    ],
+    "C17": [
+      "tests/browser/learning.spec.ts"
+    ],
+    "C18": [
+      "tests/browser/learning.spec.ts"
+    ],
+    "D01": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "D02": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "D03": [
+      "tests/api.test.ts",
+      "db/001.sql"
+    ],
+    "D04": [
+      "evidence/units.json",
+      "tests/api.test.ts"
+    ],
+    "D05": [
+      "evidence/units.json",
+      "tests/api.test.ts"
+    ],
+    "D06": [
+      "evidence/units.json",
+      "tests/api.test.ts"
+    ],
+    "D07": [
+      "tests/api.test.ts",
+      "db/001.sql"
+    ],
+    "D08": [
+      "tests/api.test.ts",
+      "db/001.sql"
+    ],
+    "D09": [
+      "evidence/units.json",
+      "tests/api.test.ts"
+    ],
+    "D10": [
+      "evidence/units.json",
+      "tests/api.test.ts"
+    ],
+    "D11": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "D12": [
+      "docs/operations.md"
+    ],
+    "E01": [
+      "evidence/domain-baseline.json"
+    ],
+    "E02": [
+      "docs/verification.md",
+      "scripts/bench.ts"
+    ],
+    "E03": [
+      "docs/verification.md",
+      "scripts/bench.ts"
+    ],
+    "E04": [
+      "docs/verification.md",
+      "scripts/bench.ts"
+    ],
+    "E05": [
+      "docs/verification.md",
+      "scripts/bench.ts"
+    ],
+    "E06": [
+      "docs/verification.md",
+      "scripts/bench.ts"
+    ],
+    "E07": [
+      "docs/verification.md",
+      "scripts/bench.ts"
+    ],
+    "E08": [
+      "evidence/domain-baseline.json"
+    ],
+    "E09": [
+      "docs/verification.md",
+      "scripts/bench.ts"
+    ],
+    "E10": [
+      "evidence/domain-baseline.json"
+    ],
+    "F01": [
+      "docs/threat-model.md"
+    ],
+    "F02": [
+      "tests/exercises.test.ts",
+      "docs/threat-model.md"
+    ],
+    "F03": [
+      "server/app.ts",
+      "server/storage.ts"
+    ],
+    "F04": [
+      "tests/exercises.test.ts",
+      "docs/threat-model.md"
+    ],
+    "F05": [
+      "evidence/inventory.json"
+    ],
+    "F06": [
+      "evidence/npm-audit.json"
+    ],
+    "F07": [
+      "evidence/inventory.json"
+    ],
+    "F08": [
+      "tests/exercises.test.ts",
+      "docs/threat-model.md"
+    ],
+    "F09": [
+      "tests/exercises.test.ts",
+      "docs/threat-model.md"
+    ],
+    "G01": [
+      "docs/status.md"
+    ],
+    "G02": [
+      "package-lock.json"
+    ],
+    "G03": [
+      "docs/verification.md"
+    ],
+    "G04": [
+      "docs/verification.md"
+    ],
+    "G05": [
+      "docs/preflight.md"
+    ],
+    "G06": [
+      "evidence/units.json",
+      "evidence/coverage.json"
+    ],
+    "G07": [
+      "evidence/units.json",
+      "tests/api.test.ts"
+    ],
+    "G08": [
+      "tests/browser/learning.spec.ts"
+    ],
+    "G09": [
+      ".github/workflows/verify.yml"
+    ],
+    "G10": [
+      "docs/status.md"
+    ],
+    "H01": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H02": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H03": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H04": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H05": [
+      "docs/operations.md"
+    ],
+    "H06": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H07": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H08": [
+      "docs/status.md"
+    ],
+    "H09": [
+      "docs/status.md"
+    ],
+    "H10": [
+      "docs/status.md"
+    ],
+    "H11": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H12": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H13": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "H14": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "I01": [
+      "docs/parity.md"
+    ],
+    "I02": [
+      "tests/components.test.tsx"
+    ],
+    "I03": [
+      "docs/jd.json"
+    ],
+    "I04": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "I05": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "I06": [
+      "docs/status.md"
+    ],
+    "I07": [
+      "docs/status.md"
+    ],
+    "I08": [
+      "docs/status.md"
+    ],
+    "I09": [
+      "docs/status.md"
+    ],
+    "I10": [
+      "docs/status.md"
+    ],
+    "I11": [
+      "docs/status.md"
+    ],
+    "I12": [
+      "docs/status.md",
+      "docs/acceptance.json"
+    ],
+    "X01": [
+      "docs/parity.md"
+    ],
+    "X02": [
+      "docs/parity.md"
+    ],
+    "X03": [
+      "tests/exercises.test.ts",
+      "docs/preflight.md"
+    ],
+    "X04": [
+      "docs/jd.json"
+    ],
+    "X05": [
+      "README.md",
+      "docs/verification.md",
+      "evidence/manifest.json"
+    ],
+    "X06": [
+      "docs/status.md",
+      "docs/acceptance.json"
+    ],
+    "X07": [
+      "docs/status.md"
+    ]
+  }
+}

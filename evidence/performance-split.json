@@ -1,0 +1,451 @@
+{
+  "version": "161.0.8219.4",
+  "node": "v24.20.0",
+  "configuration": "1440x900, cold contexts, cache disabled, 1 warmup + 7 samples, Playwright action to visible state, local PostgreSQL",
+  "samples": [
+    {
+      "catalogMs": 121.5,
+      "lessonMs": 862.0999999940395,
+      "editorMs": 833.2000000029802,
+      "js": [
+        "index-BK43B9ht.js"
+      ],
+      "requests": [
+        {
+          "name": "/assets/index-BK43B9ht.js",
+          "ms": 4.4000000059604645,
+          "bytes": 367017
+        },
+        {
+          "name": "/assets/index-CwULLLHO.css",
+          "ms": 4,
+          "bytes": 5280
+        },
+        {
+          "name": "/api/v1/session",
+          "ms": 2.5999999940395355,
+          "bytes": 48
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 3.2999999970197678,
+          "bytes": 57
+        },
+        {
+          "name": "/assets/Workspace-C2BHQ2zm.js",
+          "ms": 3.7000000029802322,
+          "bytes": 512276
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.4000000059604645,
+          "bytes": 4
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.2999999970197678,
+          "bytes": 4
+        },
+        {
+          "name": "/assets/Editor-BxtSSg_4.js",
+          "ms": 3.4000000059604645,
+          "bytes": 573954
+        },
+        {
+          "name": "/api/v1/attempts",
+          "ms": 4.0999999940395355,
+          "bytes": 45
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 3.199999988079071,
+          "bytes": 197
+        }
+      ]
+    },
+    {
+      "catalogMs": 108.79999999701977,
+      "lessonMs": 845.6000000089407,
+      "editorMs": 832.6999999880791,
+      "js": [
+        "index-BK43B9ht.js"
+      ],
+      "requests": [
+        {
+          "name": "/assets/index-BK43B9ht.js",
+          "ms": 3.5,
+          "bytes": 367017
+        },
+        {
+          "name": "/assets/index-CwULLLHO.css",
+          "ms": 3.800000011920929,
+          "bytes": 5280
+        },
+        {
+          "name": "/api/v1/session",
+          "ms": 3,
+          "bytes": 48
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.7000000029802322,
+          "bytes": 57
+        },
+        {
+          "name": "/assets/Workspace-C2BHQ2zm.js",
+          "ms": 3.3999999910593033,
+          "bytes": 512276
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.199999988079071,
+          "bytes": 4
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.2999999970197678,
+          "bytes": 4
+        },
+        {
+          "name": "/assets/Editor-BxtSSg_4.js",
+          "ms": 3.7000000029802322,
+          "bytes": 573954
+        },
+        {
+          "name": "/api/v1/attempts",
+          "ms": 3.7999999970197678,
+          "bytes": 45
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.9000000059604645,
+          "bytes": 197
+        }
+      ]
+    },
+    {
+      "catalogMs": 107.3999999910593,
+      "lessonMs": 855.4000000059605,
+      "editorMs": 826,
+      "js": [
+        "index-BK43B9ht.js"
+      ],
+      "requests": [
+        {
+          "name": "/assets/index-BK43B9ht.js",
+          "ms": 3.9000000059604645,
+          "bytes": 367017
+        },
+        {
+          "name": "/assets/index-CwULLLHO.css",
+          "ms": 4.299999997019768,
+          "bytes": 5280
+        },
+        {
+          "name": "/api/v1/session",
+          "ms": 2.3999999910593033,
+          "bytes": 48
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.4000000059604645,
+          "bytes": 57
+        },
+        {
+          "name": "/assets/Workspace-C2BHQ2zm.js",
+          "ms": 4.200000002980232,
+          "bytes": 512276
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.2999999970197678,
+          "bytes": 4
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.3999999910593033,
+          "bytes": 4
+        },
+        {
+          "name": "/assets/Editor-BxtSSg_4.js",
+          "ms": 3.2999999970197678,
+          "bytes": 573954
+        },
+        {
+          "name": "/api/v1/attempts",
+          "ms": 4.200000002980232,
+          "bytes": 45
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 3,
+          "bytes": 197
+        }
+      ]
+    },
+    {
+      "catalogMs": 117.20000000298023,
+      "lessonMs": 856.7000000029802,
+      "editorMs": 812.7999999970198,
+      "js": [
+        "index-BK43B9ht.js"
+      ],
+      "requests": [
+        {
+          "name": "/assets/index-BK43B9ht.js",
+          "ms": 4.899999991059303,
+          "bytes": 367017
+        },
+        {
+          "name": "/assets/index-CwULLLHO.css",
+          "ms": 4.5,
+          "bytes": 5280
+        },
+        {
+          "name": "/api/v1/session",
+          "ms": 3.7999999970197678,
+          "bytes": 48
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 3.2000000029802322,
+          "bytes": 57
+        },
+        {
+          "name": "/assets/Workspace-C2BHQ2zm.js",
+          "ms": 3.9000000059604645,
+          "bytes": 512276
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2,
+          "bytes": 4
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.2999999970197678,
+          "bytes": 4
+        },
+        {
+          "name": "/assets/Editor-BxtSSg_4.js",
+          "ms": 3.5,
+          "bytes": 573954
+        },
+        {
+          "name": "/api/v1/attempts",
+          "ms": 3.8999999910593033,
+          "bytes": 45
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.7000000029802322,
+          "bytes": 197
+        }
+      ]
+    },
+    {
+      "catalogMs": 107.70000000298023,
+      "lessonMs": 863.3999999910593,
+      "editorMs": 819.5,
+      "js": [
+        "index-BK43B9ht.js"
+      ],
+      "requests": [
+        {
+          "name": "/assets/index-BK43B9ht.js",
+          "ms": 3.2000000029802322,
+          "bytes": 367017
+        },
+        {
+          "name": "/assets/index-CwULLLHO.css",
+          "ms": 4,
+          "bytes": 5280
+        },
+        {
+          "name": "/api/v1/session",
+          "ms": 3,
+          "bytes": 48
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.7999999970197678,
+          "bytes": 57
+        },
+        {
+          "name": "/assets/Workspace-C2BHQ2zm.js",
+          "ms": 3.6000000089406967,
+          "bytes": 512276
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.2000000029802322,
+          "bytes": 4
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.300000011920929,
+          "bytes": 4
+        },
+        {
+          "name": "/assets/Editor-BxtSSg_4.js",
+          "ms": 3.2999999970197678,
+          "bytes": 573954
+        },
+        {
+          "name": "/api/v1/attempts",
+          "ms": 3.699999988079071,
+          "bytes": 45
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.5999999940395355,
+          "bytes": 197
+        }
+      ]
+    },
+    {
+      "catalogMs": 108.09999999403954,
+      "lessonMs": 863.4000000059605,
+      "editorMs": 811.6999999880791,
+      "js": [
+        "index-BK43B9ht.js"
+      ],
+      "requests": [
+        {
+          "name": "/assets/index-BK43B9ht.js",
+          "ms": 3.6000000089406967,
+          "bytes": 367017
+        },
+        {
+          "name": "/assets/index-CwULLLHO.css",
+          "ms": 3.8999999910593033,
+          "bytes": 5280
+        },
+        {
+          "name": "/api/v1/session",
+          "ms": 2.6000000089406967,
+          "bytes": 48
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 3,
+          "bytes": 57
+        },
+        {
+          "name": "/assets/Workspace-C2BHQ2zm.js",
+          "ms": 4,
+          "bytes": 512276
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.2000000029802322,
+          "bytes": 4
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2.5,
+          "bytes": 4
+        },
+        {
+          "name": "/assets/Editor-BxtSSg_4.js",
+          "ms": 3.5999999940395355,
+          "bytes": 573954
+        },
+        {
+          "name": "/api/v1/attempts",
+          "ms": 3.5,
+          "bytes": 45
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.7999999970197678,
+          "bytes": 197
+        }
+      ]
+    },
+    {
+      "catalogMs": 108,
+      "lessonMs": 855.5,
+      "editorMs": 819.8000000119209,
+      "js": [
+        "index-BK43B9ht.js"
+      ],
+      "requests": [
+        {
+          "name": "/assets/index-BK43B9ht.js",
+          "ms": 3.3999999910593033,
+          "bytes": 367017
+        },
+        {
+          "name": "/assets/index-CwULLLHO.css",
+          "ms": 3.9000000059604645,
+          "bytes": 5280
+        },
+        {
+          "name": "/api/v1/session",
+          "ms": 3.2000000029802322,
+          "bytes": 48
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.7999999970197678,
+          "bytes": 57
+        },
+        {
+          "name": "/assets/Workspace-C2BHQ2zm.js",
+          "ms": 3.7000000029802322,
+          "bytes": 512276
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 2,
+          "bytes": 4
+        },
+        {
+          "name": "/api/v1/drafts/toolbar",
+          "ms": 1.9000000059604645,
+          "bytes": 4
+        },
+        {
+          "name": "/assets/Editor-BxtSSg_4.js",
+          "ms": 3.5999999940395355,
+          "bytes": 573954
+        },
+        {
+          "name": "/api/v1/attempts",
+          "ms": 3.5,
+          "bytes": 45
+        },
+        {
+          "name": "/api/v1/progress",
+          "ms": 2.7999999970197678,
+          "bytes": 197
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "catalogMs": {
+      "median": 108.09999999403954,
+      "range": [
+        107.3999999910593,
+        121.5
+      ]
+    },
+    "lessonMs": {
+      "median": 856.7000000029802,
+      "range": [
+        845.6000000089407,
+        863.4000000059605
+      ]
+    },
+    "editorMs": {
+      "median": 819.8000000119209,
+      "range": [
+        811.6999999880791,
+        833.2000000029802
+      ]
+    }
+  },
+  "errors": []
+}

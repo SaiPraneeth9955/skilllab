@@ -101,13 +101,13 @@ npm audit
 node scripts/inventory.mjs
 ```
 
-The local suite passed 78 tests. Three PostgreSQL cases were skipped. Domain coverage reached 98.64% lines, 97.09% branches and 100% functions. See [verification](docs/verification.md), [test strategy](docs/test-strategy.md) and [evidence](evidence/manifest.json).
+The initial suite passed 78 tests. The three previously skipped PostgreSQL cases passed in the isolated database run. Domain coverage reached 98.64% lines, 97.09% branches and 100% functions. See [verification](docs/verification.md), [test strategy](docs/test-strategy.md) and [evidence](evidence/manifest.json).
 
-The browser suite covers Chromium, Firefox and WebKit, six viewport widths, keyboard input and axe. These runs are pending. The design uses a responsive grid, named controls, focus styling, a native dialog and status announcements. Keyboard and screen-reader review remain release requirements.
+The browser suite covers Chromium, Firefox and WebKit, six viewport widths, keyboard input and axe. See [runtime verification](docs/runtime-resume.md) for the split build and outstanding checks. The design uses a responsive grid, named controls, focus styling, a native dialog and status announcements. Keyboard and screen-reader review remain release requirements.
 
 ## Performance
 
-The Node baseline measures toolbar checks and preview serialization. The [raw samples](evidence/domain-baseline.json) include 25 batches of ten operations after warmup. They measure parser work only. Production loading, rendering, editor responsiveness, Lighthouse and optimization comparisons remain open.
+The Node baseline measures toolbar checks and preview serialization. The [raw samples](evidence/domain-baseline.json) include 25 batches of ten operations after warmup. They measure parser work only. The [production baseline](evidence/performance-split.json) measures seven cold catalog, lesson and editor journeys. Final comparisons and Lighthouse remain open.
 
 ## JD
 
@@ -115,7 +115,7 @@ The Node baseline measures toolbar checks and preview serialization. The [raw sa
 
 ## Release
 
-[Approved design A](design/A.png) is a concept board. Production screenshots, the technical briefing, video, clean checkout, hosted CI and deployment are outstanding. The [workflow](.github/workflows/verify.yml) defines local-equivalent CI stages. Publication requires authorization and verification.
+[Approved design A](design/A.png) is a concept board. [Desktop](evidence/workspace-split.png) and [mobile](evidence/chromium-375.png) captures show the split build. The technical briefing, video, clean checkout, hosted CI and deployment are outstanding. The [workflow](.github/workflows/verify.yml) defines local-equivalent CI stages. Publication requires authorization and verification.
 
 [Acceptance ledger](docs/acceptance.json) · [Documentation parity](docs/parity.md) · [Execution status](docs/status.md) · [Evidence manifest](evidence/manifest.json)
 

@@ -1,0 +1,26 @@
+{
+  "source": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
+  "test": "tests/api.test.ts -t isolated PostgreSQL",
+  "stats": {
+    "passed": 3,
+    "excludedByFilter": 3,
+    "failed": 0
+  },
+  "cases": [
+    {
+      "name": "E12 E13 E16 E21: isolated PostgreSQL isolates versioned drafts, accepts idempotent retries and rejects lost updates",
+      "status": "passed",
+      "duration": 38.53509999999994
+    },
+    {
+      "name": "E12 E13 E16 E21: isolated PostgreSQL records failed attempts without progress and deduplicates successful retries",
+      "status": "passed",
+      "duration": 47.976199999999835
+    },
+    {
+      "name": "E12 E13 E16 E21: isolated PostgreSQL completes lessons idempotently and handles expiry",
+      "status": "passed",
+      "duration": 21.224899999999934
+    }
+  ]
+}

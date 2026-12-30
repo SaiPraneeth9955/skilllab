@@ -1,0 +1,36 @@
+{
+  "test": "Direct PostgreSQL schema checks in a rolled back transaction",
+  "results": [
+    {
+      "name": "invalid version",
+      "expected": "23503",
+      "actual": "23503"
+    },
+    {
+      "name": "unknown guest",
+      "expected": "23503",
+      "actual": "23503"
+    },
+    {
+      "name": "oversize draft",
+      "expected": "23514",
+      "actual": "23514"
+    },
+    {
+      "name": "zero revision",
+      "expected": "23514",
+      "actual": "23514"
+    },
+    {
+      "name": "duplicate lesson completion",
+      "expected": "23505",
+      "actual": "23505"
+    },
+    {
+      "name": "duplicate exercise completion",
+      "expected": "23505",
+      "actual": "23505"
+    }
+  ],
+  "version": "17.12"
+}

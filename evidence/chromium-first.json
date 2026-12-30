@@ -1,0 +1,52 @@
+{
+  "source": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
+  "test": ".local/test-results/browser.json",
+  "stats": {
+    "startTime": "2026-12-29T03:57:23.509Z",
+    "duration": 51845.561,
+    "expected": 4,
+    "skipped": 9,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "name": "E06–15 · preview, feedback, progress and reset",
+      "project": "chromium",
+      "status": "timedOut",
+      "duration": 45067,
+      "error": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+    },
+    {
+      "name": "E16 · interrupted autosave recovers after retry",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 2494
+    },
+    {
+      "name": "E17 · malformed local draft is recoverable",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 728
+    },
+    {
+      "name": "E18 · keyboard run and exit",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 632
+    },
+    {
+      "name": "E20 · active content rejected and opaque frame",
+      "project": "chromium",
+      "status": "passed",
+      "duration": 744
+    },
+    {
+      "name": "E19 · 320px responsive and accessibility",
+      "project": "chromium",
+      "status": "failed",
+      "duration": 897,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m"
+    }
+  ]
+}

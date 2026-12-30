@@ -100,14 +100,14 @@
     "requirement": "Resource safeguards respected.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "Resource safeguards respected.",
-    "actual": "Guard deferred intensive work. Host briefly reported 3962 MiB available",
+    "actual": "Preflight stopped workloads below reserve. Minimum observed 2864 MiB.",
     "evidence": [
-      "docs/preflight.md",
+      "docs/runtime-resume.md",
       "scripts/preflight.mjs"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
+    "commit": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
     "status": "PARTIAL",
-    "remaining": "Recheck host before workload"
+    "remaining": "Require 6144 MiB before starting each intensive workload"
   },
   {
     "id": "B03",
@@ -170,27 +170,30 @@
     "requirement": "Database schema and constraints verified.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "Database schema and constraints verified.",
-    "actual": "PostgreSQL tests skipped",
+    "actual": "Six direct PostgreSQL 17.12 constraint checks returned the expected SQLSTATE, with rollback. Migrations applied twice.",
     "evidence": [
-      "tests/api.test.ts",
+      "evidence/constraints.json",
+      "evidence/postgres-utc.json",
       "db/001.sql"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Start isolated PostgreSQL after preflight"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Recheck if schema changes"
   },
   {
     "id": "B08",
     "requirement": "API contracts implemented and tested.",
     "procedure": "Check recorded preflight, decisions and integration tests",
     "expected": "API contracts implemented and tested.",
-    "actual": "Three HTTP tests passed, database cases skipped",
+    "actual": "HTTP validation and live storage checks passed. Response parsed by the web schema.",
     "evidence": [
+      "evidence/postgres-utc.json",
+      "evidence/units.json",
       "tests/api.test.ts"
     ],
-    "commit": "793dd11",
-    "status": "PARTIAL",
-    "remaining": "Run isolated DB suite"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Recheck on contract changes"
   },
   {
     "id": "C01",
@@ -378,66 +381,72 @@
     "requirement": "Accessibility inspection completed.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Accessibility inspection completed.",
-    "actual": "Approved A implemented. Component tests used mocked editor and storage",
+    "actual": "18 axe scans found no violations. Five previously failing tokens now pass. Some automated checks remain inconclusive.",
     "evidence": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/axe-first.json",
+      "evidence/chromium-split.json",
+      "evidence/devtools-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
+    "commit": null,
     "status": "PARTIAL",
-    "remaining": "Verify production rendering, focus, accessibility and interaction"
+    "remaining": "Inspect incomplete results and keyboard experience"
   },
   {
     "id": "C15",
     "requirement": "Six required viewport widths verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Six required viewport widths verified.",
-    "actual": "Playwright tests written. Host below startup threshold",
+    "actual": "Six widths checked on all three engines in the split build.",
     "evidence": [
-      "tests/browser/learning.spec.ts"
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json",
+      "evidence/webkit-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Run full browser matrix"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Confirm impacted routes on final build"
   },
   {
     "id": "C16",
     "requirement": "Chromium verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Chromium verified.",
-    "actual": "Playwright tests written. Host below startup threshold",
+    "actual": "Chromium targeted checks passed and Firefox passed 16 cases on the split build.",
     "evidence": [
-      "tests/browser/learning.spec.ts"
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Run full browser matrix"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Retest affected editor and resume paths"
   },
   {
     "id": "C17",
     "requirement": "Firefox verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Firefox verified.",
-    "actual": "Playwright tests written. Host below startup threshold",
+    "actual": "Chromium targeted checks passed and Firefox passed 16 cases on the split build.",
     "evidence": [
-      "tests/browser/learning.spec.ts"
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Run full browser matrix"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Retest affected editor and resume paths"
   },
   {
     "id": "C18",
     "requirement": "WebKit verified.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "WebKit verified.",
-    "actual": "Playwright tests written. Host below startup threshold",
+    "actual": "WebKit passed 15 cases. Resume race reproduced.",
     "evidence": [
+      "evidence/webkit-split.json",
       "tests/browser/learning.spec.ts"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Run full browser matrix"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Verify loading fix and new editor chunks"
   },
   {
     "id": "D01",
@@ -472,14 +481,14 @@
     "requirement": "Duplicate completion prevention verified.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Duplicate completion prevention verified.",
-    "actual": "PostgreSQL tests skipped",
+    "actual": "Three isolated PostgreSQL cases passed including session isolation, expiry, duplicate attempts and timestamp rollover.",
     "evidence": [
-      "tests/api.test.ts",
-      "db/001.sql"
+      "evidence/postgres-utc.json",
+      "tests/api.test.ts"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Start isolated PostgreSQL after preflight"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Recheck on API changes"
   },
   {
     "id": "D04",
@@ -514,42 +523,44 @@
     "requirement": "API validation verified.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "API validation verified.",
-    "actual": "Local recovery and HTTP validation exercised, live DB and browser checks pending",
+    "actual": "HTTP validation and live storage checks passed. Response parsed by the web schema.",
     "evidence": [
+      "evidence/postgres-utc.json",
       "evidence/units.json",
       "tests/api.test.ts"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run integration and injected browser failures"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Recheck on contract changes"
   },
   {
     "id": "D07",
     "requirement": "Ownership boundaries verified where applicable.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Ownership boundaries verified where applicable.",
-    "actual": "PostgreSQL tests skipped",
+    "actual": "Three isolated PostgreSQL cases passed including session isolation, expiry, duplicate attempts and timestamp rollover.",
     "evidence": [
-      "tests/api.test.ts",
-      "db/001.sql"
+      "evidence/postgres-utc.json",
+      "tests/api.test.ts"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Start isolated PostgreSQL after preflight"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Recheck on API changes"
   },
   {
     "id": "D08",
     "requirement": "Database constraints verified.",
     "procedure": "Run regression and failure fixtures against isolated storage",
     "expected": "Database constraints verified.",
-    "actual": "PostgreSQL tests skipped",
+    "actual": "Six direct PostgreSQL 17.12 constraint checks returned the expected SQLSTATE, with rollback. Migrations applied twice.",
     "evidence": [
-      "tests/api.test.ts",
+      "evidence/constraints.json",
+      "evidence/postgres-utc.json",
       "db/001.sql"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Start isolated PostgreSQL after preflight"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Recheck if schema changes"
   },
   {
     "id": "D09",
@@ -611,55 +622,56 @@
     "requirement": "Baseline measured.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Baseline measured.",
-    "actual": "Node-only validation and preview baseline measured",
+    "actual": "Seven cold production samples plus asset baseline collected.",
     "evidence": [
-      "evidence/domain-baseline.json"
+      "evidence/performance-split.json",
+      "evidence/build-baseline.json"
     ],
-    "commit": "793dd117032758e4ba7f4813e0a7fa9101eb10cf",
+    "commit": null,
     "status": "PARTIAL",
-    "remaining": "Measure production workload"
+    "remaining": "Compare candidate and collect remaining browser metrics"
   },
   {
     "id": "E02",
     "requirement": "Relevant bottlenecks identified.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Relevant bottlenecks identified.",
-    "actual": "No production benchmark or trace collected",
+    "actual": "Entry reduced from 880163 to 367017 bytes. Editor grew by 324 bytes.",
     "evidence": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/build-baseline.json",
+      "evidence/build-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Collect baseline, profile and compare optimizations"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Measure per-language editor bundle and compare timings"
   },
   {
     "id": "E03",
     "requirement": "Optimization implemented.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Optimization implemented.",
-    "actual": "No production benchmark or trace collected",
+    "actual": "Entry reduced from 880163 to 367017 bytes. Editor grew by 324 bytes.",
     "evidence": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/build-baseline.json",
+      "evidence/build-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Collect baseline, profile and compare optimizations"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Measure per-language editor bundle and compare timings"
   },
   {
     "id": "E04",
     "requirement": "Comparable post-optimization measurements captured.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Comparable post-optimization measurements captured.",
-    "actual": "No production benchmark or trace collected",
+    "actual": "Entry reduced from 880163 to 367017 bytes. Editor grew by 324 bytes.",
     "evidence": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/build-baseline.json",
+      "evidence/build-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Collect baseline, profile and compare optimizations"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Measure per-language editor bundle and compare timings"
   },
   {
     "id": "E05",
@@ -708,13 +720,14 @@
     "requirement": "Raw benchmark data preserved.",
     "procedure": "Compare repeated runs on the same workload",
     "expected": "Raw benchmark data preserved.",
-    "actual": "Node-only validation and preview baseline measured",
+    "actual": "Seven cold production samples plus asset baseline collected.",
     "evidence": [
-      "evidence/domain-baseline.json"
+      "evidence/performance-split.json",
+      "evidence/build-baseline.json"
     ],
-    "commit": "793dd117032758e4ba7f4813e0a7fa9101eb10cf",
+    "commit": null,
     "status": "PARTIAL",
-    "remaining": "Measure production workload"
+    "remaining": "Compare candidate and collect remaining browser metrics"
   },
   {
     "id": "E09",
@@ -761,14 +774,15 @@
     "requirement": "Preview isolation verified.",
     "procedure": "Check threat model, scans and bounded security fixtures",
     "expected": "Preview isolation verified.",
-    "actual": "Bounded parser and HTTP fixtures passed",
+    "actual": "Opaque sandbox and external network rejection exercised in three browsers.",
     "evidence": [
-      "tests/exercises.test.ts",
-      "docs/threat-model.md"
+      "evidence/chromium-first.json",
+      "evidence/firefox-split.json",
+      "evidence/webkit-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
+    "commit": null,
     "status": "PARTIAL",
-    "remaining": "Verify browser, database and bundle boundaries"
+    "remaining": "Verify final asset set"
   },
   {
     "id": "F03",
@@ -883,52 +897,52 @@
     "requirement": "Lockfile committed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Lockfile committed.",
-    "actual": "Lockfile in local history",
+    "actual": "Lockfile in local history on the earlier revision. Working tree changed.",
     "evidence": [
       "package-lock.json"
     ],
     "commit": "93e1806",
-    "status": "VERIFIED",
-    "remaining": "Recheck after dependency updates"
+    "status": "PARTIAL",
+    "remaining": "Recheck the current working tree before release."
   },
   {
     "id": "G03",
     "requirement": "Lint checks passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Lint checks passed.",
-    "actual": "ESLint and strict TypeScript checks passed",
+    "actual": "ESLint and strict TypeScript checks passed on the earlier revision. Working tree changed.",
     "evidence": [
       "docs/verification.md"
     ],
     "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "VERIFIED",
-    "remaining": "Repeat after source changes"
+    "status": "PARTIAL",
+    "remaining": "Recheck the current working tree before release."
   },
   {
     "id": "G04",
     "requirement": "Type checks passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Type checks passed.",
-    "actual": "ESLint and strict TypeScript checks passed",
+    "actual": "ESLint and strict TypeScript checks passed on the earlier revision. Working tree changed.",
     "evidence": [
       "docs/verification.md"
     ],
     "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "VERIFIED",
-    "remaining": "Repeat after source changes"
+    "status": "PARTIAL",
+    "remaining": "Recheck the current working tree before release."
   },
   {
     "id": "G05",
     "requirement": "Production build passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Production build passed.",
-    "actual": "Host below threshold for production build",
+    "actual": "Split build succeeded. Subsequent resume and editor updates require rebuilding.",
     "evidence": [
-      "docs/preflight.md"
+      "evidence/build-split.json"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Run npm run build"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Rebuild new candidate"
   },
   {
     "id": "G06",
@@ -949,27 +963,28 @@
     "requirement": "Integration tests passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Integration tests passed.",
-    "actual": "Local recovery and HTTP validation exercised, live DB and browser checks pending",
+    "actual": "Three isolated PostgreSQL cases passed including session isolation, expiry, duplicate attempts and timestamp rollover.",
     "evidence": [
-      "evidence/units.json",
+      "evidence/postgres-utc.json",
       "tests/api.test.ts"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "PARTIAL",
-    "remaining": "Run integration and injected browser failures"
+    "commit": null,
+    "status": "VERIFIED",
+    "remaining": "Recheck on API changes"
   },
   {
     "id": "G08",
     "requirement": "End-to-end tests passed.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "End-to-end tests passed.",
-    "actual": "Playwright tests written. Host below startup threshold",
+    "actual": "WebKit passed 15 cases. Resume race reproduced.",
     "evidence": [
+      "evidence/webkit-split.json",
       "tests/browser/learning.spec.ts"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Run full browser matrix"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Verify loading fix and new editor chunks"
   },
   {
     "id": "G09",
@@ -989,13 +1004,13 @@
     "requirement": "Final working tree status recorded.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "Final working tree status recorded.",
-    "actual": "Local delivery tree checked with git status --short",
+    "actual": "Local delivery tree checked with git status --short on the earlier revision. Working tree changed.",
     "evidence": [
       "docs/status.md"
     ],
     "commit": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
-    "status": "VERIFIED",
-    "remaining": "Recheck on further changes"
+    "status": "PARTIAL",
+    "remaining": "Recheck the current working tree before release."
   },
   {
     "id": "H01",
@@ -1105,13 +1120,14 @@
     "requirement": "Actual screenshots captured.",
     "procedure": "Cross-check artifacts with tested source and evidence",
     "expected": "Actual screenshots captured.",
-    "actual": "Required production captures unavailable",
+    "actual": "Production desktop, mobile and six responsive captures saved.",
     "evidence": [
-      "docs/status.md"
+      "evidence/workspace-split.png",
+      "evidence/chromium-375.png"
     ],
-    "commit": "3428be2520c25c0a431e7daddbd8e800725c3847",
-    "status": "BLOCKED",
-    "remaining": "Generate from tested build"
+    "commit": null,
+    "status": "PARTIAL",
+    "remaining": "Complete final release captures"
   },
   {
     "id": "H09",

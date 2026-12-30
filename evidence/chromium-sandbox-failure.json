@@ -1,0 +1,21 @@
+{
+  "source": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
+  "test": ".local/test-results/browser.json",
+  "stats": {
+    "startTime": "2026-12-29T03:56:24.416Z",
+    "duration": 737.3259999999999,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "name": "E01–05 · catalog, search, filters and direct navigation",
+      "project": "chromium",
+      "status": "failed",
+      "duration": 1,
+      "error": "Error: browserType.launch: Target page, context or browser has been closed. Chromium exited with code 2147483651 before page creation."
+    }
+  ]
+}

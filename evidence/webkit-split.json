@@ -1,0 +1,241 @@
+{
+  "source": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f + working tree",
+  "inputs": {
+    "server/storage.ts": "481a1ef1a891b9e52ae46fc629fbf02f830243f938c05f003394b76f372e2337",
+    "web/Editor.tsx": "8fcc21259b37e734457a7669b78c5bf7f082177979f5b1b6ddeff150759001e6",
+    "web/main.tsx": "0ebdad062e94fd2a7f54cac366b9b0973e4c89368a54d518e1282ef4ca4c92d3",
+    "tests/api.test.ts": "bb0926fb1ab53b02b522325cceae941ef415db137900c43233453905a199d743",
+    "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+    "tests/browser/learning.spec.ts": "7452eaed988c47347cb380e122e3c4516e47e1c86a5d0edb3a914840818d3a4c"
+  },
+  "test": ".local/test-results/browser.json",
+  "stats": {
+    "startTime": "2026-12-30T02:54:57.365Z",
+    "duration": 41619.539,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "name": "E01–05 · catalog, search, filters and direct navigation",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 2565
+    },
+    {
+      "name": "E06–15 · preview, feedback, progress and reset",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 3928
+    },
+    {
+      "name": "E16 · interrupted autosave recovers after retry",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 3176
+    },
+    {
+      "name": "E17 · malformed local draft is recoverable",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 2086
+    },
+    {
+      "name": "E18 · keyboard run and exit",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1236
+    },
+    {
+      "name": "E20 · active content rejected and opaque frame",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1488
+    },
+    {
+      "name": "E19 · 320px responsive and accessibility",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1795
+    },
+    {
+      "name": "E19 · 375px responsive and accessibility",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1760
+    },
+    {
+      "name": "E19 · 768px responsive and accessibility",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1634
+    },
+    {
+      "name": "E19 · 1024px responsive and accessibility",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1712
+    },
+    {
+      "name": "E19 · 1440px responsive and accessibility",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1720
+    },
+    {
+      "name": "E19 · 1920px responsive and accessibility",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1740
+    },
+    {
+      "name": "E14 · return to the latest unfinished draft",
+      "project": "webkit",
+      "status": "failed",
+      "duration": 7266,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed"
+    },
+    {
+      "name": "E16 · lost response and offline recovery",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 2379
+    },
+    {
+      "name": "E16 · concurrent draft updates require an explicit choice",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 4263
+    },
+    {
+      "name": "E20 · controlled event states",
+      "project": "webkit",
+      "status": "passed",
+      "duration": 1307
+    }
+  ],
+  "axe": [
+    {
+      "name": "E19 · 320px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "windowWidth": 320,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 36
+    },
+    {
+      "name": "E19 · 375px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "windowWidth": 375,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 36
+    },
+    {
+      "name": "E19 · 768px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "windowWidth": 768,
+        "windowHeight": 540,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 36
+    },
+    {
+      "name": "E19 · 1024px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "windowWidth": 1024,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 39
+    },
+    {
+      "name": "E19 · 1440px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "windowWidth": 1440,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 39
+    },
+    {
+      "name": "E19 · 1920px responsive and accessibility",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "windowWidth": 1920,
+        "windowHeight": 900,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passed": 39
+    }
+  ]
+}

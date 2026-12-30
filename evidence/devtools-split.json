@@ -1,0 +1,154 @@
+{
+  "roles": [
+    [
+      "main",
+      ""
+    ],
+    [
+      "button",
+      "Guest learner · History"
+    ],
+    [
+      "navigation",
+      "Learning paths"
+    ],
+    [
+      "heading",
+      "Flexbox spacing"
+    ],
+    [
+      "navigation",
+      "Lesson navigation"
+    ],
+    [
+      "button",
+      "Run ▶"
+    ],
+    [
+      "button",
+      "Reset"
+    ],
+    [
+      "button",
+      "Hint 1 of 2"
+    ],
+    [
+      "button",
+      "Check solution"
+    ],
+    [
+      "heading",
+      "Learning paths"
+    ],
+    [
+      "button",
+      "All"
+    ],
+    [
+      "button",
+      "HTML"
+    ],
+    [
+      "button",
+      "CSS"
+    ],
+    [
+      "button",
+      "JavaScript"
+    ],
+    [
+      "button",
+      "Challenge"
+    ],
+    [
+      "heading",
+      "CSS lessons"
+    ],
+    [
+      "button",
+      "Code"
+    ],
+    [
+      "button",
+      "Preview"
+    ],
+    [
+      "button",
+      "Lesson"
+    ],
+    [
+      "button",
+      "Plain text"
+    ],
+    [
+      "button",
+      "Phone width"
+    ],
+    [
+      "button",
+      "Stop preview"
+    ],
+    [
+      "textbox",
+      "CSS code"
+    ]
+  ],
+  "layout": {
+    "width": 1440,
+    "scroll": 1440,
+    "preview": 439.65625
+  },
+  "network": [
+    {
+      "name": "/assets/index-BK43B9ht.js",
+      "ms": 4.4000000059604645,
+      "bytes": 367017
+    },
+    {
+      "name": "/assets/index-CwULLLHO.css",
+      "ms": 4,
+      "bytes": 5280
+    },
+    {
+      "name": "/api/v1/session",
+      "ms": 2.5999999940395355,
+      "bytes": 48
+    },
+    {
+      "name": "/api/v1/progress",
+      "ms": 3.2999999970197678,
+      "bytes": 57
+    },
+    {
+      "name": "/assets/Workspace-C2BHQ2zm.js",
+      "ms": 3.7000000029802322,
+      "bytes": 512276
+    },
+    {
+      "name": "/api/v1/drafts/toolbar",
+      "ms": 2.4000000059604645,
+      "bytes": 4
+    },
+    {
+      "name": "/api/v1/drafts/toolbar",
+      "ms": 2.2999999970197678,
+      "bytes": 4
+    },
+    {
+      "name": "/assets/Editor-BxtSSg_4.js",
+      "ms": 3.4000000059604645,
+      "bytes": 573954
+    },
+    {
+      "name": "/api/v1/attempts",
+      "ms": 4.0999999940395355,
+      "bytes": 45
+    },
+    {
+      "name": "/api/v1/progress",
+      "ms": 3.199999988079071,
+      "bytes": 197
+    }
+  ],
+  "errors": []
+}

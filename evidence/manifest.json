@@ -1,8 +1,20 @@
 {
-  "source": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
+  "source": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
   "scope": "Local evidence only. No final production runtime verified.",
   "node": "v24.20.0",
-  "lock": "18db0a5a5469981bb499bb1c087f6120971ccbc70ef4980b1af5272165d1073e",
+  "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+  "inventoryLock": "18db0a5a5469981bb499bb1c087f6120971ccbc70ef4980b1af5272165d1073e",
+  "inventoryMatches": false,
+  "runtime": {
+    "build": "evidence/build-split.json",
+    "database": "evidence/postgres-utc.json",
+    "browser": [
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json",
+      "evidence/webkit-split.json"
+    ],
+    "classification": "Historical split build. Resume and editor changes require verification."
+  },
   "migration": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
   "tests": {
     "source": "3428be2520c25c0a431e7daddbd8e800725c3847",
@@ -25,31 +37,56 @@
   },
   "audit": {
     "source": "93e1806",
-    "classification": "Historically valid for the same lockfile. Repeat for release."
+    "classification": "Historical audit. Recheck the current lockfile before release."
   },
   "inventory": {
     "source": "a48d454cb7a95403f9ab70c9df60e87e65af9200",
     "classification": "Requires targeted re-verification after documentation changes."
   },
   "files": {
-    "README.md": "f3e92686977a5aad1ae351ff943e4b6e50c0d0bb3209c3efb3c3fc11ac48b240",
-    "package-lock.json": "18db0a5a5469981bb499bb1c087f6120971ccbc70ef4980b1af5272165d1073e",
+    "README.md": "cac3f326244f50bcc2f827cbd5d6ea7362a73e2213c3f7d06bde41e5656b3db8",
+    "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
     "db/001.sql": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
     "design/A.png": "03b99817ab546d67092df51e81ac34f5d8ac43016093d07612e80eab1cc95636",
     "design/B.png": "e01d86bcf0ece851f833f846acf2e45b38c936d7e0251c9cf5f1691cd5a08ee5",
     "design/C.png": "96f8f386fe26c9598b67f98a5a82d55a54d51416b3d78c660d02e8a4ab79af39",
-    "docs/acceptance.json": "f76719189e7afd811c9b062bb174efc834cb3dea58a84d3859b594035f6dfe56",
+    "docs/acceptance.json": "17edfeafd89122f2b7342135b88bf7e5502bf5a1bc2e08f39e28c22eece9a514",
     "docs/jd.json": "f788698bca034af86f6e098ea7508d4e9b0667163293aa8842bdec9622b67f9e",
     "evidence/units.json": "76d39401b88ddcf28086a66c7aa48b44640677b11527abdb06174c0b0f033cd9",
     "evidence/coverage.json": "86eb306726b80b9dc7db9014b9555bf4f1c8b0352a53c38f8aeea27644cbaa50",
     "evidence/npm-audit.json": "39173d13793780e33e39483f2321de4d63e8417e3cb144775454ea03b8132520",
     "evidence/domain-baseline.json": "0226658904115ddb8399879531e79fc0d44058eada6ee0ab583326584f79fe35",
-    "evidence/inventory.json": "c8de7e6c7aae5be16eb434448747fcec566e54578f1f124e2d9ae6e320f62881"
+    "evidence/inventory.json": "c8de7e6c7aae5be16eb434448747fcec566e54578f1f124e2d9ae6e320f62881",
+    "evidence/axe-first.json": "f1c66264fa994e48b57b28e6d4d0f6e8ffe2e2d7df8aec06e69f5478db0e3017",
+    "evidence/build-baseline.json": "377e8ceff2768e9dcb77f5d4ad0c2a565ee356b980c136ab213176b3ec367c18",
+    "evidence/build-split.json": "eca2a1eae09bc284a94bfdac527255b6aa1fc4403567717d84b3bdbe198282d1",
+    "evidence/chromium-1024.png": "7636cb9d45f1015f1e670e1a2b7f143faa0074f218adf5e9c722fd74cc833936",
+    "evidence/chromium-1440.png": "5309785c69680f7591cd7e18e847d45914ab232b3750233327e5a4d9d0b5554b",
+    "evidence/chromium-1920.png": "d1d2fbed66979db39765247a482efa28770c43ca5b90b3ba6978a31ab753fc05",
+    "evidence/chromium-320.png": "e2abc2b1bb703cad7159d30c96c95dfa8648cc67eac62f7278d3a8dabc40cd3b",
+    "evidence/chromium-375.png": "0ac040ac3b0a9f822519427b56ac0bc5e585666ddc4cafc5ad4c3af7db4ea88b",
+    "evidence/chromium-768.png": "11a0cf73e63f493cf16abb104474b257e780cc9e6c113c8e9788b8ad8d031228",
+    "evidence/chromium-catalog.json": "19f446467238fd8418672f76be3e7dc0be7e5fe9cbd18f3b0deba56955688e26",
+    "evidence/chromium-first.json": "2945341b7f00295a07e5fa6ce01344a6564f8afd280ecf0d2cf7b51a604e0967",
+    "evidence/chromium-launch-failure.json": "df70142f194ac0a01d89ba60192392ca76a29ae68cdc9d2b92fdacc95612fa49",
+    "evidence/chromium-sandbox-failure.json": "c28a68409d13c1473d8c64579c1f06917f18252911073ea227a4e625637f0dba",
+    "evidence/chromium-split.json": "812f80753be58a0f0c8507ebfc3d5b61d9afbb6051a43f6bfa883cadfde81e45",
+    "evidence/constraints.json": "a412922450e79007df4347cdf3f136e6aa6cb3b09aa513af301d263b19ff18ae",
+    "evidence/devtools-split.json": "20a21e919b9fe72166db360094f82f7326eeacf5199ac40e7c10b5b1789e0413",
+    "evidence/firefox-split.json": "a00feeb645dbed067deca965bbcb0913fc02feac4eea916bbf7cf691d4fcb462",
+    "evidence/inventory-baseline.json": "c8de7e6c7aae5be16eb434448747fcec566e54578f1f124e2d9ae6e320f62881",
+    "evidence/manifest-baseline.json": "b5d18c1913122c33042d4b3f0488260a334a5bf0424a2fe14ae1020d99c829fb",
+    "evidence/npm-audit-baseline.json": "39173d13793780e33e39483f2321de4d63e8417e3cb144775454ea03b8132520",
+    "evidence/performance-split.json": "3ebbff1fa9ab6850e73ecfa934f6602c0ae026ed525cdad05e16a366e79e9ead",
+    "evidence/postgres-utc.json": "79851675aac00095704a1dea8f3c5f4e747c235ca48aaba642e56ad188ff45ed",
+    "evidence/postgres.json": "a84f700fa99393edbb7b03bd42fcf68cf519c7aa4effb08008ea14ba72f1bcae",
+    "evidence/webkit-split.json": "9475f35eebb950f8f1b0e113b0f4762d2a3bfa3f96c1c9f9fe53676b6a086ecc",
+    "evidence/workspace-split.png": "0aec9ee880a581a170c947d106e2cd26fdd36f8df35082dcab3ff9949aa16096"
   },
   "counts": {
-    "VERIFIED": 18,
-    "PARTIAL": 60,
-    "BLOCKED": 28
+    "VERIFIED": 22,
+    "PARTIAL": 70,
+    "BLOCKED": 14
   },
   "gates": {
     "A01": [
@@ -79,7 +116,7 @@
       "docs/preflight.md"
     ],
     "B02": [
-      "docs/preflight.md",
+      "docs/runtime-resume.md",
       "scripts/preflight.mjs"
     ],
     "B03": [
@@ -99,10 +136,13 @@
       "docs/preflight.md"
     ],
     "B07": [
-      "tests/api.test.ts",
+      "evidence/constraints.json",
+      "evidence/postgres-utc.json",
       "db/001.sql"
     ],
     "B08": [
+      "evidence/postgres-utc.json",
+      "evidence/units.json",
       "tests/api.test.ts"
     ],
     "C01": [
@@ -157,19 +197,25 @@
       "tests/components.test.tsx"
     ],
     "C14": [
-      "web/Workspace.tsx",
-      "tests/components.test.tsx"
+      "evidence/axe-first.json",
+      "evidence/chromium-split.json",
+      "evidence/devtools-split.json"
     ],
     "C15": [
-      "tests/browser/learning.spec.ts"
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json",
+      "evidence/webkit-split.json"
     ],
     "C16": [
-      "tests/browser/learning.spec.ts"
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json"
     ],
     "C17": [
-      "tests/browser/learning.spec.ts"
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json"
     ],
     "C18": [
+      "evidence/webkit-split.json",
       "tests/browser/learning.spec.ts"
     ],
     "D01": [
@@ -181,8 +227,8 @@
       "evidence/coverage.json"
     ],
     "D03": [
-      "tests/api.test.ts",
-      "db/001.sql"
+      "evidence/postgres-utc.json",
+      "tests/api.test.ts"
     ],
     "D04": [
       "evidence/units.json",
@@ -193,15 +239,17 @@
       "tests/api.test.ts"
     ],
     "D06": [
+      "evidence/postgres-utc.json",
       "evidence/units.json",
       "tests/api.test.ts"
     ],
     "D07": [
-      "tests/api.test.ts",
-      "db/001.sql"
+      "evidence/postgres-utc.json",
+      "tests/api.test.ts"
     ],
     "D08": [
-      "tests/api.test.ts",
+      "evidence/constraints.json",
+      "evidence/postgres-utc.json",
       "db/001.sql"
     ],
     "D09": [
@@ -220,19 +268,20 @@
       "docs/operations.md"
     ],
     "E01": [
-      "evidence/domain-baseline.json"
+      "evidence/performance-split.json",
+      "evidence/build-baseline.json"
     ],
     "E02": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/build-baseline.json",
+      "evidence/build-split.json"
     ],
     "E03": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/build-baseline.json",
+      "evidence/build-split.json"
     ],
     "E04": [
-      "docs/verification.md",
-      "scripts/bench.ts"
+      "evidence/build-baseline.json",
+      "evidence/build-split.json"
     ],
     "E05": [
       "docs/verification.md",
@@ -247,7 +296,8 @@
       "scripts/bench.ts"
     ],
     "E08": [
-      "evidence/domain-baseline.json"
+      "evidence/performance-split.json",
+      "evidence/build-baseline.json"
     ],
     "E09": [
       "docs/verification.md",
@@ -260,8 +310,9 @@
       "docs/threat-model.md"
     ],
     "F02": [
-      "tests/exercises.test.ts",
-      "docs/threat-model.md"
+      "evidence/chromium-first.json",
+      "evidence/firefox-split.json",
+      "evidence/webkit-split.json"
     ],
     "F03": [
       "server/app.ts",
@@ -301,17 +352,18 @@
       "docs/verification.md"
     ],
     "G05": [
-      "docs/preflight.md"
+      "evidence/build-split.json"
     ],
     "G06": [
       "evidence/units.json",
       "evidence/coverage.json"
     ],
     "G07": [
-      "evidence/units.json",
+      "evidence/postgres-utc.json",
       "tests/api.test.ts"
     ],
     "G08": [
+      "evidence/webkit-split.json",
       "tests/browser/learning.spec.ts"
     ],
     "G09": [
@@ -354,7 +406,8 @@
       "evidence/manifest.json"
     ],
     "H08": [
-      "docs/status.md"
+      "evidence/workspace-split.png",
+      "evidence/chromium-375.png"
     ],
     "H09": [
       "docs/status.md"

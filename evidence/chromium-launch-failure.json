@@ -1,0 +1,28 @@
+{
+  "source": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
+  "test": "test-results/browser.json",
+  "stats": {
+    "startTime": "2026-12-29T03:52:56.840Z",
+    "duration": 108365.287,
+    "expected": 0,
+    "skipped": 14,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "name": "E01–05 · catalog, search, filters and direct navigation",
+      "project": "chromium",
+      "status": "failed",
+      "duration": 1,
+      "error": "Error: browserType.launch: Executable doesn't exist at [browser cache]\\chromium_headless_shell-1260\\chrome-headless-shell-win64\\chrome-headless-shell.exe"
+    },
+    {
+      "name": "E06–15 · preview, feedback, progress and reset",
+      "project": "chromium",
+      "status": "failed",
+      "duration": 1,
+      "error": "Error: browserType.launch: Executable doesn't exist at [browser cache]\\chromium_headless_shell-1260\\chrome-headless-shell-win64\\chrome-headless-shell.exe"
+    }
+  ]
+}

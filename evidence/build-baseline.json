@@ -1,0 +1,30 @@
+{
+  "source": "cd8f2fb0bbbabf5d9089ba237572361a5f3a802f",
+  "node": "v24.20.0",
+  "assets": [
+    {
+      "name": "Editor-CQ0skl2s.js",
+      "bytes": 573630,
+      "gzip": 197274,
+      "sha256": "562d5c3a6a1e04c0f7c035e71e61906fde0d06228ff018f9b97498137f602f6c"
+    },
+    {
+      "name": "index-CwULLLHO.css",
+      "bytes": 5280,
+      "gzip": 1903,
+      "sha256": "b6718f9bfd2a164eb019318d1048d57345ce833ad04b932bed4086aa6a4c91f0"
+    },
+    {
+      "name": "index-CxGjW5Di.js",
+      "bytes": 880163,
+      "gzip": 260703,
+      "sha256": "418ab870e4eed35ebf6c122e5cc22ad34404d06b73043da4e8ac35230525f1a3"
+    }
+  ],
+  "command": "tsc -p tsconfig.server.json && vite build",
+  "vite": "7.3.8",
+  "warnings": [
+    "Rollup removed two misplaced pure annotations in Zod",
+    "Chunks exceed 500 kB"
+  ]
+}

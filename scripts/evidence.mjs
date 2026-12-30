@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { resolve, dirname } from "node:path";
@@ -26,7 +26,12 @@ const files = [
   "evidence/domain-baseline.json",
   "evidence/inventory.json",
 ];
+for (const name of readdirSync("evidence")) {
+  const path = "evidence/" + name;
+  if (!files.includes(path) && name !== "manifest.json") files.push(path);
+}
 const docs = [
+  "docs/runtime-resume.md",
   "README.md",
   "docs/decisions.md",
   "docs/handover.md",
@@ -59,11 +64,8 @@ for (const item of [...ledger, ...jd])
       missing.push(path);
 if (missing.length)
   throw new Error("Missing references: " + missing.join(", "));
-if (
-  inventory.lock !== hash("package-lock.json") ||
-  inventory.migration !== hash("db/001.sql")
-)
-  throw new Error("Runtime inputs changed.");
+if (inventory.migration !== hash("db/001.sql"))
+  throw new Error("Migration changed.");
 const counts = ledger.reduce((result, item) => {
   result[item.status] = (result[item.status] ?? 0) + 1;
   return result;
@@ -74,7 +76,20 @@ const manifest = {
   }).trim(),
   scope: "Local evidence only. No final production runtime verified.",
   node: inventory.node,
-  lock: inventory.lock,
+  lock: hash("package-lock.json"),
+  inventoryLock: inventory.lock,
+  inventoryMatches: inventory.lock === hash("package-lock.json"),
+  runtime: {
+    build: "evidence/build-split.json",
+    database: "evidence/postgres-utc.json",
+    browser: [
+      "evidence/chromium-split.json",
+      "evidence/firefox-split.json",
+      "evidence/webkit-split.json",
+    ],
+    classification:
+      "Historical split build. Resume and editor changes require verification.",
+  },
   migration: inventory.migration,
   tests: {
     source: "3428be2520c25c0a431e7daddbd8e800725c3847",
@@ -96,7 +111,7 @@ const manifest = {
   audit: {
     source: "93e1806",
     classification:
-      "Historically valid for the same lockfile. Repeat for release.",
+      "Historical audit. Recheck the current lockfile before release.",
   },
   inventory: {
     source: inventory.commit,
