@@ -148,7 +148,7 @@ export function Workspace({
   }
   return (
     <>
-      <div className="tabs" aria-label="Workspace views">
+      <div className="tabs" role="group" aria-label="Workspace views">
         {(["Code", "Preview", "Lesson"] as const).map((label) => (
           <button
             key={label}
