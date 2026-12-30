@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { revision, source } from "../domain/progress.js";
+
 export const report = z.strictObject({
   lessons: z.array(z.string()),
   exercises: z.array(z.string()),

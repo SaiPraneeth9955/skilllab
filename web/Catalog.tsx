@@ -48,6 +48,7 @@ export function Catalog({
     <nav aria-label="Learning paths" className="catalog">
       <h2>Learning paths</h2>
       <input
+        name="q"
         type="search"
         placeholder="Search lessons"
         aria-label="Search lessons"

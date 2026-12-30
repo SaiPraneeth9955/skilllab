@@ -1,5 +1,8 @@
 import { z } from "zod";
 
+// Configure Zod before the first object schema probes dynamic compilation.
+z.config({ jitless: true });
+
 export function progress(ids: string[], completed: string[]) {
   const done = new Set(completed);
   const lessons = [...new Set(ids)];
