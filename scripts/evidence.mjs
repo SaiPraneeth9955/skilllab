@@ -40,6 +40,8 @@ for (const name of readdirSync("evidence")) {
 }
 const docs = [
   "docs/runtime-resume.md",
+  "docs/release-review.md",
+  "docs/publication.md",
   "README.md",
   "docs/decisions.md",
   "docs/handover.md",
@@ -93,6 +95,8 @@ const manifest = {
   inventoryMatches: inventory.lock === hash("package-lock.json"),
   runtime: {
     source: checkout.source,
+    evidencePackaging: "2b1df0d907de2a13f538f97526452285cf48124f",
+    parity: "evidence/closure-check.json",
     build: "evidence/build-accessible.json",
     checkout: "evidence/checkout-final.json",
     database: "evidence/strict-api.json",
@@ -123,6 +127,7 @@ const manifest = {
   benchmark: {
     source: baseline.commit,
     production: "evidence/performance-strict.json",
+    controlled: "evidence/catalog-timing.json",
     configuration: baseline.configuration,
     classification:
       "Historical Node baseline and browser timings before the final semantic role change.",

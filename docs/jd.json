@@ -236,15 +236,18 @@
     "tests": [
       "E01",
       "E05",
-      "E07"
+      "E07",
+      "scripts/catalog-timing.mjs"
     ],
     "evidence": [
       "evidence/build-baseline.json",
       "evidence/build-strict.json",
-      "evidence/performance-strict.json"
+      "evidence/performance-strict.json",
+      "evidence/catalog-timing.json",
+      "docs/release-review.md"
     ],
     "status": "PARTIAL",
-    "limitation": "Fewer bytes, no measured speed gain",
+    "limitation": "The bundle shrank. The correct resume link waits for progress. No measured speed improvement.",
     "masterId": "J12"
   },
   {
@@ -295,10 +298,11 @@
       "E22"
     ],
     "evidence": [
-      ".github/workflows/verify.yml"
+      ".github/workflows/verify.yml",
+      "docs/publication.md"
     ],
     "status": "BLOCKED",
-    "limitation": "Publication authorization and hosted workflow pending",
+    "limitation": "Public push and hosted checks require approval.",
     "masterId": "J15"
   },
   {

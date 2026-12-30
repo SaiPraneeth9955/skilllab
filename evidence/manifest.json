@@ -1,5 +1,5 @@
 {
-  "source": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+  "source": "2b1df0d907de2a13f538f97526452285cf48124f",
   "scope": "Local production candidate. Public release pending.",
   "node": "v24.20.0",
   "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
@@ -7,6 +7,8 @@
   "inventoryMatches": true,
   "runtime": {
     "source": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+    "evidencePackaging": "2b1df0d907de2a13f538f97526452285cf48124f",
+    "parity": "evidence/closure-check.json",
     "build": "evidence/build-accessible.json",
     "checkout": "evidence/checkout-final.json",
     "database": "evidence/strict-api.json",
@@ -33,6 +35,7 @@
   "benchmark": {
     "source": "793dd117032758e4ba7f4813e0a7fa9101eb10cf",
     "production": "evidence/performance-strict.json",
+    "controlled": "evidence/catalog-timing.json",
     "configuration": {
       "warmup": 10,
       "batches": 25,
@@ -50,14 +53,14 @@
     "classification": "Requires targeted re-verification after documentation changes."
   },
   "files": {
-    "README.md": "202c749d0f5c5526e945710540912526e746abfefab0c686d356cb759ff1ec5d",
+    "README.md": "46b9cb3fb6c9f9a196c081318bc798dd9969e6b932238aa8238504d04e67030f",
     "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
     "db/001.sql": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
     "design/A.png": "03b99817ab546d67092df51e81ac34f5d8ac43016093d07612e80eab1cc95636",
     "design/B.png": "e01d86bcf0ece851f833f846acf2e45b38c936d7e0251c9cf5f1691cd5a08ee5",
     "design/C.png": "96f8f386fe26c9598b67f98a5a82d55a54d51416b3d78c660d02e8a4ab79af39",
-    "docs/acceptance.json": "0ef59892626eb34cc4c4062222ac744fbb33a3d0a0ddc8cb928162769a19d54e",
-    "docs/jd.json": "7ccfae66b0bbb1404fc29755ed1b175b7f490b5e965bc181e906b8dbfb0c4f9f",
+    "docs/acceptance.json": "e66eaed8ecc5aa0c201c66a82cfe6d6126c38a9518010be796f46622dd2f7b11",
+    "docs/jd.json": "93079e627d28508bb673643b70970a6c8af37ec06ebb17359b4761c8a57996ee",
     "evidence/units.json": "76d39401b88ddcf28086a66c7aa48b44640677b11527abdb06174c0b0f033cd9",
     "evidence/coverage.json": "86eb306726b80b9dc7db9014b9555bf4f1c8b0352a53c38f8aeea27644cbaa50",
     "evidence/npm-audit.json": "5b9223fc2cefe669105119e4ed6c6fcefe76d8abcf2d5bc3bf72e5186067aa21",
@@ -70,6 +73,7 @@
     "evidence/build-languages.json": "8add8fe47ee510be493f73d21b48abd0dfe3d583c6a4f3dd921a6fbef1a51d1a",
     "evidence/build-split.json": "eca2a1eae09bc284a94bfdac527255b6aa1fc4403567717d84b3bdbe198282d1",
     "evidence/build-strict.json": "20bfa680087fa199b93b3180d90a088a3cb9706dae605a178510c9c842dcd0d3",
+    "evidence/catalog-timing.json": "fe648f20f0f5aa66ccfdafde9475ec26da6edc94c36d8a11c56277325f085db2",
     "evidence/checkout-final.json": "d3ffb85d4ffacc68647b3317a0a4a037d92ebf27010a1a1eadf55256b0744969",
     "evidence/checkout-strict.json": "ca531f20c800b9340b5e935a41c583c7e895a39957dd0fc84ff1cc387e1d2f5f",
     "evidence/checkout.json": "d5b3bd58ebab0f69cc1b9a58dd8bb060e7be43c9721c5561707304d4e40b2e02",
@@ -87,6 +91,7 @@
     "evidence/chromium-sandbox-failure.json": "c28a68409d13c1473d8c64579c1f06917f18252911073ea227a4e625637f0dba",
     "evidence/chromium-split.json": "812f80753be58a0f0c8507ebfc3d5b61d9afbb6051a43f6bfa883cadfde81e45",
     "evidence/chromium-strict.json": "779c4276a96d8cc822cafe3ff7ae01382d91ec7903428bd7a2ce93ec6b6ffdaf",
+    "evidence/closure-check.json": "52e149fdaaa7beffd660ab012b3d519d069b3f1c10a68f10830162a158e89227",
     "evidence/components-resume.json": "5844bda0f31d0b4ae222a053dade7ce141a75165c8fa0a33afd964118d463d9b",
     "evidence/constraints.json": "a412922450e79007df4347cdf3f136e6aa6cb3b09aa513af301d263b19ff18ae",
     "evidence/coverage-strict.json": "cd0c05c997fc480e4bc90355f45fbc229424e0ae7aadeb9e225813ab4d0cd874",
@@ -155,15 +160,17 @@
     "evidence/workspace-split.png": "0aec9ee880a581a170c947d106e2cd26fdd36f8df35082dcab3ff9949aa16096",
     "evidence/workspace-strict.png": "0aec9ee880a581a170c947d106e2cd26fdd36f8df35082dcab3ff9949aa16096",
     "docs/runtime-resume.md": "ac25520e8324a134f6210caadb83772a6e57ed0d0ec8d56dbe95f9985183172a",
+    "docs/release-review.md": "28a32b3ebea81acfe66c4620bc6bf4f2f888d923107390878d575bbbd12f1d6c",
+    "docs/publication.md": "519afeb5fdefef5bbc7e8ecdd08d974dd1f6651f296da97bd78edb35e672fbac",
     "docs/decisions.md": "0e8f117bba3f555f1aa0bfbed5e30146b509169cbe7d0240be42a29adcc78251",
     "docs/handover.md": "b2a7a142bcf5f16cc3a8a845f53e0eff80062f47507485d835751c2705007af3",
-    "docs/status.md": "19d4b2c67a16f86e079cada75af5f11e2fb0ee8dce1b1f04c87413d4722cd584",
+    "docs/status.md": "484e67fbc9df0c00ab8514621f3b96dc4d3cdc0b9e30e768ca32f2f86a90ac07",
     "docs/interview.md": "bf3a8aba4a22d3d9ff019581eccc6f97186b790d4c6c41f831f26400ea82d69a",
-    "docs/resume.md": "380f0cd6d2307d95507ce80a935b655a460e4f2ba2a9873fb81f117c272ab5d6",
+    "docs/resume.md": "b3c4e4e4c907fccefbd69707d98f3dc1b013f33b2319b0b5ece6bb5a094c69ce",
     "docs/operations.md": "ae3666f0c2e227a7741fd591f2110b71c3e42b69f81c4da3f8393e30b2f72095",
     "docs/verification.md": "208038e1ff26f2af461e23146ea3d86927239791b65ade46433517b3ee5533d7",
-    "docs/parity.md": "981b6ee2293c074bef5b9e2091df1abc8b6e15925f3edb663a874b4382745e6c",
-    "docs/jd.md": "b7719485eb4855e846e8e0dfae6bed7f2c12e305381619bb7ea55b5a7ad77b52"
+    "docs/parity.md": "e6fd069d36eecb3e086e035b73f6fdcfd7f1976bb60b96348d3744154e2d0e12",
+    "docs/jd.md": "165582e68db7bf7b5292c1463d8e36d59764a92760e7f709242349ed5e486896"
   },
   "counts": {
     "VERIFIED": 96,
@@ -304,6 +311,7 @@
       "evidence/keyboard-final.json"
     ],
     "C14": [
+      "docs/release-review.md",
       "evidence/keyboard-final.json",
       "evidence/chromium-languages.json"
     ],
@@ -545,6 +553,7 @@
       "evidence/firefox-recovery.json"
     ],
     "G09": [
+      "docs/release-review.md",
       ".github/workflows/verify.yml",
       "docs/runtime-resume.md"
     ],
@@ -657,28 +666,35 @@
       "docs/runtime-resume.md"
     ],
     "I06": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "I07": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "I08": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "I09": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "I10": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "I11": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "I12": [
       "docs/handover.md",
       "docs/status.md"
     ],
     "X01": [
+      "docs/release-review.md",
       "docs/parity.md"
     ],
     "X02": [
@@ -701,9 +717,12 @@
       "docs/runtime-resume.md"
     ],
     "X06": [
+      "docs/release-review.md",
       "evidence/checkout-final.json",
       "evidence/restore.json",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "evidence/catalog-timing.json",
+      "evidence/closure-check.json"
     ],
     "X07": [
       "docs/runtime-resume.md",

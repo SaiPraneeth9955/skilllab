@@ -1,0 +1,1108 @@
+{
+  "source": "2b1df0d907de2a13f538f97526452285cf48124f",
+  "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+  "browser": "161.0.8219.4",
+  "node": "v24.20.0",
+  "os": "10.0.26300",
+  "cpu": "AMD Ryzen 7 6800H with Radeon Graphics         ",
+  "configuration": "12 alternating pairs after 2 warmup pairs. Fresh contexts, 1440x900, loopback, no throttling, new guests. Control removes only progressReady from the link. Heading and link use MutationObserver, observed uses Playwright waitFor. Milliseconds since navigation.",
+  "errors": [],
+  "summary": {
+    "control": {
+      "heading": {
+        "median": 72.30000000447035,
+        "range": [
+          70.5,
+          75.1000000089407
+        ]
+      },
+      "link": {
+        "median": 72.30000000447035,
+        "range": [
+          70.5,
+          75.1000000089407
+        ]
+      },
+      "observed": {
+        "median": 112.65000000596046,
+        "range": [
+          107.29999999701977,
+          117.29999999701977
+        ]
+      }
+    },
+    "candidate": {
+      "heading": {
+        "median": 72.09999999403954,
+        "range": [
+          69.8999999910593,
+          76.29999999701977
+        ]
+      },
+      "link": {
+        "median": 113.25,
+        "range": [
+          109.3999999910593,
+          117.6000000089407
+        ]
+      },
+      "observed": {
+        "median": 141.45000000298023,
+        "range": [
+          137.09999999403954,
+          144.90000000596046
+        ]
+      }
+    }
+  },
+  "samples": [
+    {
+      "pair": 1,
+      "name": "control",
+      "observed": 117.09999999403954,
+      "heading": 74.3999999910593,
+      "link": 74.3999999910593,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 39.599999994039536,
+          "end": 45.8999999910593,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 39.8999999910593,
+          "end": 46.79999999701977,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 107,
+          "end": 110.70000000298023,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 114.20000000298023,
+          "end": 118,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          52
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "availableMiB": 6217
+    },
+    {
+      "pair": 1,
+      "name": "candidate",
+      "observed": 143,
+      "heading": 76.29999999701977,
+      "link": 117.6000000089407,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 40.79999999701977,
+          "end": 47.400000005960464,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 41,
+          "end": 48.29999999701977,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 84.1000000089407,
+          "end": 86.70000000298023,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 110.6000000089407,
+          "end": 114.20000000298023,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          72
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "availableMiB": 6216
+    },
+    {
+      "pair": 2,
+      "name": "candidate",
+      "observed": 144.09999999403954,
+      "heading": 72.90000000596046,
+      "link": 113.40000000596046,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 39.599999994039536,
+          "end": 46.099999994039536,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 39.70000000298023,
+          "end": 47.29999999701977,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 101.79999999701977,
+          "end": 104.90000000596046,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 107.40000000596046,
+          "end": 110.09999999403954,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          52
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6207
+    },
+    {
+      "pair": 2,
+      "name": "control",
+      "observed": 111.69999998807907,
+      "heading": 72,
+      "link": 72,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 37.599999994039536,
+          "end": 44,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.79999999701977,
+          "end": 44.69999998807907,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 103,
+          "end": 106.59999999403954,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 109.5,
+          "end": 112.29999999701977,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6203
+    },
+    {
+      "pair": 3,
+      "name": "control",
+      "observed": 115.19999998807907,
+      "heading": 74,
+      "link": 74,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 40,
+          "end": 46.29999999701977,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 40.19999998807907,
+          "end": 47,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 81.3999999910593,
+          "end": 84,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 107.09999999403954,
+          "end": 110.29999999701977,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          68
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6211
+    },
+    {
+      "pair": 3,
+      "name": "candidate",
+      "observed": 138.8999999910593,
+      "heading": 72.09999999403954,
+      "link": 113.09999999403954,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 36.599999994039536,
+          "end": 42.70000000298023,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 36.79999999701977,
+          "end": 43.8999999910593,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 80,
+          "end": 82.79999999701977,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 105.29999999701977,
+          "end": 109.5,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          68
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "availableMiB": 6211
+    },
+    {
+      "pair": 4,
+      "name": "candidate",
+      "observed": 138.09999999403954,
+      "heading": 72.09999999403954,
+      "link": 115.3999999910593,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 37.099999994039536,
+          "end": 42.79999999701977,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.29999999701977,
+          "end": 43.29999999701977,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 103.5,
+          "end": 106.3999999910593,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 109,
+          "end": 111.70000000298023,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6204
+    },
+    {
+      "pair": 4,
+      "name": "control",
+      "observed": 111.79999999701977,
+      "heading": 72.90000000596046,
+      "link": 72.90000000596046,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 39.70000000298023,
+          "end": 45.6000000089407,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 39.900000005960464,
+          "end": 46.400000005960464,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 103.6000000089407,
+          "end": 106.70000000298023,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 109.6000000089407,
+          "end": 112.29999999701977,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          52
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6201
+    },
+    {
+      "pair": 5,
+      "name": "control",
+      "observed": 112.1000000089407,
+      "heading": 71.6000000089407,
+      "link": 71.6000000089407,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 37.20000000298023,
+          "end": 43.400000005960464,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.400000005960464,
+          "end": 43.80000001192093,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 79.20000000298023,
+          "end": 81.80000001192093,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 104.30000001192093,
+          "end": 107.6000000089407,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6199
+    },
+    {
+      "pair": 5,
+      "name": "candidate",
+      "observed": 140.30000001192093,
+      "heading": 73.5,
+      "link": 117.40000000596046,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 39.80000001192093,
+          "end": 45.70000000298023,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 39.900000005960464,
+          "end": 46.6000000089407,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 104.30000001192093,
+          "end": 107.30000001192093,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 111.20000000298023,
+          "end": 114,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          52
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6200
+    },
+    {
+      "pair": 6,
+      "name": "candidate",
+      "observed": 144.90000000596046,
+      "heading": 71.09999999403954,
+      "link": 110.29999999701977,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 37.79999999701977,
+          "end": 43.29999999701977,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 38,
+          "end": 44.5,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 78.5,
+          "end": 80.79999999701977,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 103.40000000596046,
+          "end": 106.79999999701977,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          64
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6205
+    },
+    {
+      "pair": 6,
+      "name": "control",
+      "observed": 116.20000000298023,
+      "heading": 73.79999999701977,
+      "link": 73.79999999701977,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 38.6000000089407,
+          "end": 44.79999999701977,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 38.79999999701977,
+          "end": 45.900000005960464,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 81.6000000089407,
+          "end": 84.20000000298023,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 107.90000000596046,
+          "end": 111.29999999701977,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          68
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "availableMiB": 6206
+    },
+    {
+      "pair": 7,
+      "name": "control",
+      "observed": 113.20000000298023,
+      "heading": 72.6000000089407,
+      "link": 72.6000000089407,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 38.70000000298023,
+          "end": 44.20000000298023,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 38.80000001192093,
+          "end": 45.1000000089407,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 80.30000001192093,
+          "end": 82.6000000089407,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 105.5,
+          "end": 108.6000000089407,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6203
+    },
+    {
+      "pair": 7,
+      "name": "candidate",
+      "observed": 141.29999999701977,
+      "heading": 71.8999999910593,
+      "link": 111.29999999701977,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 38.5,
+          "end": 44.29999999701977,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 38.70000000298023,
+          "end": 45.3999999910593,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 79.20000000298023,
+          "end": 81.5,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 104.09999999403954,
+          "end": 107.8999999910593,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6196
+    },
+    {
+      "pair": 8,
+      "name": "candidate",
+      "observed": 138.8999999910593,
+      "heading": 71.59999999403954,
+      "link": 113.79999999701977,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 37.099999994039536,
+          "end": 42.79999999701977,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.20000000298023,
+          "end": 43.8999999910593,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 102.09999999403954,
+          "end": 105.20000000298023,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 107.8999999910593,
+          "end": 110.3999999910593,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6195
+    },
+    {
+      "pair": 8,
+      "name": "control",
+      "observed": 111.40000000596046,
+      "heading": 70.5,
+      "link": 70.5,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 37.5,
+          "end": 43.20000000298023,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.70000000298023,
+          "end": 44,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 77.90000000596046,
+          "end": 80.6000000089407,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 103.70000000298023,
+          "end": 107.1000000089407,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6210
+    },
+    {
+      "pair": 9,
+      "name": "control",
+      "observed": 113.20000000298023,
+      "heading": 71.80000001192093,
+      "link": 71.80000001192093,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 37.30000001192093,
+          "end": 43.20000000298023,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.400000005960464,
+          "end": 44.20000000298023,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 79.6000000089407,
+          "end": 81.90000000596046,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 105.1000000089407,
+          "end": 108.80000001192093,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ]
+      ],
+      "availableMiB": 6210
+    },
+    {
+      "pair": 9,
+      "name": "candidate",
+      "observed": 141.6000000089407,
+      "heading": 72.70000000298023,
+      "link": 115.5,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 37.6000000089407,
+          "end": 44.1000000089407,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.70000000298023,
+          "end": 44.5,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 103,
+          "end": 106.5,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 109.20000000298023,
+          "end": 111.70000000298023,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6185
+    },
+    {
+      "pair": 10,
+      "name": "candidate",
+      "observed": 137.09999999403954,
+      "heading": 72.70000000298023,
+      "link": 110.59999999403954,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 39.20000000298023,
+          "end": 45.20000000298023,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 39.3999999910593,
+          "end": 46.20000000298023,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 80,
+          "end": 82,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 104.29999999701977,
+          "end": 107.20000000298023,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          52
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6194
+    },
+    {
+      "pair": 10,
+      "name": "control",
+      "observed": 107.29999999701977,
+      "heading": 70.59999999403954,
+      "link": 70.59999999403954,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 38.5,
+          "end": 43.8999999910593,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 38.69999998807907,
+          "end": 44.79999999701977,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 99.59999999403954,
+          "end": 102.29999999701977,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 105.3999999910593,
+          "end": 107.8999999910593,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          108
+        ]
+      ],
+      "availableMiB": 6192
+    },
+    {
+      "pair": 11,
+      "name": "control",
+      "observed": 111.8999999910593,
+      "heading": 71.19999998807907,
+      "link": 71.19999998807907,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 36.8999999910593,
+          "end": 42.69999998807907,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.099999994039536,
+          "end": 43.3999999910593,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 78.69999998807907,
+          "end": 80.79999999701977,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 104.3999999910593,
+          "end": 107.69999998807907,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ]
+      ],
+      "availableMiB": 6204
+    },
+    {
+      "pair": 11,
+      "name": "candidate",
+      "observed": 143.79999999701977,
+      "heading": 69.8999999910593,
+      "link": 109.3999999910593,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 37.099999994039536,
+          "end": 42.79999999701977,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.19999998807907,
+          "end": 43.3999999910593,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 77.69999998807907,
+          "end": 80.09999999403954,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 102.8999999910593,
+          "end": 106,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6192
+    },
+    {
+      "pair": 12,
+      "name": "candidate",
+      "observed": 142.8999999910593,
+      "heading": 71.69999998807907,
+      "link": 112,
+      "requests": [
+        {
+          "path": "/assets/index-B0z9bAY3.js",
+          "start": 37.5,
+          "end": 43.5,
+          "bytes": 367083
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 37.599999994039536,
+          "end": 44.599999994039536,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 79.59999999403954,
+          "end": 81.79999999701977,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 104.8999999910593,
+          "end": 108.59999999403954,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          48
+        ],
+        [
+          "first-contentful-paint",
+          112
+        ]
+      ],
+      "availableMiB": 6198
+    },
+    {
+      "pair": 12,
+      "name": "control",
+      "observed": 117.29999999701977,
+      "heading": 75.1000000089407,
+      "link": 75.1000000089407,
+      "requests": [
+        {
+          "path": "/assets/index-Diqevl4X.js",
+          "start": 39.5,
+          "end": 46.70000000298023,
+          "bytes": 367080
+        },
+        {
+          "path": "/assets/index-CwULLLHO.css",
+          "start": 39.70000000298023,
+          "end": 47.29999999701977,
+          "bytes": 5280
+        },
+        {
+          "path": "/api/v1/session",
+          "start": 82.90000000596046,
+          "end": 85.20000000298023,
+          "bytes": 48
+        },
+        {
+          "path": "/api/v1/progress",
+          "start": 108.79999999701977,
+          "end": 112,
+          "bytes": 57
+        }
+      ],
+      "paint": [
+        [
+          "first-paint",
+          52
+        ],
+        [
+          "first-contentful-paint",
+          116
+        ]
+      ],
+      "availableMiB": 6194
+    }
+  ]
+}

@@ -406,14 +406,15 @@
     "requirement": "Accessibility inspection completed.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Accessibility inspection completed.",
-    "actual": "Named group resolved the ARIA finding. No automated violations.",
+    "actual": "Windows Narrator ran in Edge. Preview and feedback were exposed in the accessibility tree. Audio capture unavailable.",
     "evidence": [
+      "docs/release-review.md",
       "evidence/keyboard-final.json",
       "evidence/chromium-languages.json"
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "PARTIAL",
-    "remaining": "Manual screen reader review of the isolated frame and completion symbol"
+    "remaining": "Verify spoken status and completion announcements with a listener."
   },
   {
     "id": "C15",
@@ -1087,14 +1088,15 @@
     "requirement": "CI configuration verified.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "CI configuration verified.",
-    "actual": "Workflow parsed and local equivalents exercised.",
+    "actual": "Local equivalents checked. GitHub workflow requires an authorized push.",
     "evidence": [
+      "docs/release-review.md",
       ".github/workflows/verify.yml",
       "docs/runtime-resume.md"
     ],
     "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "PARTIAL",
-    "remaining": "Hosted workflow requires publication"
+    "remaining": "Check workflow on exact remote SHA."
   },
   {
     "id": "G10",
@@ -1411,7 +1413,8 @@
     "expected": "Publication authorization available.",
     "actual": "Publication requires authorization",
     "evidence": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "commit": null,
     "status": "BLOCKED",
@@ -1424,7 +1427,8 @@
     "expected": "Public repository verified if published.",
     "actual": "Publication pending authorization and release audit",
     "evidence": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "commit": null,
     "status": "BLOCKED",
@@ -1437,7 +1441,8 @@
     "expected": "Exact remote SHA verified if published.",
     "actual": "Publication pending authorization and release audit",
     "evidence": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "commit": null,
     "status": "BLOCKED",
@@ -1450,7 +1455,8 @@
     "expected": "Hosted CI verified if published.",
     "actual": "Publication pending authorization and release audit",
     "evidence": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "commit": null,
     "status": "BLOCKED",
@@ -1461,13 +1467,14 @@
     "requirement": "Public demonstration verified if deployed.",
     "procedure": "Check release records and independent verification",
     "expected": "Public demonstration verified if deployed.",
-    "actual": "Publication pending authorization and release audit",
+    "actual": "Local video verified. No hosted demo requested or authorized.",
     "evidence": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "commit": null,
     "status": "BLOCKED",
-    "remaining": "Verify after authorized release"
+    "remaining": "Verify a public demonstration if deployed."
   },
   {
     "id": "I11",
@@ -1476,7 +1483,8 @@
     "expected": "Independent public checkout verified if published.",
     "actual": "Publication pending authorization and release audit",
     "evidence": [
-      "docs/status.md"
+      "docs/release-review.md",
+      "docs/publication.md"
     ],
     "commit": null,
     "status": "BLOCKED",
@@ -1501,13 +1509,14 @@
     "requirement": "Recover historical contract and map all documentation",
     "procedure": "Search history and inspect parity matrix",
     "expected": "Recover historical contract and map all documentation",
-    "actual": "Historical requirements searched, fallback mapped",
+    "actual": "All 60 substitute requirements mapped. Original historical contract unavailable.",
     "evidence": [
+      "docs/release-review.md",
       "docs/parity.md"
     ],
     "commit": null,
     "status": "PARTIAL",
-    "remaining": "Original contract unavailable, verify fallback"
+    "remaining": "Historical parity requires the original source."
   },
   {
     "id": "X02",
@@ -1573,15 +1582,18 @@
     "requirement": "Challenge final release evidence independently",
     "procedure": "Inspect raw reports and repeat invalidated checks",
     "expected": "Challenge final release evidence independently",
-    "actual": "Independent checkout, asset hashes, direct evidence inspection and restoration completed.",
+    "actual": "Asset hashes, release input parity, README links and media reviewed. Controlled timing comparison complete.",
     "evidence": [
+      "docs/release-review.md",
       "evidence/checkout-final.json",
       "evidence/restore.json",
-      "evidence/manifest.json"
+      "evidence/manifest.json",
+      "evidence/catalog-timing.json",
+      "evidence/closure-check.json"
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "PARTIAL",
-    "remaining": "Close outstanding manual accessibility and release checks"
+    "remaining": "Complete listening check and final authorization."
   },
   {
     "id": "X07",

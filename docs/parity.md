@@ -40,9 +40,9 @@ Private search record covers seven README histories, local project instructions 
 32 | Repository structure. | Setup | [Setup](../README.md#setup) · documented
 33 | Prerequisites. | Setup | [Setup](../README.md#setup) · documented
 34 | Installation. | Setup | [Setup](../README.md#setup) · documented
-35 | Environment configuration. | Setup | [Setup](../README.md#setup) · partial
-36 | Database setup. | Setup | [Setup](../README.md#setup) · partial
-37 | Running locally. | Setup | [Setup](../README.md#setup) · partial
+35 | Environment configuration. | Setup | [Setup](../README.md#setup) · local evidence
+36 | Database setup. | Setup | [Setup](../README.md#setup) · local evidence
+37 | Running locally. | Setup | [Setup](../README.md#setup) · local evidence
 38 | Production build. | Setup | [Setup](../README.md#setup) · local evidence
 39 | Testing strategy. | Verification | [Verification](../README.md#verification) · documented
 40 | Unit test evidence. | Verification | [Verification](../README.md#verification) · documented
@@ -52,17 +52,17 @@ Private search record covers seven README histories, local project instructions 
 44 | Responsive design verification. | Verification | [Verification](../README.md#verification) · local evidence
 45 | Accessibility. | Verification | [Verification](../README.md#verification) · partial
 46 | Security threat model. | Security | [Security](../README.md#security) · documented
-47 | Security audit results. | Security | [Security](../README.md#security) · partial
-48 | Performance methodology. | Performance | [Performance](../README.md#performance) · partial
+47 | Security audit results. | Security | [Security](../README.md#security) · local evidence
+48 | Performance methodology. | Performance | [Performance](../README.md#performance) · local evidence
 49 | Performance results. | Performance | [Performance](../README.md#performance) · local evidence
 50 | Benchmark limitations. | Performance | [Performance](../README.md#performance) · documented
 51 | CI/CD. | Release | [Release](../README.md#release) · partial
 52 | Deployment. | Release | Blocked, pending runtime evidence
-53 | Operational runbook. | Operations | [Operations](../README.md#operations) · partial
-54 | Troubleshooting. | Operations | [Operations](../README.md#operations) · partial
+53 | Operational runbook. | Operations | [Operations](../README.md#operations) · local evidence
+54 | Troubleshooting. | Operations | [Operations](../README.md#operations) · local evidence
 55 | Reproducibility. | Operations | [Operations](../README.md#operations) · local evidence
 56 | Known limitations. | Release | [Release](../README.md#release) · documented
 57 | Future improvements. | Release | [Release](../README.md#release) · documented
-58 | License and third-party notices. | Release | [Release](../README.md#release) · partial
+58 | License and third-party notices. | Release | [Release](../README.md#release) · local evidence
 59 | JD traceability. | JD | [JD](../README.md#jd) · documented
-60 | Evidence manifest and release status. | Release | [Release](../README.md#release) · partial
+60 | Evidence manifest and release status. | Release | [Release](../README.md#release) · local evidence

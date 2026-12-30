@@ -1,0 +1,39 @@
+{
+  "runtime": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
+  "packaged": "2b1df0d907de2a13f538f97526452285cf48124f",
+  "runtimePaths": [
+    "web",
+    "domain",
+    "server",
+    "db",
+    "index.html",
+    "package.json",
+    "package-lock.json",
+    "vite.config.ts",
+    "tsconfig.json",
+    "tsconfig.server.json"
+  ],
+  "runtimeChanges": 0,
+  "matchingAssets": 8,
+  "linksChecked": 203,
+  "headings": [
+    "skilllab",
+    "overview",
+    "learning",
+    "architecture",
+    "data",
+    "api",
+    "security",
+    "recovery",
+    "setup",
+    "verification",
+    "performance",
+    "jd",
+    "operations",
+    "release"
+  ],
+  "mermaidBlocks": 2,
+  "fallbackSections": 60,
+  "readmeSha256": "46b9cb3fb6c9f9a196c081318bc798dd9969e6b932238aa8238504d04e67030f",
+  "readmeCheck": "Markdown rendered, local links and anchors checked"
+}

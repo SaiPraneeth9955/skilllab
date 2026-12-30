@@ -103,11 +103,11 @@ node scripts/inventory.mjs
 
 The candidate passed 82 tests with zero skips. Domain coverage reached 98.64% lines, 97.09% branches and 100% functions. See [verification](docs/verification.md), [test strategy](docs/test-strategy.md) and [evidence](evidence/manifest.json).
 
-The browser suite covers Chromium, Firefox and WebKit, six viewport widths, keyboard input and axe. Each engine has 21 distinct passing cases across the recorded builds. See [runtime verification](docs/runtime-resume.md) for the split build and outstanding checks. The design uses a responsive grid, named controls, focus styling, a native dialog and status announcements. Keyboard and screen-reader review remain release requirements.
+The browser suite covers Chromium, Firefox and WebKit, six viewport widths, keyboard input and axe. Each engine has 21 distinct passing cases across the recorded builds. See [runtime verification](docs/runtime-resume.md) for the split build and outstanding checks. The design uses a responsive grid, named controls, focus styling, a native dialog and status announcements. Keyboard review passed. The spoken screen-reader output still needs confirmation.
 
 ## Performance
 
-The Node baseline measures toolbar checks and preview serialization. The [raw samples](evidence/domain-baseline.json) include 25 batches of ten operations after warmup. They measure parser work only. The [production baseline](evidence/performance-split.json) measures seven cold catalog, lesson and editor journeys. [Final measurements](evidence/performance-strict.json) show lower transfer sizes and slower median catalog readiness. The [Lighthouse run](evidence/lighthouse-strict.json) scored 100 in performance, accessibility and best practices for the local catalog.
+The Node baseline measures toolbar checks and preview serialization. The [raw samples](evidence/domain-baseline.json) include 25 batches of ten operations after warmup. They measure parser work only. The [production baseline](evidence/performance-split.json) measures seven cold catalog, lesson and editor journeys. [Final measurements](evidence/performance-strict.json) show lower transfer sizes and slower median catalog readiness. The [controlled comparison](evidence/catalog-timing.json) isolated the wait for saved progress. The heading appeared at about 72 ms in both variants. The [Lighthouse run](evidence/lighthouse-strict.json) scored 100 in performance, accessibility and best practices for the local catalog.
 
 ## JD
 
@@ -119,7 +119,7 @@ The [runbook](docs/operations.md) covers database setup, recovery and troublesho
 
 ## Release
 
-[Approved design A](design/A.png) is a concept board. [Desktop](evidence/workspace-strict.png) and [mobile](evidence/chromium-375.png) captures show the split build. The [briefing](evidence/skilllab-final.pdf) and [captioned walkthrough](evidence/skilllab-final.mp4) show the final local candidate. The [clean checkout](evidence/checkout-final.json) reproduced all eight final asset hashes. Hosted CI and deployment remain pending. The [workflow](.github/workflows/verify.yml) defines local-equivalent CI stages. Publication requires authorization and verification.
+[Approved design A](design/A.png) is a concept board. [Desktop](evidence/workspace-strict.png) and [mobile](evidence/chromium-375.png) captures show the split build. The [briefing](evidence/skilllab-final.pdf) and [captioned walkthrough](evidence/skilllab-final.mp4) show runtime revision `5a5228f`. Commit `2b1df0d` packaged the same application with its evidence. The [clean checkout](evidence/checkout-final.json) reproduced all eight final asset hashes. Hosted CI and deployment remain pending. The [workflow](.github/workflows/verify.yml) defines local-equivalent CI stages. The [release review](docs/release-review.md) explains the tested source and documentation commits. [Publication procedure](docs/publication.md) Publication requires authorization and verification.
 
 [Acceptance ledger](docs/acceptance.json) · [Documentation parity](docs/parity.md) · [Execution status](docs/status.md) · [Evidence manifest](evidence/manifest.json)
 
