@@ -406,7 +406,7 @@
     "requirement": "Accessibility inspection completed.",
     "procedure": "Inspect concepts, approval and production browser evidence",
     "expected": "Accessibility inspection completed.",
-    "actual": "Windows Narrator ran in Edge. Preview and feedback were exposed in the accessibility tree. Audio capture unavailable.",
+    "actual": "Windows Narrator ran in Edge. Preview and feedback were exposed in the accessibility tree. Audio capture unavailable. Second capability check confirmed audio input unavailable.",
     "evidence": [
       "docs/release-review.md",
       "evidence/keyboard-final.json",
@@ -1411,14 +1411,14 @@
     "requirement": "Publication authorization available.",
     "procedure": "Check release records and independent verification",
     "expected": "Publication authorization available.",
-    "actual": "Publication requires authorization",
+    "actual": "User authorized public GitHub publication after successful Narrator verification and safety checks.",
     "evidence": [
       "docs/release-review.md",
       "docs/publication.md"
     ],
-    "commit": null,
-    "status": "BLOCKED",
-    "remaining": "Obtain after release audit"
+    "commit": "f16854d779e86432c0e76e2461bc8ceb49aa7d10",
+    "status": "PARTIAL",
+    "remaining": "Obtain spoken feedback evidence before publication."
   },
   {
     "id": "I07",
@@ -1582,7 +1582,7 @@
     "requirement": "Challenge final release evidence independently",
     "procedure": "Inspect raw reports and repeat invalidated checks",
     "expected": "Challenge final release evidence independently",
-    "actual": "Asset hashes, release input parity, README links and media reviewed. Controlled timing comparison complete.",
+    "actual": "Asset hashes, release input parity, README links and media reviewed. Controlled timing comparison complete. Full history and media review complete.",
     "evidence": [
       "docs/release-review.md",
       "evidence/checkout-final.json",
@@ -1593,7 +1593,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "PARTIAL",
-    "remaining": "Complete listening check and final authorization."
+    "remaining": "Confirm spoken feedback and verify published release."
   },
   {
     "id": "X07",

@@ -4,7 +4,7 @@ The proposed destination is `https://github.com/SaiPraneeth9955/skilllab`. The c
 
 ## Before publication
 
-Confirm release approval for the full public Git history, documentation, screenshots, video and PDF. Check the current release ledger and confirm the intended commit. Keep the local database, private comparison, ignored files and backup out of the repository. The hosted application requires its own scope and authorization.
+The user authorized publication of the full public Git history, documentation, screenshots, video and PDF after successful Narrator verification and safety checks. Check the current release ledger and confirm the intended commit. Keep the local database, private comparison, ignored files and backup out of the repository. The hosted application requires its own scope and authorization.
 
 ```powershell
 git status --short --branch
@@ -16,7 +16,7 @@ gh auth status
 gh api user --jq .login
 ```
 
-## Only after explicit authorization
+## After successful Narrator and safety checks
 
 Run the following PowerShell commands from the clean SkillLab root. Stop if the repository exists, the authenticated account differs, the local commit differs from the approved one or a command fails. No force push is required.
 

@@ -4,4 +4,4 @@ The application source is 5a5228f78d1d9a68f82faf3cb3906c283bc7570a. The earlier 
 
 The [acceptance ledger](acceptance.json) covers 106 gates. The [evidence manifest](../evidence/manifest.json) separates historical results from the current candidate. The independent checkout, restore drill, automated tests, production build, editor comparison and media checks are recorded locally.
 
-The [release review](release-review.md) records the remaining manual listening check and publication requirements. Historical README parity remains unverified. Publication and hosted checks require explicit authorization after release review.
+The [release review](release-review.md) records the remaining manual listening check and publication requirements. Historical README parity remains unverified. Publication is authorized once the manual Narrator check succeeds and the safety checks pass. A hosted application requires separate approval.
