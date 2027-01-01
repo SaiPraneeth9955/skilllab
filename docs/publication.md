@@ -1,10 +1,10 @@
 # Publication procedure
 
-The proposed destination is `https://github.com/SaiPraneeth9955/skilllab`. The connected account was verified. The repository lookup returned 404, so confirm availability before creation. The repository has no configured remote. Git Credential Manager is installed. The GitHub connector can inspect repositories and workflow runs but lacks repository creation. The commands below require GitHub CLI or an equivalent authorized repository creation step in GitHub.
+The authorized destination is `https://github.com/SaiPraneeth9955/skilllab`. The initial account check matched the owner and the repository lookup returned 404. Confirm availability before creation. Git Credential Manager is installed. The GitHub connector can inspect repositories and workflow runs but lacks repository creation. The commands below require GitHub CLI or an equivalent authorized repository creation step in GitHub.
 
 ## Before publication
 
-The user authorized publication of the full public Git history, documentation, screenshots, video and PDF after successful Narrator verification and safety checks. Check the current release ledger and confirm the intended commit. Keep the local database, private comparison, ignored files and backup out of the repository. The hosted application requires its own scope and authorization.
+The user authorized publication of the full public Git history, documentation, screenshots, video and PDF after successful Narrator verification and safety checks. The [release review](release-review.md) records the listening results and the history inspection. Check the current release ledger and confirm the intended commit. Keep the local database, private comparison, ignored files and backup out of the repository. The hosted application requires its own scope and authorization.
 
 ```powershell
 git status --short --branch

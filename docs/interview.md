@@ -16,4 +16,4 @@
 
 **What did you test?** I used positive and negative fixtures, malformed input, duplicate and stale state, a simulated database outage and a component journey. PostgreSQL checks passed, the WebKit resume regression passed and the independent checkout reproduced the build. Local Git commits record the progression from requirements to domain rules, API and interface.
 
-**What would you improve?** Collect screen-reader observations and inspect the remaining large workspace chunk. The browser timings show why lower transfer size alone cannot establish faster interaction.
+**What would you improve?** Check whether screen readers announce progress immediately after a successful submission. The listener heard the result and then navigated to the count. The browser timings show why lower transfer size alone cannot establish faster interaction.

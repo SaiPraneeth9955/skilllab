@@ -16,7 +16,7 @@ Source SmartED-Junior-Web-Developer-Intern-JD.pdf, SHA-256 7ADDFA99DE25ABBD9C90F
 | JD10 | Layout testing across screen sizes. | Six width browser matrix | tests/browser/learning.spec.ts | E19 | VERIFIED |
 | JD11 | Debugging and bug fixing. | Regression and recovery log | web/useDraft.ts, web/Catalog.tsx, domain/progress.ts | E16, E17 | VERIFIED |
 | JD12 | Page speed improvement. | Editor loading and profiling | scripts/measure.mjs, web/Editor.tsx, web/main.tsx | E01, E05, E07, scripts/catalog-timing.mjs | PARTIAL |
-| JD13 | Usability improvement. | Keyboard navigation and hints | web/Catalog.tsx, web/Workspace.tsx | E10, E18 | VERIFIED |
+| JD13 | Usability improvement. | Keyboard navigation and hints | web/Catalog.tsx, web/Workspace.tsx | E10, E18, [C14](release-review.md#accessibility-follow-up) | VERIFIED |
 | JD14 | Git version control. | Local history and lockfile | .git | git log --oneline | VERIFIED |
 | JD15 | GitHub repository workflow. | Actions and authorized release | .github/workflows/verify.yml | E22 | BLOCKED |
 | JD16 | Logical thinking. | Deterministic checks | domain/exercises.ts | E08, E11 | VERIFIED |

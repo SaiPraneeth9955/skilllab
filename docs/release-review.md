@@ -4,10 +4,10 @@ The tested application is **5a5228f**. The briefing, walkthrough and independent
 
 | Gate | Review and disposition |
 |---|---|
-| C14 | Windows Narrator ran in Edge with the production CSS exercise. The accessibility tree exposed CSS code, the preview document, Save, Cancel, feedback and attempt status. This session could not receive audio. Spoken announcements remain unverified. |
+| C14 | A listener confirmed the editor, preview controls, corrective feedback, passing checks, save status and exercise count in Windows Narrator. The count was read after navigation. |
 | G09 | The workflow parses and its local stages have evidence. Hosted execution requires the exact pushed SHA. |
 | X01 | The original 60-section historical contract remains unavailable. The supplied substitute is mapped in [parity](parity.md). Historical parity remains unverified. |
-| X06 | Local review checked the release inputs, evidence and independent checkout. Final acceptance awaits the screen reader and publication checks. |
+| X06 | Local review checked the release inputs, evidence, independent checkout and live listening results. Public verification is tracked separately. |
 | I06 | The user authorized publication to `SaiPraneeth9955/skilllab` after the manual Narrator check and publication safety review. |
 | I07 | Verify public visibility by reading the repository while signed out. |
 | I08 | Compare the remote branch head to the approved local SHA. |
@@ -31,7 +31,18 @@ The candidate inserted the link 3.3 to 3.8 ms after the progress response. The e
 
 The Windows Narrator session used Edge and the production toolbar exercise. A second audio capability check confirmed the session cannot capture speech. The computer audio tool reported that this session lacks audio input. The accessible tree was inspected with Narrator running, and Narrator was closed afterward. [Keyboard evidence](../evidence/keyboard-final.json) provides a separate automated check.
 
-For a listening check, open the production toolbar exercise in Edge and use Narrator. Confirm the editor name, the preview document and its two controls. Submit the starter and record the feedback spoken. Set the gap to 16px, resubmit and inspect the completed lesson link and progress announcement. Record actual words, browser, screen reader version and any omissions. The remaining question is whether the learner hears the changes without an extra navigation step.
+The user listened to the production Flexbox exercise in Microsoft Edge and reported the spoken words. Installed versions were Edge 159.0.4402.78 and Narrator 10.0.26100.10075. The observations below come from the listener, with the visible state checked separately in Edge.
+
+| Action | Reported speech and observations |
+|---|---|
+| Focus the editor | “CSS code, edit” followed by the starter CSS, Tab and Control plus Enter instructions. |
+| Inspect the preview | “Save” followed by browser tab details. Selecting Cancel produced “Exercise preview document, cancel button”. The preview opening announcement was unclear. |
+| Check the 12px starter | “Attempt saved.” The listener later confirmed “Set the toolbar gap to 16px”. |
+| Change the gap to 16px and check again | “Two of two checks passed. Met use a flex row on dot toolbar. Met set the toolbar gap to sixteen px. Attempt saved.” The listener reported these after submission without another click. |
+| Follow the checked lesson link | “Learning paths navigation, link, Flexbox spacing, current page.” Edge showed a checkmark. The listener reported the current page and lesson position. |
+| Select the progress text | “One of four exercises complete.” This required navigating to the count. Automatic announcement of the count and spoken interpretation of the checkmark remain unconfirmed. |
+
+The listening check covers this exercise in one browser and screen reader. The [keyboard report](../evidence/keyboard-final.json) covers separate automated checks.
 
 ## Local review
 

@@ -404,17 +404,17 @@
   {
     "id": "C14",
     "requirement": "Accessibility inspection completed.",
-    "procedure": "Inspect concepts, approval and production browser evidence",
+    "procedure": "Inspect production controls and collect live Windows Narrator observations in Edge.",
     "expected": "Accessibility inspection completed.",
-    "actual": "Windows Narrator ran in Edge. Preview and feedback were exposed in the accessibility tree. Audio capture unavailable. Second capability check confirmed audio input unavailable.",
+    "actual": "The listener confirmed the editor, preview controls, corrective feedback, two passing checks, attempt status and progress after navigation.",
     "evidence": [
       "docs/release-review.md",
       "evidence/keyboard-final.json",
       "evidence/chromium-languages.json"
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
-    "status": "PARTIAL",
-    "remaining": "Verify spoken status and completion announcements with a listener."
+    "status": "VERIFIED",
+    "remaining": "Automatic progress speech and interpretation of the checkmark remain unconfirmed."
   },
   {
     "id": "C15",
@@ -897,7 +897,7 @@
     ],
     "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "VERIFIED",
-    "remaining": "Refresh before publication"
+    "remaining": "Recheck new commits before any additional publication."
   },
   {
     "id": "F06",
@@ -911,7 +911,7 @@
     ],
     "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "VERIFIED",
-    "remaining": "Refresh before publication"
+    "remaining": "Repeat for dependency changes or new advisories."
   },
   {
     "id": "F07",
@@ -925,7 +925,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Recheck distribution notices on release"
+    "remaining": "Check bundled notices separately if distributing a compiled application."
   },
   {
     "id": "F08",
@@ -955,7 +955,7 @@
     ],
     "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "VERIFIED",
-    "remaining": "Refresh before release"
+    "remaining": "Review changes to security boundaries or dependencies."
   },
   {
     "id": "G01",
@@ -1124,7 +1124,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Update before publication"
+    "remaining": "Refresh after publication."
   },
   {
     "id": "H02",
@@ -1284,7 +1284,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Update before publication"
+    "remaining": "Refresh after publication."
   },
   {
     "id": "H12",
@@ -1299,7 +1299,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Update before publication"
+    "remaining": "Refresh after publication."
   },
   {
     "id": "H13",
@@ -1314,7 +1314,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Update before publication"
+    "remaining": "Refresh after publication."
   },
   {
     "id": "H14",
@@ -1329,7 +1329,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Update before publication"
+    "remaining": "Refresh after publication."
   },
   {
     "id": "I01",
@@ -1389,7 +1389,7 @@
     ],
     "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "VERIFIED",
-    "remaining": "Refresh on release"
+    "remaining": "Recheck any new claims against their evidence."
   },
   {
     "id": "I05",
@@ -1404,7 +1404,7 @@
     ],
     "commit": "00201acaf96437808bf8663752b69bc86a207deb",
     "status": "VERIFIED",
-    "remaining": "Refresh on release"
+    "remaining": "Recheck any new claims against their evidence."
   },
   {
     "id": "I06",
@@ -1416,16 +1416,16 @@
       "docs/release-review.md",
       "docs/publication.md"
     ],
-    "commit": "f16854d779e86432c0e76e2461bc8ceb49aa7d10",
-    "status": "PARTIAL",
-    "remaining": "Obtain spoken feedback evidence before publication."
+    "commit": "bcd0d8a56e8bb5bdc25f83eca18f0469d2087094",
+    "status": "VERIFIED",
+    "remaining": "Authorization covers the public GitHub repository. A hosted application requires separate approval."
   },
   {
     "id": "I07",
     "requirement": "Public repository verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Public repository verified if published.",
-    "actual": "Publication pending authorization and release audit",
+    "actual": "Authorized after manual listening and safety review. Public verification pending.",
     "evidence": [
       "docs/release-review.md",
       "docs/publication.md"
@@ -1439,7 +1439,7 @@
     "requirement": "Exact remote SHA verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Exact remote SHA verified if published.",
-    "actual": "Publication pending authorization and release audit",
+    "actual": "Authorized after manual listening and safety review. Public verification pending.",
     "evidence": [
       "docs/release-review.md",
       "docs/publication.md"
@@ -1453,7 +1453,7 @@
     "requirement": "Hosted CI verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Hosted CI verified if published.",
-    "actual": "Publication pending authorization and release audit",
+    "actual": "Authorized after manual listening and safety review. Public verification pending.",
     "evidence": [
       "docs/release-review.md",
       "docs/publication.md"
@@ -1481,7 +1481,7 @@
     "requirement": "Independent public checkout verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Independent public checkout verified if published.",
-    "actual": "Publication pending authorization and release audit",
+    "actual": "Authorized after manual listening and safety review. Public verification pending.",
     "evidence": [
       "docs/release-review.md",
       "docs/publication.md"
@@ -1593,7 +1593,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "PARTIAL",
-    "remaining": "Confirm spoken feedback and verify published release."
+    "remaining": "Verify published release."
   },
   {
     "id": "X07",
