@@ -1,5 +1,5 @@
 {
-  "source": "f16854d779e86432c0e76e2461bc8ceb49aa7d10",
+  "source": "3e06fd397d5d8bd09da21dd50352e71fb51986c7",
   "scope": "Local production candidate. Public release pending.",
   "node": "v24.20.0",
   "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
@@ -53,14 +53,14 @@
     "classification": "Requires targeted re-verification after documentation changes."
   },
   "files": {
-    "README.md": "46b9cb3fb6c9f9a196c081318bc798dd9969e6b932238aa8238504d04e67030f",
+    "README.md": "9d36286c11e224ee3ff8f0d316820d3ab53ffce3d46293f9c86d78f76aa81555",
     "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
     "db/001.sql": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
     "design/A.png": "03b99817ab546d67092df51e81ac34f5d8ac43016093d07612e80eab1cc95636",
     "design/B.png": "e01d86bcf0ece851f833f846acf2e45b38c936d7e0251c9cf5f1691cd5a08ee5",
     "design/C.png": "96f8f386fe26c9598b67f98a5a82d55a54d51416b3d78c660d02e8a4ab79af39",
-    "docs/acceptance.json": "a5e87797831c7afc213f6fee4a2ed10031fd87d08ba66d03038e73afd6a912b3",
-    "docs/jd.json": "93079e627d28508bb673643b70970a6c8af37ec06ebb17359b4761c8a57996ee",
+    "docs/acceptance.json": "cf6cd4edc83aba25297af904877f76010eed560b8cea526eeda5b5035fce7226",
+    "docs/jd.json": "b7409a15ea2ef3a6f7614183ef5afd23350712d449f44a5176e0ae99028ff162",
     "evidence/units.json": "76d39401b88ddcf28086a66c7aa48b44640677b11527abdb06174c0b0f033cd9",
     "evidence/coverage.json": "86eb306726b80b9dc7db9014b9555bf4f1c8b0352a53c38f8aeea27644cbaa50",
     "evidence/npm-audit.json": "5b9223fc2cefe669105119e4ed6c6fcefe76d8abcf2d5bc3bf72e5186067aa21",
@@ -160,21 +160,21 @@
     "evidence/workspace-split.png": "0aec9ee880a581a170c947d106e2cd26fdd36f8df35082dcab3ff9949aa16096",
     "evidence/workspace-strict.png": "0aec9ee880a581a170c947d106e2cd26fdd36f8df35082dcab3ff9949aa16096",
     "docs/runtime-resume.md": "ac25520e8324a134f6210caadb83772a6e57ed0d0ec8d56dbe95f9985183172a",
-    "docs/release-review.md": "1336beb51de5c74150a526f950c9e214fd58b83906fa20ebb7bff9e825b0145b",
-    "docs/publication.md": "669fecb4629d324b749c7dca7a376a3e554c9a26697efcc33deae9f7a16a5cd2",
+    "docs/release-review.md": "b875704b864fcddabc199475103ba2ee163d5ea19217fe18815c2527082ea9d3",
+    "docs/publication.md": "854afca4c864be42b23779146d8b25b4731ec0378abc3097c215adf5e241c3a6",
     "docs/decisions.md": "0e8f117bba3f555f1aa0bfbed5e30146b509169cbe7d0240be42a29adcc78251",
-    "docs/handover.md": "b2a7a142bcf5f16cc3a8a845f53e0eff80062f47507485d835751c2705007af3",
-    "docs/status.md": "07d1928d6d7fedb7f839e8a15e21549c91bec3a2147d45d08bd05b0268a3b48c",
-    "docs/interview.md": "bf3a8aba4a22d3d9ff019581eccc6f97186b790d4c6c41f831f26400ea82d69a",
+    "docs/handover.md": "f5b11ff7a47352e4cb7a1833615a60b05b03f37c6f7cad44c29ad54879646de6",
+    "docs/status.md": "c311e778f34ac7f92972c62bc018b5973e2b26c6ff5c59ef4546a561b9ab083e",
+    "docs/interview.md": "14b025cad6382423626ce9154f04ac8a0b29d4071a794b8791a6b8cad191ad6e",
     "docs/resume.md": "b3c4e4e4c907fccefbd69707d98f3dc1b013f33b2319b0b5ece6bb5a094c69ce",
     "docs/operations.md": "ae3666f0c2e227a7741fd591f2110b71c3e42b69f81c4da3f8393e30b2f72095",
     "docs/verification.md": "208038e1ff26f2af461e23146ea3d86927239791b65ade46433517b3ee5533d7",
     "docs/parity.md": "e6fd069d36eecb3e086e035b73f6fdcfd7f1976bb60b96348d3744154e2d0e12",
-    "docs/jd.md": "165582e68db7bf7b5292c1463d8e36d59764a92760e7f709242349ed5e486896"
+    "docs/jd.md": "346816ed834d614fce18281acf44d68ea80e676c16eb6dd4adb012565df382fa"
   },
   "counts": {
-    "VERIFIED": 96,
-    "PARTIAL": 5,
+    "VERIFIED": 98,
+    "PARTIAL": 3,
     "BLOCKED": 5
   },
   "gates": {
