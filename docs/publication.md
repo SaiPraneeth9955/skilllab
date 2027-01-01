@@ -2,6 +2,10 @@
 
 The authorized destination is `https://github.com/SaiPraneeth9955/skilllab`. The initial account check matched the owner and the repository lookup returned 404. Confirm availability before creation. Git Credential Manager is installed. The GitHub connector can inspect repositories and workflow runs but lacks repository creation. The commands below require GitHub CLI or an equivalent authorized repository creation step in GitHub.
 
+## Published release
+
+The [public repository](https://github.com/SaiPraneeth9955/skilllab) was created through the GitHub API using the authenticated Git account. The public main branch matched [61753a8](https://github.com/SaiPraneeth9955/skilllab/commit/61753a829782f2c918c58002ad49199607f25d4c). The [hosted run](https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490) passed and uploaded browser results. The [release record](../evidence/public-release.json) captures the exact checks. Later documentation revisions have their own commit and workflow identities.
+
 ## Before publication
 
 The user authorized publication of the full public Git history, documentation, screenshots, video and PDF after successful Narrator verification and safety checks. The [release review](release-review.md) records the listening results and the history inspection. Check the current release ledger and confirm the intended commit. Keep the local database, private comparison, ignored files and backup out of the repository. The hosted application requires its own scope and authorization.

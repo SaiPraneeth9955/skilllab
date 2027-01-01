@@ -62,14 +62,14 @@
     "requirement": "Applicable JD requirements traced.",
     "procedure": "Exercise the product and inspect the JD matrix",
     "expected": "Applicable JD requirements traced.",
-    "actual": "21 JD entries mapped to source, evidence and limitations. 18 verified, two partial, one blocked.",
+    "actual": "21 JD entries mapped to source, evidence and limitations. 19 verified and two partial.",
     "evidence": [
       "docs/jd.json",
       "docs/jd.md"
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Complete open competencies before release"
+    "remaining": "JD12 retains the timing regression. JD21 requires a candidate explanation."
   },
   {
     "id": "A06",
@@ -1088,15 +1088,16 @@
     "requirement": "CI configuration verified.",
     "procedure": "Inspect Git and execute local verification commands",
     "expected": "CI configuration verified.",
-    "actual": "Local equivalents checked. GitHub workflow requires an authorized push.",
+    "actual": "The hosted verify job passed for the published SHA.",
     "evidence": [
       "docs/release-review.md",
       ".github/workflows/verify.yml",
-      "docs/runtime-resume.md"
+      "docs/runtime-resume.md",
+      "evidence/public-release.json"
     ],
-    "commit": "00201acaf96437808bf8663752b69bc86a207deb",
-    "status": "PARTIAL",
-    "remaining": "Check workflow on exact remote SHA."
+    "commit": "61753a829782f2c918c58002ad49199607f25d4c",
+    "status": "VERIFIED",
+    "remaining": "Check each subsequent workflow independently."
   },
   {
     "id": "G10",
@@ -1124,7 +1125,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Refresh after publication."
+    "remaining": "Check changes against the published release evidence."
   },
   {
     "id": "H02",
@@ -1284,7 +1285,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Refresh after publication."
+    "remaining": "Check changes against the published release evidence."
   },
   {
     "id": "H12",
@@ -1299,7 +1300,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Refresh after publication."
+    "remaining": "Check changes against the published release evidence."
   },
   {
     "id": "H13",
@@ -1314,7 +1315,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Refresh after publication."
+    "remaining": "Check changes against the published release evidence."
   },
   {
     "id": "H14",
@@ -1329,7 +1330,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Refresh after publication."
+    "remaining": "Check changes against the published release evidence."
   },
   {
     "id": "I01",
@@ -1367,14 +1368,14 @@
     "requirement": "JD traceability verified.",
     "procedure": "Check release records and independent verification",
     "expected": "JD traceability verified.",
-    "actual": "21 JD entries mapped to source, evidence and limitations. 18 verified, two partial, one blocked.",
+    "actual": "21 JD entries mapped to source, evidence and limitations. 19 verified and two partial.",
     "evidence": [
       "docs/jd.json",
       "docs/jd.md"
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Complete open competencies before release"
+    "remaining": "JD12 retains the timing regression. JD21 requires a candidate explanation."
   },
   {
     "id": "I04",
@@ -1425,42 +1426,45 @@
     "requirement": "Public repository verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Public repository verified if published.",
-    "actual": "Authorized after manual listening and safety review. Public verification pending.",
+    "actual": "Public GitHub repository returned HTTP 200 without authentication. The public API reported main as its default branch.",
     "evidence": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
-    "commit": null,
-    "status": "BLOCKED",
-    "remaining": "Verify after authorized release"
+    "commit": "61753a829782f2c918c58002ad49199607f25d4c",
+    "status": "VERIFIED",
+    "remaining": "Recheck on visibility changes."
   },
   {
     "id": "I08",
     "requirement": "Exact remote SHA verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Exact remote SHA verified if published.",
-    "actual": "Authorized after manual listening and safety review. Public verification pending.",
+    "actual": "Unauthenticated Git lookup and the independent checkout matched the release SHA on main.",
     "evidence": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
-    "commit": null,
-    "status": "BLOCKED",
-    "remaining": "Verify after authorized release"
+    "commit": "61753a829782f2c918c58002ad49199607f25d4c",
+    "status": "VERIFIED",
+    "remaining": "Check each subsequent published SHA separately."
   },
   {
     "id": "I09",
     "requirement": "Hosted CI verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Hosted CI verified if published.",
-    "actual": "Authorized after manual listening and safety review. Public verification pending.",
+    "actual": "GitHub Actions run https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490 succeeded and uploaded browser-results.",
     "evidence": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
-    "commit": null,
-    "status": "BLOCKED",
-    "remaining": "Verify after authorized release"
+    "commit": "61753a829782f2c918c58002ad49199607f25d4c",
+    "status": "VERIFIED",
+    "remaining": "Browser artifact retention is seven days."
   },
   {
     "id": "I10",
@@ -1481,14 +1485,15 @@
     "requirement": "Independent public checkout verified if published.",
     "procedure": "Check release records and independent verification",
     "expected": "Independent public checkout verified if published.",
-    "actual": "Authorized after manual listening and safety review. Public verification pending.",
+    "actual": "A fresh public clone installed, built and matched all eight asset hashes. The isolated PostgreSQL exercise saved and reloaded a passing draft and progress.",
     "evidence": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
-    "commit": null,
-    "status": "BLOCKED",
-    "remaining": "Verify after authorized release"
+    "commit": "61753a829782f2c918c58002ad49199607f25d4c",
+    "status": "VERIFIED",
+    "remaining": "Repeat for changed runtime inputs."
   },
   {
     "id": "I12",
@@ -1502,7 +1507,7 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Update after release"
+    "remaining": "Check changes against the published release evidence."
   },
   {
     "id": "X01",
@@ -1553,14 +1558,14 @@
     "requirement": "Audit the original SmartED JD against 21 competencies",
     "procedure": "Read JD and match evidence to tests",
     "expected": "Audit the original SmartED JD against 21 competencies",
-    "actual": "21 JD entries mapped to source, evidence and limitations. 18 verified, two partial, one blocked.",
+    "actual": "21 JD entries mapped to source, evidence and limitations. 19 verified and two partial.",
     "evidence": [
       "docs/jd.json",
       "docs/jd.md"
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Complete open competencies before release"
+    "remaining": "JD12 retains the timing regression. JD21 requires a candidate explanation."
   },
   {
     "id": "X05",
@@ -1575,25 +1580,26 @@
     ],
     "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
     "status": "VERIFIED",
-    "remaining": "Check remote artifacts after publication"
+    "remaining": "Check changes against the published release evidence."
   },
   {
     "id": "X06",
     "requirement": "Challenge final release evidence independently",
     "procedure": "Inspect raw reports and repeat invalidated checks",
     "expected": "Challenge final release evidence independently",
-    "actual": "Asset hashes, release input parity, README links and media reviewed. Controlled timing comparison complete. Full history and media review complete.",
+    "actual": "Local review and independent public checks confirmed the runtime, evidence, documentation and hosted workflow.",
     "evidence": [
       "docs/release-review.md",
       "evidence/checkout-final.json",
       "evidence/restore.json",
       "evidence/manifest.json",
       "evidence/catalog-timing.json",
-      "evidence/closure-check.json"
+      "evidence/closure-check.json",
+      "evidence/public-release.json"
     ],
-    "commit": "5a5228f78d1d9a68f82faf3cb3906c283bc7570a",
-    "status": "PARTIAL",
-    "remaining": "Verify published release."
+    "commit": "61753a829782f2c918c58002ad49199607f25d4c",
+    "status": "VERIFIED",
+    "remaining": "Historical documentation parity remains open under X01."
   },
   {
     "id": "X07",

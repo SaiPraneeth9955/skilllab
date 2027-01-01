@@ -88,7 +88,9 @@ const manifest = {
   source: execFileSync("git", ["rev-parse", "HEAD"], {
     encoding: "utf8",
   }).trim(),
-  scope: "Local production candidate. Public release pending.",
+  scope: existsSync("evidence/public-release.json")
+    ? "Public release and subsequent evidence records. See evidence/public-release.json for the verified release SHA."
+    : "Local production candidate. Public release pending.",
   node: inventory.node,
   lock: hash("package-lock.json"),
   inventoryLock: inventory.lock,

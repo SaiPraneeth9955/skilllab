@@ -18,7 +18,7 @@ Source SmartED-Junior-Web-Developer-Intern-JD.pdf, SHA-256 7ADDFA99DE25ABBD9C90F
 | JD12 | Page speed improvement. | Editor loading and profiling | scripts/measure.mjs, web/Editor.tsx, web/main.tsx | E01, E05, E07, scripts/catalog-timing.mjs | PARTIAL |
 | JD13 | Usability improvement. | Keyboard navigation and hints | web/Catalog.tsx, web/Workspace.tsx | E10, E18, [C14](release-review.md#accessibility-follow-up) | VERIFIED |
 | JD14 | Git version control. | Local history and lockfile | .git | git log --oneline | VERIFIED |
-| JD15 | GitHub repository workflow. | Actions and authorized release | .github/workflows/verify.yml | E22 | BLOCKED |
+| JD15 | GitHub repository workflow. | Actions and authorized release | .github/workflows/verify.yml | E22, G09, I07, I08, I09, I11 | VERIFIED |
 | JD16 | Logical thinking. | Deterministic checks | domain/exercises.ts | E08, E11 | VERIFIED |
 | JD17 | Problem-solving. | Conflict recovery | domain/progress.ts | E16, E17 | VERIFIED |
 | JD18 | Learning new tools and frameworks. | Editor and interpreter feasibility | domain/program.ts, web/Editor.tsx | scripts/compare-editors.mjs | VERIFIED |
@@ -26,6 +26,6 @@ Source SmartED-Junior-Web-Developer-Intern-JD.pdf, SHA-256 7ADDFA99DE25ABBD9C90F
 | JD20 | Personal project evidence. | Standalone project | README.md | E22 | VERIFIED |
 | JD21 | Ability to explain the implemented project. | Interview explanations and runnable examples | docs/interview.md | E08, E16 | PARTIAL |
 
-The audit covers 18 verified, two partial and one blocked competency. JD12 remains partial because transfer savings did not improve measured readiness. JD15 needs a public repository workflow. JD21 requires the candidate to explain their work. See the [release review](release-review.md).
+The audit covers 19 verified and two partial competencies. JD12 remains partial because transfer savings did not improve measured readiness. JD15 is supported by the [hosted workflow](https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490) and [public checkout](../evidence/public-release.json). JD21 requires the candidate to explain their work. See the [release review](release-review.md).
 
 The role includes working with UI/UX designers and backend developers, participating in project discussions and code reviews, and using feedback. These require actual participants and records. Degree eligibility and availability for six months on site in Bengaluru are candidate-specific. The project cannot establish these claims.

@@ -1,0 +1,138 @@
+{
+  "repository": "https://github.com/SaiPraneeth9955/skilllab",
+  "visibility": "public",
+  "branch": "main",
+  "remote": "61753a829782f2c918c58002ad49199607f25d4c",
+  "verification": "Unauthenticated repository request, Git branch lookup, recursive tree comparison and independent clone",
+  "checkout": {
+    "source": "61753a829782f2c918c58002ad49199607f25d4c",
+    "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
+    "migration": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
+    "assetsMatched": 8,
+    "clean": true,
+    "db": "fresh isolated database",
+    "result": "Migrated, previewed, passed both checks, saved and reloaded the draft and progress",
+    "browser": "161.0.8219.4",
+    "node": "v24.20.0"
+  },
+  "links": {
+    "sha": "61753a829782f2c918c58002ad49199607f25d4c",
+    "links": 208,
+    "files": 168,
+    "hashes": 118,
+    "direct": [
+      "README.md",
+      "docs/decisions.md",
+      "docs/dependencies.md",
+      "docs/api.md",
+      "docs/threat-model.md",
+      "docs/operations.md",
+      "docs/preflight.md",
+      "docs/verification.md",
+      "docs/test-strategy.md",
+      "docs/runtime-resume.md",
+      "docs/jd.md",
+      "docs/resume.md",
+      "docs/interview.md",
+      "design/A.png",
+      "evidence/workspace-strict.png",
+      "evidence/chromium-375.png",
+      "evidence/skilllab-final.pdf",
+      "evidence/skilllab-final.mp4",
+      "docs/release-review.md",
+      "docs/publication.md",
+      "docs/parity.md",
+      "docs/status.md"
+    ]
+  },
+  "ci": {
+    "sha": "61753a829782f2c918c58002ad49199607f25d4c",
+    "url": "https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490",
+    "attempt": 1,
+    "conclusion": "success",
+    "job": "https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490/job/164421735254",
+    "steps": [
+      [
+        "Set up job",
+        "success"
+      ],
+      [
+        "Initialize containers",
+        "success"
+      ],
+      [
+        "Run actions/checkout@v5",
+        "success"
+      ],
+      [
+        "Run actions/setup-node@v6",
+        "success"
+      ],
+      [
+        "Run npm ci",
+        "success"
+      ],
+      [
+        "Run npm run format:check",
+        "success"
+      ],
+      [
+        "Run npm run lint",
+        "success"
+      ],
+      [
+        "Run npm run typecheck",
+        "success"
+      ],
+      [
+        "Run npm run db:migrate",
+        "success"
+      ],
+      [
+        "Run npm run test:coverage",
+        "success"
+      ],
+      [
+        "Run npm audit --audit-level=high",
+        "success"
+      ],
+      [
+        "Run npm run build",
+        "success"
+      ],
+      [
+        "Run npx playwright install --with-deps chromium firefox webkit",
+        "success"
+      ],
+      [
+        "Run npm run test:e2e",
+        "success"
+      ],
+      [
+        "Run actions/upload-artifact@v4",
+        "success"
+      ],
+      [
+        "Post Run actions/setup-node@v6",
+        "success"
+      ],
+      [
+        "Post Run actions/checkout@v5",
+        "success"
+      ],
+      [
+        "Stop containers",
+        "success"
+      ],
+      [
+        "Complete job",
+        "success"
+      ]
+    ],
+    "artifact": {
+      "id": 18383929274,
+      "name": "browser-results",
+      "bytes": 1896353
+    }
+  }
+}

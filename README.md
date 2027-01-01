@@ -1,6 +1,6 @@
 # SkillLab
 
-SkillLab is a browser-based learning platform for practicing HTML, CSS and JavaScript. A learner can read a short explanation, edit starter code, run a preview and check the result. The project is a local candidate with outstanding production verification.
+SkillLab is a browser-based learning platform for practicing HTML, CSS and JavaScript. A learner can read a short explanation, edit starter code, run a preview and check the result. The [release review](docs/release-review.md) records the production checks and their limits.
 
 [Learning](#learning) · [Architecture](#architecture) · [Data](#data) · [API](#api) · [Setup](#setup) · [Verification](#verification) · [Release](#release)
 
@@ -111,7 +111,7 @@ The Node baseline measures toolbar checks and preview serialization. The [raw sa
 
 ## JD
 
-[SmartED traceability](docs/jd.md) maps the 21 addendum competencies to source and checks. [Résumé evidence](docs/resume.md) and [interview notes](docs/interview.md) describe the local project and its limitations.
+[SmartED traceability](docs/jd.md) maps the 21 addendum competencies to source and checks. [Résumé evidence](docs/resume.md) and [interview notes](docs/interview.md) describe the project and its limitations.
 
 ## Operations
 
@@ -119,7 +119,7 @@ The [runbook](docs/operations.md) covers database setup, recovery and troublesho
 
 ## Release
 
-[Approved design A](design/A.png) is a concept board. [Desktop](evidence/workspace-strict.png) and [mobile](evidence/chromium-375.png) captures show the split build. The [briefing](evidence/skilllab-final.pdf) and [captioned walkthrough](evidence/skilllab-final.mp4) show runtime revision `5a5228f`. Commit `2b1df0d` packaged the same application with its evidence. The [clean checkout](evidence/checkout-final.json) reproduced all eight final asset hashes. A listener verified Flexbox feedback and progress in Windows Narrator. The count was read after navigation. Hosted CI awaits the public push. A hosted application requires separate approval. The [workflow](.github/workflows/verify.yml) defines local-equivalent CI stages. The [release review](docs/release-review.md) explains the tested source and documentation commits. [Publication procedure](docs/publication.md)
+[Approved design A](design/A.png) is a concept board. [Desktop](evidence/workspace-strict.png) and [mobile](evidence/chromium-375.png) captures show the split build. The [briefing](evidence/skilllab-final.pdf) and [captioned walkthrough](evidence/skilllab-final.mp4) show runtime revision `5a5228f`. Commit `2b1df0d` packaged the same application with its evidence. The [clean checkout](evidence/checkout-final.json) reproduced all eight final asset hashes. A listener verified Flexbox feedback and progress in Windows Narrator. The count was read after navigation. The [public release](https://github.com/SaiPraneeth9955/skilllab/commit/61753a829782f2c918c58002ad49199607f25d4c) passed [GitHub Actions](https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490). The [independent public checkout](evidence/public-release.json) matched all eight production assets. A hosted application requires separate approval. The [workflow](.github/workflows/verify.yml) defines local-equivalent CI stages. The [release review](docs/release-review.md) explains the tested source and documentation commits. [Publication procedure](docs/publication.md)
 
 [Acceptance ledger](docs/acceptance.json) · [Documentation parity](docs/parity.md) · [Execution status](docs/status.md) · [Evidence manifest](evidence/manifest.json)
 

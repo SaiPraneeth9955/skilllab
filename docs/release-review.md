@@ -5,15 +5,15 @@ The tested application is **5a5228f**. The briefing, walkthrough and independent
 | Gate | Review and disposition |
 |---|---|
 | C14 | A listener confirmed the editor, preview controls, corrective feedback, passing checks, save status and exercise count in Windows Narrator. The count was read after navigation. |
-| G09 | The workflow parses and its local stages have evidence. Hosted execution requires the exact pushed SHA. |
+| G09 | The [hosted workflow](https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490) passed for 61753a8. |
 | X01 | The original 60-section historical contract remains unavailable. The supplied substitute is mapped in [parity](parity.md). Historical parity remains unverified. |
-| X06 | Local review checked the release inputs, evidence, independent checkout and live listening results. Public verification is tracked separately. |
+| X06 | Local review checked the release inputs, evidence, independent checkout and live listening results. The [public verification](../evidence/public-release.json) confirmed the release SHA, checkout, workflow and media. |
 | I06 | The user authorized publication to `SaiPraneeth9955/skilllab` after the manual Narrator check and publication safety review. |
-| I07 | Verify public visibility by reading the repository while signed out. |
-| I08 | Compare the remote branch head to the approved local SHA. |
-| I09 | Inspect the exact commit's hosted workflow, job statuses and artifacts. |
+| I07 | The repository returned HTTP 200 without authentication. |
+| I08 | The remote main head matched the approved release 61753a8. |
+| I09 | The verify job succeeded and uploaded browser-results. |
 | I10 | A public app needs a separate deployment decision and verified storage. The local video is available. |
-| I11 | Repeat setup from a new public checkout with isolated data. |
+| I11 | A fresh public checkout matched eight assets and restored a saved draft and progress with isolated data. |
 
 ## Timing investigation
 

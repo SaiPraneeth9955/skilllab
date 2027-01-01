@@ -1,6 +1,6 @@
 {
-  "source": "3e06fd397d5d8bd09da21dd50352e71fb51986c7",
-  "scope": "Local production candidate. Public release pending.",
+  "source": "61753a829782f2c918c58002ad49199607f25d4c",
+  "scope": "Public release and subsequent evidence records. See evidence/public-release.json for the verified release SHA.",
   "node": "v24.20.0",
   "lock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
   "inventoryLock": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
@@ -53,14 +53,14 @@
     "classification": "Requires targeted re-verification after documentation changes."
   },
   "files": {
-    "README.md": "9d36286c11e224ee3ff8f0d316820d3ab53ffce3d46293f9c86d78f76aa81555",
+    "README.md": "059d83cd72ebce28a7422c3b4c7956153f6a2b510e5989fc2358cc32ccfa3892",
     "package-lock.json": "5e0c35d6a7b8dc25371fe5138abf3e9699f3303e73e49aecba57bfbd2ecb367d",
     "db/001.sql": "aeb4a2e36cd4c7b19e3fc475d96decec9cbce1b8045047896b7283f2bec2a227",
     "design/A.png": "03b99817ab546d67092df51e81ac34f5d8ac43016093d07612e80eab1cc95636",
     "design/B.png": "e01d86bcf0ece851f833f846acf2e45b38c936d7e0251c9cf5f1691cd5a08ee5",
     "design/C.png": "96f8f386fe26c9598b67f98a5a82d55a54d51416b3d78c660d02e8a4ab79af39",
-    "docs/acceptance.json": "cf6cd4edc83aba25297af904877f76010eed560b8cea526eeda5b5035fce7226",
-    "docs/jd.json": "b7409a15ea2ef3a6f7614183ef5afd23350712d449f44a5176e0ae99028ff162",
+    "docs/acceptance.json": "f8a6148ddf384b22e979f53b4f90b1d38c434cf4b6ef280bd8a64a12b79aacb8",
+    "docs/jd.json": "57bb4d3f2ee19c00d170e4190fb4f95e8e239fb3e2ce9e32488ab686278c2358",
     "evidence/units.json": "76d39401b88ddcf28086a66c7aa48b44640677b11527abdb06174c0b0f033cd9",
     "evidence/coverage.json": "86eb306726b80b9dc7db9014b9555bf4f1c8b0352a53c38f8aeea27644cbaa50",
     "evidence/npm-audit.json": "5b9223fc2cefe669105119e4ed6c6fcefe76d8abcf2d5bc3bf72e5186067aa21",
@@ -143,6 +143,7 @@
     "evidence/performance-strict.json": "dd9bdd7a4ea9fb9c9f548dabba40e9c1e5b4c01329b43528a42ca554f3707cb3",
     "evidence/postgres-utc.json": "79851675aac00095704a1dea8f3c5f4e747c235ca48aaba642e56ad188ff45ed",
     "evidence/postgres.json": "a84f700fa99393edbb7b03bd42fcf68cf519c7aa4effb08008ea14ba72f1bcae",
+    "evidence/public-release.json": "231402b450ef2992ee87708b2ec0ffb99f39263b9e03f01befd6e974e0eaa95c",
     "evidence/react-profile.json": "be127681a248a73b64139fac1e9f15eb6a60997478556305cf7608dcfe0001d3",
     "evidence/restore.json": "31726bc6d3f585976e002be3eeed9268e81d1118cd844a189af08c35eaa18ee7",
     "evidence/skilllab-final.mp4": "f084705856b56ed949f09dcd43fe3216591de34b938c407d0ada43e40c293178",
@@ -160,22 +161,22 @@
     "evidence/workspace-split.png": "0aec9ee880a581a170c947d106e2cd26fdd36f8df35082dcab3ff9949aa16096",
     "evidence/workspace-strict.png": "0aec9ee880a581a170c947d106e2cd26fdd36f8df35082dcab3ff9949aa16096",
     "docs/runtime-resume.md": "ac25520e8324a134f6210caadb83772a6e57ed0d0ec8d56dbe95f9985183172a",
-    "docs/release-review.md": "b875704b864fcddabc199475103ba2ee163d5ea19217fe18815c2527082ea9d3",
-    "docs/publication.md": "854afca4c864be42b23779146d8b25b4731ec0378abc3097c215adf5e241c3a6",
+    "docs/release-review.md": "4573a89c961274870ee2daf6e3785bf6a159d6d6def226a646d05e9789f888c4",
+    "docs/publication.md": "c92d996a8aca9fca70d896ee2aa0fe90da828dc6a12081f6eb90e5f39e4b6f35",
     "docs/decisions.md": "0e8f117bba3f555f1aa0bfbed5e30146b509169cbe7d0240be42a29adcc78251",
-    "docs/handover.md": "f5b11ff7a47352e4cb7a1833615a60b05b03f37c6f7cad44c29ad54879646de6",
-    "docs/status.md": "c311e778f34ac7f92972c62bc018b5973e2b26c6ff5c59ef4546a561b9ab083e",
+    "docs/handover.md": "8f77260758ff21a1144328a3658a10b6341a9ed12a75e3804b23557c4125230f",
+    "docs/status.md": "f33da0127ed1d877510628326df792ac47ddf3572ec43097598b0c472acab2c9",
     "docs/interview.md": "14b025cad6382423626ce9154f04ac8a0b29d4071a794b8791a6b8cad191ad6e",
-    "docs/resume.md": "b3c4e4e4c907fccefbd69707d98f3dc1b013f33b2319b0b5ece6bb5a094c69ce",
+    "docs/resume.md": "25634f627ea23956ac0aeb3db97a418313bffb4a6d250ed307df6c0fb0f6b868",
     "docs/operations.md": "ae3666f0c2e227a7741fd591f2110b71c3e42b69f81c4da3f8393e30b2f72095",
     "docs/verification.md": "208038e1ff26f2af461e23146ea3d86927239791b65ade46433517b3ee5533d7",
     "docs/parity.md": "e6fd069d36eecb3e086e035b73f6fdcfd7f1976bb60b96348d3744154e2d0e12",
-    "docs/jd.md": "346816ed834d614fce18281acf44d68ea80e676c16eb6dd4adb012565df382fa"
+    "docs/jd.md": "518929917fe1b7cce33f792b932212094dfa0516d20efc4375809bfb7ed29bd8"
   },
   "counts": {
-    "VERIFIED": 98,
-    "PARTIAL": 3,
-    "BLOCKED": 5
+    "VERIFIED": 104,
+    "BLOCKED": 1,
+    "PARTIAL": 1
   },
   "gates": {
     "A01": [
@@ -555,7 +556,8 @@
     "G09": [
       "docs/release-review.md",
       ".github/workflows/verify.yml",
-      "docs/runtime-resume.md"
+      "docs/runtime-resume.md",
+      "evidence/public-release.json"
     ],
     "G10": [
       "docs/status.md"
@@ -671,15 +673,18 @@
     ],
     "I07": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
     "I08": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
     "I09": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
     "I10": [
       "docs/release-review.md",
@@ -687,7 +692,8 @@
     ],
     "I11": [
       "docs/release-review.md",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
     "I12": [
       "docs/handover.md",
@@ -722,7 +728,8 @@
       "evidence/restore.json",
       "evidence/manifest.json",
       "evidence/catalog-timing.json",
-      "evidence/closure-check.json"
+      "evidence/closure-check.json",
+      "evidence/public-release.json"
     ],
     "X07": [
       "docs/runtime-resume.md",

@@ -9,4 +9,6 @@ Personal project for web development practice. React.js, TypeScript, HTML, CSS, 
 
 - Reduced the catalog JavaScript entry from 880 kB to 367 kB by loading the practice workspace on demand. [Baseline](../evidence/build-baseline.json) · [Final build](../evidence/build-accessible.json)
 
+- Published SkillLab on GitHub with a PostgreSQL-backed Actions workflow. Reproduced eight production asset hashes from a fresh public clone and verified draft recovery after reload. [Workflow](https://github.com/SaiPraneeth9955/skilllab/actions/runs/53097188490) · [Release record](../evidence/public-release.json)
+
 The measurements describe local tests. The smaller bundle did not reduce the measured time to a valid resume link. [Controlled comparison](../evidence/catalog-timing.json)

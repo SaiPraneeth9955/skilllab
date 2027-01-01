@@ -297,14 +297,20 @@
       ".github/workflows/verify.yml"
     ],
     "tests": [
-      "E22"
+      "E22",
+      "G09",
+      "I07",
+      "I08",
+      "I09",
+      "I11"
     ],
     "evidence": [
       ".github/workflows/verify.yml",
-      "docs/publication.md"
+      "docs/publication.md",
+      "evidence/public-release.json"
     ],
-    "status": "BLOCKED",
-    "limitation": "Publication authorized. Public push and hosted CI verification pending.",
+    "status": "VERIFIED",
+    "limitation": "Public repository and hosted CI verified for 61753a829782f2c918c58002ad49199607f25d4c. Hosted application deployment is separate.",
     "masterId": "J15"
   },
   {
@@ -379,10 +385,11 @@
     "evidence": [
       "evidence/strict-units.json",
       "evidence/strict-api.json",
-      "evidence/chromium-recovery.json"
+      "evidence/chromium-recovery.json",
+      "evidence/public-release.json"
     ],
     "status": "VERIFIED",
-    "limitation": "Local checks, hosted CI pending",
+    "limitation": "Hosted verification covered the published release SHA.",
     "masterId": "J18"
   },
   {
@@ -397,10 +404,11 @@
     ],
     "evidence": [
       "evidence/checkout-strict.json",
-      "evidence/skilllab-final.pdf"
+      "evidence/skilllab-final.pdf",
+      "evidence/public-release.json"
     ],
     "status": "VERIFIED",
-    "limitation": "Local candidate only",
+    "limitation": "Public repository with a recorded walkthrough. Hosted application deployment requires separate approval.",
     "masterId": "J18"
   },
   {
